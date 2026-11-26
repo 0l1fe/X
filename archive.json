@@ -1,5 +1,230 @@
 [
   {
+    "title": "On Zappa--Sz\\'ep products of multiplicative racks",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.34851",
+    "guid": "oai:arXiv.org:2611.34851v1",
+    "author": "Akihiro Takano",
+    "thumbnail": "",
+    "description": "arXiv:2611.34851v1 Announce Type: cross \nAbstract: We study Zappa--Sz\\'ep products of multiplicative racks, namely monoids equipped with compatible rack operations. We characterize multiplicative rack structures on Zappa--Sz\\'ep products of monoids and prove that every exact factorization of multiplicative racks induces a canonical exact factorization of their universal groups. We also establish exact factorizations of groups of units and cancellative quotients, show that reduction modulo units yields a direct product, and obtain consequences for Ore localization. We then generalize Bianchi's construction using augmentations from partially multiplicative racks into arbitrary multiplicative racks and establish a reconstruction theorem for multiplicative racks with suitable unital ideals. We investigate the interaction between unital ideals and exact factorizations, and characterize Zappa--Sz\\'ep factorizations of generalized Bianchi-type multiplicative racks. Finally, we use a layered central-quotient construction to obtain finite and infinite non-cancellative multiplicative quandles with non-group factors and nontrivial Zappa--Sz\\'ep actions, all directly indecomposable as monoids.",
+    "content": "arXiv:2611.34851v1 Announce Type: cross \nAbstract: We study Zappa--Sz\\'ep products of multiplicative racks, namely monoids equipped with compatible rack operations. We characterize multiplicative rack structures on Zappa--Sz\\'ep products of monoids and prove that every exact factorization of multiplicative racks induces a canonical exact factorization of their universal groups. We also establish exact factorizations of groups of units and cancellative quotients, show that reduction modulo units yields a direct product, and obtain consequences for Ore localization. We then generalize Bianchi's construction using augmentations from partially multiplicative racks into arbitrary multiplicative racks and establish a reconstruction theorem for multiplicative racks with suitable unital ideals. We investigate the interaction between unital ideals and exact factorizations, and characterize Zappa--Sz\\'ep factorizations of generalized Bianchi-type multiplicative racks. Finally, we use a layered central-quotient construction to obtain finite and infinite non-cancellative multiplicative quandles with non-group factors and nontrivial Zappa--Sz\\'ep actions, all directly indecomposable as monoids.",
+    "enclosure": {},
+    "categories": [
+      "math.GR",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Galois scalar extension of simple Lie algebras",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.34409",
+    "guid": "oai:arXiv.org:2611.34409v1",
+    "author": "Alfonso Di Bartolo, Francesco Paolo Di Fatta, Gianmarco La Rosa",
+    "thumbnail": "",
+    "description": "arXiv:2611.34409v1 Announce Type: new \nAbstract: We investigate the behaviour of simple finite-dimensional Lie algebras under finite Galois field extensions. Given a simple Lie algebra $L$ over a field $\\mathbb{F}$ and a finite Galois extension $\\mathbb{K}/\\mathbb{F}$ of degree $n = [\\mathbb{K}:\\mathbb{F}]$, we prove that if $L$ is isomorphic to a $\\mathbb{K}$-Lie algebra $S$ viewed as an $\\mathbb{F}$-algebra, then the scalar extension $L \\otimes_{\\mathbb{F}} \\mathbb{K}$ is isomorphic to the direct sum of $n$ copies of $S$. Furthermore, for cyclic extensions of order a prime number, we show that if no such $\\mathbb{K}$-Lie algebra $S$ exists, the extended algebra $L \\otimes_{\\mathbb{F}} \\mathbb{K}$ remains simple. This framework provides a general mechanism to transfer structural and classification results across different ground fields. In addition, we examine the centroids of simple Lie algebras, proving that the dimension of the space of centroids is invariant under finite field extensions. As an application, we explicitly determine the structure of the spaces of centroids for simple Lie algebras over finite fields.",
+    "content": "arXiv:2611.34409v1 Announce Type: new \nAbstract: We investigate the behaviour of simple finite-dimensional Lie algebras under finite Galois field extensions. Given a simple Lie algebra $L$ over a field $\\mathbb{F}$ and a finite Galois extension $\\mathbb{K}/\\mathbb{F}$ of degree $n = [\\mathbb{K}:\\mathbb{F}]$, we prove that if $L$ is isomorphic to a $\\mathbb{K}$-Lie algebra $S$ viewed as an $\\mathbb{F}$-algebra, then the scalar extension $L \\otimes_{\\mathbb{F}} \\mathbb{K}$ is isomorphic to the direct sum of $n$ copies of $S$. Furthermore, for cyclic extensions of order a prime number, we show that if no such $\\mathbb{K}$-Lie algebra $S$ exists, the extended algebra $L \\otimes_{\\mathbb{F}} \\mathbb{K}$ remains simple. This framework provides a general mechanism to transfer structural and classification results across different ground fields. In addition, we examine the centroids of simple Lie algebras, proving that the dimension of the space of centroids is invariant under finite field extensions. As an application, we explicitly determine the structure of the spaces of centroids for simple Lie algebras over finite fields.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Polynomial identities and primitivity in double extension regular algebras of type (14641)",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.34374",
+    "guid": "oai:arXiv.org:2611.34374v1",
+    "author": "James G\\'omez, Helbert Venegas",
+    "thumbnail": "",
+    "description": "arXiv:2611.34374v1 Announce Type: new \nAbstract: We determine which members of the twenty-six families of double extension regular algebras of type $(14641)$ in the Zhang--Zhang classification satisfy a polynomial identity. Retaining the scalar twist parameter, we compute the PI degree for twenty-one of the twenty-two families with PI members and give three possibilities for the remaining family. We establish exact primitivity criteria for the nondegenerate members of eight families and show that sixteen families have no primitive members. The proofs use monomial data, normal subalgebras and crossed products of quantum tori. Twisting by a root of unity preserves the PI property, whereas finite order of the double-extension determinant is necessary but not sufficient for an algebra in the list to be PI.",
+    "content": "arXiv:2611.34374v1 Announce Type: new \nAbstract: We determine which members of the twenty-six families of double extension regular algebras of type $(14641)$ in the Zhang--Zhang classification satisfy a polynomial identity. Retaining the scalar twist parameter, we compute the PI degree for twenty-one of the twenty-two families with PI members and give three possibilities for the remaining family. We establish exact primitivity criteria for the nondegenerate members of eight families and show that sixteen families have no primitive members. The proofs use monomial data, normal subalgebras and crossed products of quantum tori. Twisting by a root of unity preserves the PI property, whereas finite order of the double-extension determinant is necessary but not sufficient for an algebra in the list to be PI.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Separation formulas for non-normalized generalized cluster algebras",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.34294",
+    "guid": "oai:arXiv.org:2611.34294v1",
+    "author": "Koji Amagai",
+    "thumbnail": "",
+    "description": "arXiv:2611.34294v1 Announce Type: new \nAbstract: We study a class of not necessarily normalized generalized cluster patterns which are uniquely determined by the initial seed and mutations. For such generalized cluster patterns, we provide the separation formulas for cluster variables and coefficients.",
+    "content": "arXiv:2611.34294v1 Announce Type: new \nAbstract: We study a class of not necessarily normalized generalized cluster patterns which are uniquely determined by the initial seed and mutations. For such generalized cluster patterns, we provide the separation formulas for cluster variables and coefficients.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "A square analogue of the diamond order and a unified approach to the plus order",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.34245",
+    "guid": "oai:arXiv.org:2611.34245v1",
+    "author": "Dragan S. Raki\\'c",
+    "thumbnail": "",
+    "description": "arXiv:2611.34245v1 Announce Type: new \nAbstract: We introduce the square order $\\le^\\square$ on group invertible matrices, defined by $A^3=ABA$ and $A\\le^s B$, where $\\le^s$ is the space pre-order. It is the group inverse analogue of the diamond order: $A\\le^\\square B$ if and only if $A^\\#\\le^- B^\\#$. Using its block representation, we characterize the reverse order law $(AB)^\\#=B^\\#A^\\#$ for $A\\le^\\square B$. In contrast to the Moore--Penrose case, the conditions $A\\le^- B$ and $(B-A)^\\#=B^\\#-A^\\#$ do not characterize the sharp order; instead, they lead to new partial orders between the sharp and square orders. We also develop a framework where the plus order replaces the minus order in Mitra's unified theory. For a map $\\mathcal G$ assigning to each matrix $A$ a subset of its inner inverses, we define $A\\le^{\\mathcal G}_{+}B$ if $A\\le^s B$ and $A=PBQ$ for some pair $(P,Q)=(AA^-,A^-A)$, $A^-\\in\\mathcal G(A)$, whereas Mitra's relation requires $A=PB=BQ$, and $A\\preceq^{\\mathcal G}_{+}B$ if $A\\le^s B$ and $A^-\\le^-B^-$ for some reflexive $A^-\\in\\mathcal G(A)$ and $B^-\\in\\mathcal G(B)$. When $\\mathcal G(A)$ consists of a single reflexive inverse, we characterize the transitivity of $\\le^{\\mathcal G}_{+}$ in terms of $\\preceq^{\\mathcal G}_{+}$, and in general we give a sufficient condition for both to be partial orders. For maps defined by the equations of the Moore--Penrose, group, core and dual core inverses, both relations coincide and only nine arise: the plus, diamond and square orders, two new orders based on core inverses, and four further relations. In Mitra's theory, they yield exactly the minus, star, sharp, core and dual core orders and the one-sided star and sharp orders.",
+    "content": "arXiv:2611.34245v1 Announce Type: new \nAbstract: We introduce the square order $\\le^\\square$ on group invertible matrices, defined by $A^3=ABA$ and $A\\le^s B$, where $\\le^s$ is the space pre-order. It is the group inverse analogue of the diamond order: $A\\le^\\square B$ if and only if $A^\\#\\le^- B^\\#$. Using its block representation, we characterize the reverse order law $(AB)^\\#=B^\\#A^\\#$ for $A\\le^\\square B$. In contrast to the Moore--Penrose case, the conditions $A\\le^- B$ and $(B-A)^\\#=B^\\#-A^\\#$ do not characterize the sharp order; instead, they lead to new partial orders between the sharp and square orders. We also develop a framework where the plus order replaces the minus order in Mitra's unified theory. For a map $\\mathcal G$ assigning to each matrix $A$ a subset of its inner inverses, we define $A\\le^{\\mathcal G}_{+}B$ if $A\\le^s B$ and $A=PBQ$ for some pair $(P,Q)=(AA^-,A^-A)$, $A^-\\in\\mathcal G(A)$, whereas Mitra's relation requires $A=PB=BQ$, and $A\\preceq^{\\mathcal G}_{+}B$ if $A\\le^s B$ and $A^-\\le^-B^-$ for some reflexive $A^-\\in\\mathcal G(A)$ and $B^-\\in\\mathcal G(B)$. When $\\mathcal G(A)$ consists of a single reflexive inverse, we characterize the transitivity of $\\le^{\\mathcal G}_{+}$ in terms of $\\preceq^{\\mathcal G}_{+}$, and in general we give a sufficient condition for both to be partial orders. For maps defined by the equations of the Moore--Penrose, group, core and dual core inverses, both relations coincide and only nine arise: the plus, diamond and square orders, two new orders based on core inverses, and four further relations. In Mitra's theory, they yield exactly the minus, star, sharp, core and dual core orders and the one-sided star and sharp orders.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "A Sweedler dual seen as a terminal object in a category of bialgebras",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.33910",
+    "guid": "oai:arXiv.org:2611.33910v1",
+    "author": "Lo{\\\"i}c Foissy (LMPA)",
+    "thumbnail": "",
+    "description": "arXiv:2611.33910v1 Announce Type: new \nAbstract: We study the Sweedler dual of the polynomial algebra $\\mathbb{K}[X]$ equipped with the multiplicative coproduct $\\delta(X) = X \\otimes X$, and show that the resulting bialgebra $\\mathbb{K}[X]^\\star$ is the terminal object in the category of pairs $(B, \\lambda)$, where $B$ is a bialgebra and $\\lambda$ is a character of $B$. This generalizes a result of Aguiar, Bergeron, and Sottile on combinatorial Hopf algebras in the graded and connected setting. We describe the subcoalgebras and subbialgebras of $\\mathbb{K}[X]^\\star$, which lead to the introduction of the spectrum of a bialgebra. We also study the particular cases double bialgebras (bialgebras equipped with two compatible coproducts), firstly examining their connection to unital near-semirings or near-rings. Introducing a subbialgebra of $\\mathbb{K}[X]^\\star$ obtained from the intersection with another Sweedler dual, we prove it is the terminal object in the category of double bialgebras. As a consequence, we show that the spectrum of any double Hopf algebra is a subgroup of the group of roots of unity. This imply that not any bialgebra can become double. We finally apply this framework to a bialgebra of graphs with a coproduct given by contraction and deletion of edges, relating its invariants to Bergman colorations of edges arising from graphical matroids.",
+    "content": "arXiv:2611.33910v1 Announce Type: new \nAbstract: We study the Sweedler dual of the polynomial algebra $\\mathbb{K}[X]$ equipped with the multiplicative coproduct $\\delta(X) = X \\otimes X$, and show that the resulting bialgebra $\\mathbb{K}[X]^\\star$ is the terminal object in the category of pairs $(B, \\lambda)$, where $B$ is a bialgebra and $\\lambda$ is a character of $B$. This generalizes a result of Aguiar, Bergeron, and Sottile on combinatorial Hopf algebras in the graded and connected setting. We describe the subcoalgebras and subbialgebras of $\\mathbb{K}[X]^\\star$, which lead to the introduction of the spectrum of a bialgebra. We also study the particular cases double bialgebras (bialgebras equipped with two compatible coproducts), firstly examining their connection to unital near-semirings or near-rings. Introducing a subbialgebra of $\\mathbb{K}[X]^\\star$ obtained from the intersection with another Sweedler dual, we prove it is the terminal object in the category of double bialgebras. As a consequence, we show that the spectrum of any double Hopf algebra is a subgroup of the group of roots of unity. This imply that not any bialgebra can become double. We finally apply this framework to a bialgebra of graphs with a coproduct given by contraction and deletion of edges, relating its invariants to Bergman colorations of edges arising from graphical matroids.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Parallel sums of nilpotent elements: exact realization and structured eigenvalue splitting",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.33877",
+    "guid": "oai:arXiv.org:2611.33877v1",
+    "author": "Yaashaa Golovanov",
+    "thumbnail": "",
+    "description": "arXiv:2611.33877v1 Announce Type: new \nAbstract: We prove that, over every infinite field and for $m\\ge2$, the parallel sums $N(N+C)^{-1}C$ of nilpotent $m\\times m$ inputs with invertible sum are exactly the matrices of nullity at least two. Every positive split of the target nullity between the input kernels is realizable. Over $\\mathbb{C}$, we determine the paired derivative image and characterize universal full matrix cancellation at nonzero residues. For analytic input paths, nilpotence is required only at the base. An adjugate identity forces the last two characteristic coefficients to be $O(\\varepsilon^2)$, yielding sharp bounds $O(|\\varepsilon|^{2/3})$ at nonzero three-dimensional nilpotent residues and $O(|\\varepsilon|^{1/(m-2)})$ at nilpotent residues for $m\\ge4$. At every base with residue of type $[m-1,1]$, $m\\ge4$, we prove a generic splitting law, also with fixed input sum. For $m\\ge5$, it has $m-2$ roots on the scale $|\\varepsilon|^{1/(m-2)}$ and two on the scale $|\\varepsilon|^{1/2}$, separating the largest-root and spectral-gap scales. A separate sharpness family keeps both inputs nilpotent and two roots zero. At the nonzero nilpotent three-dimensional boundary, a finite coefficient criterion computes the splitting orders for each exceptional affine fixed-sum direction. For each such path, the punctured spectral gap is at least $c|\\varepsilon|^3$ near zero for some $c>0$, and the exponent is optimal over this class. Over a nonzero unital ring with $2$ invertible, we construct two $3\\times3$ matrix inputs, each of nilpotency index exactly three, with invertible sum. In the complex unital Banach case, the residue has spectrum ${0}\\cup\\tfrac12\\sigma(Q)$ for every coefficient $Q$. With the common core allowed to vary, a complex matrix is a finite-Drazin Hua output if and only if its nullity is not one.",
+    "content": "arXiv:2611.33877v1 Announce Type: new \nAbstract: We prove that, over every infinite field and for $m\\ge2$, the parallel sums $N(N+C)^{-1}C$ of nilpotent $m\\times m$ inputs with invertible sum are exactly the matrices of nullity at least two. Every positive split of the target nullity between the input kernels is realizable. Over $\\mathbb{C}$, we determine the paired derivative image and characterize universal full matrix cancellation at nonzero residues. For analytic input paths, nilpotence is required only at the base. An adjugate identity forces the last two characteristic coefficients to be $O(\\varepsilon^2)$, yielding sharp bounds $O(|\\varepsilon|^{2/3})$ at nonzero three-dimensional nilpotent residues and $O(|\\varepsilon|^{1/(m-2)})$ at nilpotent residues for $m\\ge4$. At every base with residue of type $[m-1,1]$, $m\\ge4$, we prove a generic splitting law, also with fixed input sum. For $m\\ge5$, it has $m-2$ roots on the scale $|\\varepsilon|^{1/(m-2)}$ and two on the scale $|\\varepsilon|^{1/2}$, separating the largest-root and spectral-gap scales. A separate sharpness family keeps both inputs nilpotent and two roots zero. At the nonzero nilpotent three-dimensional boundary, a finite coefficient criterion computes the splitting orders for each exceptional affine fixed-sum direction. For each such path, the punctured spectral gap is at least $c|\\varepsilon|^3$ near zero for some $c>0$, and the exponent is optimal over this class. Over a nonzero unital ring with $2$ invertible, we construct two $3\\times3$ matrix inputs, each of nilpotency index exactly three, with invertible sum. In the complex unital Banach case, the residue has spectrum ${0}\\cup\\tfrac12\\sigma(Q)$ for every coefficient $Q$. With the common core allowed to vary, a complex matrix is a finite-Drazin Hua output if and only if its nullity is not one.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.FA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Stability in abstract classes via set theoretic techniques",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.33530",
+    "guid": "oai:arXiv.org:2611.33530v1",
+    "author": "Jeremy Beard, Marcos Mazari-Armida",
+    "thumbnail": "",
+    "description": "arXiv:2611.33530v1 Announce Type: cross \nAbstract: We prove that all abstract classes equipped with an independence relation satisfying a mild local character condition are stable. We obtain the result by using methods from model theory and set theory.\n  We have several applications in the context of abstract classes of modules. In particular, we prove that if $K$ is a class of $R$-modules closed under isomorphisms and pure submodules and $\\lambda^{\\operatorname{card}(R) + \\aleph_0} = \\lambda$, then $K$ equipped with pure embeddings is stable in $\\lambda$.",
+    "content": "arXiv:2611.33530v1 Announce Type: cross \nAbstract: We prove that all abstract classes equipped with an independence relation satisfying a mild local character condition are stable. We obtain the result by using methods from model theory and set theory.\n  We have several applications in the context of abstract classes of modules. In particular, we prove that if $K$ is a class of $R$-modules closed under isomorphisms and pure submodules and $\\lambda^{\\operatorname{card}(R) + \\aleph_0} = \\lambda$, then $K$ equipped with pure embeddings is stable in $\\lambda$.",
+    "enclosure": {},
+    "categories": [
+      "math.LO",
+      "math.CT",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Nonzero central quotients of the Virasoro enveloping algebra are simple",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.33310",
+    "guid": "oai:arXiv.org:2611.33310v1",
+    "author": "Tuan Anh Pham, Haijun Tan",
+    "thumbnail": "",
+    "description": "arXiv:2611.33310v1 Announce Type: new \nAbstract: We prove a conjecture of Petukhov and Sierra that the central quotient $\\mathrm{U}(\\mathrm{Vir})/(z-c)$ of the universal enveloping algebra of the Virasoro algebra is simple for all $c \\neq 0$. We extend the result to the $N=1$ super-Virasoro algebras.\n  Our proof reveals a new connection between enveloping algebras and polynomial identity algebras. Although the enveloping algebra itself does not satisfy a polynomial identity, the adjoint action on each filtered piece does satisfy a standard identity. In particular, the Witt algebra $W$, as an adjoint module over itself, satisfies the standard identity $\\mathrm{St}_4$, whereas $\\mathrm{Vir}$ fails by a nonzero multiple of the central charge. Propagating this gap through the PBW filtration of $\\mathrm{U}(\\mathrm{Vir})/(z-c)$, for every nonscalar element, we construct an alternating adjoint operator that lowers its order by exactly one.\n  As applications, we compute the annihilators of all representations with nonzero central character, prove a strengthened form of Etingof's conjecture on nonsplit extensions of $W$-modules, and reduce the classification of prime ideals of $\\mathrm{U}(\\mathrm{Vir})$ to those of $\\mathrm{U}(W)$.",
+    "content": "arXiv:2611.33310v1 Announce Type: new \nAbstract: We prove a conjecture of Petukhov and Sierra that the central quotient $\\mathrm{U}(\\mathrm{Vir})/(z-c)$ of the universal enveloping algebra of the Virasoro algebra is simple for all $c \\neq 0$. We extend the result to the $N=1$ super-Virasoro algebras.\n  Our proof reveals a new connection between enveloping algebras and polynomial identity algebras. Although the enveloping algebra itself does not satisfy a polynomial identity, the adjoint action on each filtered piece does satisfy a standard identity. In particular, the Witt algebra $W$, as an adjoint module over itself, satisfies the standard identity $\\mathrm{St}_4$, whereas $\\mathrm{Vir}$ fails by a nonzero multiple of the central charge. Propagating this gap through the PBW filtration of $\\mathrm{U}(\\mathrm{Vir})/(z-c)$, for every nonscalar element, we construct an alternating adjoint operator that lowers its order by exactly one.\n  As applications, we compute the annihilators of all representations with nonzero central character, prove a strengthened form of Etingof's conjecture on nonsplit extensions of $W$-modules, and reduce the classification of prime ideals of $\\mathrm{U}(\\mathrm{Vir})$ to those of $\\mathrm{U}(W)$.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.QA",
+      "math.RT"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "A nonfinitely based additively idempotent semiring with finitely based matrix semirings",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2611.14551",
+    "guid": "oai:arXiv.org:2611.14551v2",
+    "author": "Jun Jiao, Miaomiao Ren",
+    "thumbnail": "",
+    "description": "arXiv:2611.14551v2 Announce Type: replace \nAbstract: We establish that the matrix semiring $\\mathbf{M}_n(SR_6)$ over the six-element nonfinitely based additively idempotent semiring $SR_6$ is finitely based for every $n \\geq 2$. This provides the first known example of an additively idempotent semiring $S$ that is nonfinitely based, while the matrix semirings $\\mathbf{M}_n(S)$ are finitely based. Moreover, we show that the interval $[\\mathsf{V}(SR_6), \\mathsf{V}(\\mathbf{M}_2(SR_6))]$ in the lattice of additively idempotent semiring varieties has the cardinality of the continuum.",
+    "content": "arXiv:2611.14551v2 Announce Type: replace \nAbstract: We establish that the matrix semiring $\\mathbf{M}_n(SR_6)$ over the six-element nonfinitely based additively idempotent semiring $SR_6$ is finitely based for every $n \\geq 2$. This provides the first known example of an additively idempotent semiring $S$ that is nonfinitely based, while the matrix semirings $\\mathbf{M}_n(S)$ are finitely based. Moreover, we show that the interval $[\\mathsf{V}(SR_6), \\mathsf{V}(\\mathbf{M}_2(SR_6))]$ in the lattice of additively idempotent semiring varieties has the cardinality of the continuum.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.GR"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "A characterization of central extensions relative to n-nilpotent objects",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2610.17389",
+    "guid": "oai:arXiv.org:2610.17389v2",
+    "author": "Marino Gran, James R. A. Gray, Vito Volpe",
+    "thumbnail": "",
+    "description": "arXiv:2610.17389v2 Announce Type: replace-cross \nAbstract: We characterize the central extensions, in the sense of the categorical theory of central extensions of Janelidze and Kelly, relative to the Birkhoff subcategory of $n$-nilpotent objects of a semi-abelian and algebraically coherent category. An extension $f \\colon A \\to B$ with kernel $K$ turns out to be central precisely when the iterated Huq commutator $[A,[A,\\dots,[A,K]\\dots]]$, with $n$ occurrences of $A$, vanishes. For $n=2$ this condition reads $[A,[K,A]] = 0$, that is, $[K,A]$ is a central subobject of $A$. In the special case of groups this description was obtained by Everaert and the first author. The present proof is categorical, and applies in particular to Lie algebras, to crossed modules, to cocommutative Hopf algebras over a field, and to any category of interest. We also show that, in an arbitrary semi-abelian category, an extension $f \\colon A \\to B$ with kernel $K$ is central relative to the Birkhoff subcategory of two-nilpotent objects, defined by means of the ternary Higgins commutator, precisely when the ternary Higgins commutator $[K,A,A]_{\\mathsf{Hig}}$ vanishes; a similar characterization holds in the $n$-nilpotent case.",
+    "content": "arXiv:2610.17389v2 Announce Type: replace-cross \nAbstract: We characterize the central extensions, in the sense of the categorical theory of central extensions of Janelidze and Kelly, relative to the Birkhoff subcategory of $n$-nilpotent objects of a semi-abelian and algebraically coherent category. An extension $f \\colon A \\to B$ with kernel $K$ turns out to be central precisely when the iterated Huq commutator $[A,[A,\\dots,[A,K]\\dots]]$, with $n$ occurrences of $A$, vanishes. For $n=2$ this condition reads $[A,[K,A]] = 0$, that is, $[K,A]$ is a central subobject of $A$. In the special case of groups this description was obtained by Everaert and the first author. The present proof is categorical, and applies in particular to Lie algebras, to crossed modules, to cocommutative Hopf algebras over a field, and to any category of interest. We also show that, in an arbitrary semi-abelian category, an extension $f \\colon A \\to B$ with kernel $K$ is central relative to the Birkhoff subcategory of two-nilpotent objects, defined by means of the ternary Higgins commutator, precisely when the ternary Higgins commutator $[K,A,A]_{\\mathsf{Hig}}$ vanishes; a similar characterization holds in the $n$-nilpotent case.",
+    "enclosure": {},
+    "categories": [
+      "math.CT",
+      "math.GR",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Partial $F$-invariants and cluster categorifications",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2609.08781",
+    "guid": "oai:arXiv.org:2609.08781v2",
+    "author": "Peigen Cao, Ryo Fujita, Kota Murakami",
+    "thumbnail": "",
+    "description": "arXiv:2609.08781v2 Announce Type: replace-cross \nAbstract: The $F$-invariant in cluster algebras is a combinatorial invariant that unifies the $E$-invariant from additive categorification and the $\\mathfrak{d}$-invariant from monoidal categorification. In this paper, we study its refinement, the partial $F$-invariant, and establish its mutation formula under changes of the initial seed. As an application, we prove a conjecture of Reading, which asserts that the non-compatible cluster variables can be separated by sign-coherence of $g$-vectors upon varying the initial seed. We further show that, for cluster monomials, the partial $F$-invariants coincide with both the partial $E$-invariants for reachable decorated representations of quivers with potentials and the pole orders of normalized $R$-matrices (or partial $\\mathfrak{d}$-invariants) for finite-dimensional reachable simple modules over quantum affine algebras. As consequences, we obtain a combinatorial formula for the pole orders for reachable simple modules in terms of $q$-characters; we verify the conjectural explicit formula for the pole orders between Kirillov--Reshetikhin modules.",
+    "content": "arXiv:2609.08781v2 Announce Type: replace-cross \nAbstract: The $F$-invariant in cluster algebras is a combinatorial invariant that unifies the $E$-invariant from additive categorification and the $\\mathfrak{d}$-invariant from monoidal categorification. In this paper, we study its refinement, the partial $F$-invariant, and establish its mutation formula under changes of the initial seed. As an application, we prove a conjecture of Reading, which asserts that the non-compatible cluster variables can be separated by sign-coherence of $g$-vectors upon varying the initial seed. We further show that, for cluster monomials, the partial $F$-invariants coincide with both the partial $E$-invariants for reachable decorated representations of quivers with potentials and the pole orders of normalized $R$-matrices (or partial $\\mathfrak{d}$-invariants) for finite-dimensional reachable simple modules over quantum affine algebras. As consequences, we obtain a combinatorial formula for the pole orders for reachable simple modules in terms of $q$-characters; we verify the conjectural explicit formula for the pole orders between Kirillov--Reshetikhin modules.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.CO",
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Structure of Vidinli Algebras: Simple Non-associative Lie- and Jordan-Admissible Algebras",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/2511.09395",
+    "guid": "oai:arXiv.org:2511.09395v3",
+    "author": "Olcay Coskun, Alp Eden",
+    "thumbnail": "",
+    "description": "arXiv:2511.09395v3 Announce Type: replace \nAbstract: We extend the three-dimensional Vidinli algebra of Vidinli H\\\"useyin Tevfik Pasha to a family of unital real algebras \\( \\Vn \\), one in each odd dimension, built from the Euclidean inner product and a symplectic form on \\( e_1^\\perp \\). Our main result is a local-to-global characterization by copies of \\( \\C \\) and \\( \\V_3 \\). A unital real algebra on Euclidean \\( \\R^{2n+1} \\) with unit \\( e_1 \\) is isometrically isomorphic to \\( \\Vn \\) if and only if every principal \\( 2 \\)-plane is an isometric copy of \\( \\C \\), every principal \\( 3 \\)-plane is a subalgebra, and through every direction of \\( e_1^\\perp \\) there passes at least one, and only finitely many, principal \\( 3 \\)-planes isomorphic to \\( \\V_3 \\). We show that \\( \\Vn \\) is central simple and power-associative with automorphism group \\( \\U(n) \\), that its symmetrization is a Jordan algebra of Clifford type, and that its commutator is the Heisenberg algebra \\( \\mathfrak{h}_n \\).",
+    "content": "arXiv:2511.09395v3 Announce Type: replace \nAbstract: We extend the three-dimensional Vidinli algebra of Vidinli H\\\"useyin Tevfik Pasha to a family of unital real algebras \\( \\Vn \\), one in each odd dimension, built from the Euclidean inner product and a symplectic form on \\( e_1^\\perp \\). Our main result is a local-to-global characterization by copies of \\( \\C \\) and \\( \\V_3 \\). A unital real algebra on Euclidean \\( \\R^{2n+1} \\) with unit \\( e_1 \\) is isometrically isomorphic to \\( \\Vn \\) if and only if every principal \\( 2 \\)-plane is an isometric copy of \\( \\C \\), every principal \\( 3 \\)-plane is a subalgebra, and through every direction of \\( e_1^\\perp \\) there passes at least one, and only finitely many, principal \\( 3 \\)-planes isomorphic to \\( \\V_3 \\). We show that \\( \\Vn \\) is central simple and power-associative with automorphism group \\( \\U(n) \\), that its symmetrization is a Jordan algebra of Clifford type, and that its commutator is the Heisenberg algebra \\( \\mathfrak{h}_n \\).",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math-ph",
+      "math.MP"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "New approaches to finite generation of cohomology rings",
+    "pubDate": "2026-11-26 05:00:00",
+    "link": "https://arxiv.org/abs/1911.04552",
+    "guid": "oai:arXiv.org:1911.04552v3",
+    "author": "Van C. Nguyen, Xingting Wang, Sarah Witherspoon",
+    "thumbnail": "",
+    "description": "arXiv:1911.04552v3 Announce Type: replace \nAbstract: In support variety theory, representations of a finite dimensional (Hopf) algebra $A$ can be studied geometrically by associating any representation of $A$ to an algebraic variety using the cohomology ring of $A$. An essential assumption in this theory is the finite generation condition for the cohomology ring of $A$ and that for the corresponding modules. In this paper, we introduce various approaches to study the finite generation condition. First, for any finite dimensional Hopf algebra $A$, we show that the finite generation condition on $A$-modules can be replaced by a condition on any affine commutative $A$-module algebra $R$ under the assumption that $R$ is integral over its invariant subring $R^A$. Next, we use a spectral sequence argument to show that a finite generation condition holds for certain filtered, smash and crossed product algebras in positive characteristic if the related spectral sequences collapse. Finally, if $A$ is defined over a number field over the rationals, we construct another finite dimensional Hopf algebra $A'$ over a finite field, where $A$ can be viewed as a deformation of $A'$, and prove that if the finite generation condition holds for $A'$, then the same condition holds for $A$.",
+    "content": "arXiv:1911.04552v3 Announce Type: replace \nAbstract: In support variety theory, representations of a finite dimensional (Hopf) algebra $A$ can be studied geometrically by associating any representation of $A$ to an algebraic variety using the cohomology ring of $A$. An essential assumption in this theory is the finite generation condition for the cohomology ring of $A$ and that for the corresponding modules. In this paper, we introduce various approaches to study the finite generation condition. First, for any finite dimensional Hopf algebra $A$, we show that the finite generation condition on $A$-modules can be replaced by a condition on any affine commutative $A$-module algebra $R$ under the assumption that $R$ is integral over its invariant subring $R^A$. Next, we use a spectral sequence argument to show that a finite generation condition holds for certain filtered, smash and crossed product algebras in positive characteristic if the related spectral sequences collapse. Finally, if $A$ is defined over a number field over the rationals, we construct another finite dimensional Hopf algebra $A'$ over a finite field, where $A$ can be viewed as a deformation of $A'$, and prove that if the finite generation condition holds for $A'$, then the same condition holds for $A$.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.QA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
     "title": "$S$-preclones and the Galois connection ${}^S\\mathrm{Pol}$-${}^S\\mathrm{Inv}$, Part II: Boolean $\\pm$-preclones",
     "pubDate": "2026-11-25 05:00:00",
     "link": "https://arxiv.org/abs/2611.33066",
