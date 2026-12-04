@@ -1,5 +1,776 @@
 [
   {
+    "title": "Pointed Hopf algebras over non-abelian groups with decomposable braidings, II",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.06253",
+    "guid": "oai:arXiv.org:2612.06253v1",
+    "author": "Iv\\'an Angiono, Omar Steven Guti\\'errez",
+    "thumbnail": "",
+    "description": "arXiv:2612.06253v1 Announce Type: cross \nAbstract: We describe all finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is one of two Yetter-Drinfeld modules related by the Weyl groupoid; each of them decomposes as the sum of two simple objects, the one attached to the transpositions of $\\mathbb{S}_3$ and a two-dimensional one, and its Nichols algebra has dimension $2304$. We give a minimal presentation by generators and relations of the corresponding Nichols algebras and show that the Andruskiewitsch-Schneider Conjecture holds for these pointed Hopf algebras. Finally, we compute all the liftings, and prove that all of them are cocycle deformations of the corresponding bosonizations.",
+    "content": "arXiv:2612.06253v1 Announce Type: cross \nAbstract: We describe all finite-dimensional pointed Hopf algebras over non-abelian groups whose infinitesimal braiding is one of two Yetter-Drinfeld modules related by the Weyl groupoid; each of them decomposes as the sum of two simple objects, the one attached to the transpositions of $\\mathbb{S}_3$ and a two-dimensional one, and its Nichols algebra has dimension $2304$. We give a minimal presentation by generators and relations of the corresponding Nichols algebras and show that the Andruskiewitsch-Schneider Conjecture holds for these pointed Hopf algebras. Finally, we compute all the liftings, and prove that all of them are cocycle deformations of the corresponding bosonizations.",
+    "enclosure": {},
+    "categories": [
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "The nonnegative inverse eigenvalue problem of order four via invariant quadrilaterals",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.06145",
+    "guid": "oai:arXiv.org:2612.06145v1",
+    "author": "Brecht Verbeken, Vincent Ginis",
+    "thumbnail": "",
+    "description": "arXiv:2612.06145v1 Announce Type: new \nAbstract: We give a new constructive proof of the known solution of the nonnegative inverse eigenvalue problem (NIEP) for $n=4$. It decides which lists of four complex numbers occur as spectra of nonnegative $4\\times4$ matrices and constructs a matrix for each realizable list. With Perron root $1$ and a fixed nonreal pair $z,\\bar z$, the possible fourth eigenvalues $t$ form a closed interval whenever they exist.\n  For $\\Re z<-1/2$, take a stochastic realization $A$ and an eigenvector $q$ satisfying $Aq=zq$. Its four coordinates are the vertices of a convex polygon that multiplication by $z$ sends into itself. Each diagonal expresses the point of intersection as a weighted average of its endpoints. Write each pair of weights in the four vertex positions, with zeros at the other two vertices. Subtracting the rows gives a left eigenvector for $t$. Its signs identify two principal blocks. Their determinants give a scalar inequality from which we construct a realizing matrix.\n  For such $z$, whenever the interval is nonempty, any stochastic realization at the upper endpoint gives the entire interval down to trace zero by varying the row weights on the same quadrilateral. If the upper endpoint has positive trace, equality in the determinant bound forces exactly one positive entry from each opposite pair to the other in every stochastic realization. We locate these entries and use an explicit cubic in each endpoint matrix to obtain a second stochastic matrix on the same vertices.",
+    "content": "arXiv:2612.06145v1 Announce Type: new \nAbstract: We give a new constructive proof of the known solution of the nonnegative inverse eigenvalue problem (NIEP) for $n=4$. It decides which lists of four complex numbers occur as spectra of nonnegative $4\\times4$ matrices and constructs a matrix for each realizable list. With Perron root $1$ and a fixed nonreal pair $z,\\bar z$, the possible fourth eigenvalues $t$ form a closed interval whenever they exist.\n  For $\\Re z<-1/2$, take a stochastic realization $A$ and an eigenvector $q$ satisfying $Aq=zq$. Its four coordinates are the vertices of a convex polygon that multiplication by $z$ sends into itself. Each diagonal expresses the point of intersection as a weighted average of its endpoints. Write each pair of weights in the four vertex positions, with zeros at the other two vertices. Subtracting the rows gives a left eigenvector for $t$. Its signs identify two principal blocks. Their determinants give a scalar inequality from which we construct a realizing matrix.\n  For such $z$, whenever the interval is nonempty, any stochastic realization at the upper endpoint gives the entire interval down to trace zero by varying the row weights on the same quadrilateral. If the upper endpoint has positive trace, equality in the determinant bound forces exactly one positive entry from each opposite pair to the other in every stochastic realization. We locate these entries and use an explicit cubic in each endpoint matrix to obtain a second stochastic matrix on the same vertices.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.CO"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "A Unified Algebraic and Geometric Framework for Neural Fragility, Source-Sink Dynamics, and Propagation in VAR($p$) Epilepsy Networks",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.06084",
+    "guid": "oai:arXiv.org:2612.06084v1",
+    "author": "Malik Amir, Andreas Hatziiliou, Georges Matar, Alexander G. Weil",
+    "thumbnail": "",
+    "description": "arXiv:2612.06084v1 Announce Type: cross \nAbstract: An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the sensitivity of network dynamics to perturbations and the distribution of incoming and outgoing influences, respectively. We develop a mathematical framework for EEG networks described by vector autoregressive processes of order $p$. Their companion representation on a channel-delay space allows us to study neural fragility, source-sink organization, spectral localization and propagation within a common setting. We distinguish the regions in which dynamical modes are expressed, those through which they can be preferentially excited, and those whose interactions contribute to network stability. We examine the dependence of these quantities on temporal delays and the effects of removing or restoring selected interactions. The algebra generated by the lag operators describes the dependence of propagation on the order and composition of delayed interactions. Exterior powers of response operators distinguish the magnitude of a response from the number of independent directions along which it is transmitted. Clifford algebra provides a geometric representation of directed interactions and spectral subspaces, while strongly connected components of the companion graph separate recurrent dynamics from intercomponent transmission. The framework recovers first-order constructions when $p=1$ and extends them to networks with arbitrary finite memory. It suggests new directions for the study of seizure initiation, maintenance and propagation, and introduces quantities of potential interest for seizure prediction, localization of the seizure onset zone and prediction of surgical outcomes.",
+    "content": "arXiv:2612.06084v1 Announce Type: cross \nAbstract: An important problem in the surgical treatment of focal epilepsy is to distinguish regions involved in seizure generation from those recruited during propagation. Neural fragility and source-sink analysis approach this problem through the sensitivity of network dynamics to perturbations and the distribution of incoming and outgoing influences, respectively. We develop a mathematical framework for EEG networks described by vector autoregressive processes of order $p$. Their companion representation on a channel-delay space allows us to study neural fragility, source-sink organization, spectral localization and propagation within a common setting. We distinguish the regions in which dynamical modes are expressed, those through which they can be preferentially excited, and those whose interactions contribute to network stability. We examine the dependence of these quantities on temporal delays and the effects of removing or restoring selected interactions. The algebra generated by the lag operators describes the dependence of propagation on the order and composition of delayed interactions. Exterior powers of response operators distinguish the magnitude of a response from the number of independent directions along which it is transmitted. Clifford algebra provides a geometric representation of directed interactions and spectral subspaces, while strongly connected components of the companion graph separate recurrent dynamics from intercomponent transmission. The framework recovers first-order constructions when $p=1$ and extends them to networks with arbitrary finite memory. It suggests new directions for the study of seizure initiation, maintenance and propagation, and introduces quantities of potential interest for seizure prediction, localization of the seizure onset zone and prediction of surgical outcomes.",
+    "enclosure": {},
+    "categories": [
+      "math.DS",
+      "math.OC",
+      "math.RA",
+      "math.SP",
+      "q-bio.NC"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Matrices over common meadows",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.06058",
+    "guid": "oai:arXiv.org:2612.06058v1",
+    "author": "Jo\\~{a}o Dias, Bruno Dinis, Pedro Macias Marques, Jacinto Rebelo",
+    "thumbnail": "",
+    "description": "arXiv:2612.06058v1 Announce Type: new \nAbstract: Common meadows are commutative and associative structures with two operations (addition and multiplication) with additive and multiplicative identities and for which inverses are total. The inverse of zero in a common meadow is an error term \\(\\mathbf{a}\\) which is absorbent for both operations. We consider sets of matrices over a common meadow $M$ and study their properties, comparing them to the usual properties of matrices over a field. We show that many of these properties are either the same or tame adaptations where some additional ``error terms\" may appear.",
+    "content": "arXiv:2612.06058v1 Announce Type: new \nAbstract: Common meadows are commutative and associative structures with two operations (addition and multiplication) with additive and multiplicative identities and for which inverses are total. The inverse of zero in a common meadow is an error term \\(\\mathbf{a}\\) which is absorbent for both operations. We consider sets of matrices over a common meadow $M$ and study their properties, comparing them to the usual properties of matrices over a field. We show that many of these properties are either the same or tame adaptations where some additional ``error terms\" may appear.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.AC",
+      "math.LO"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Division algebras of degree 5 are cyclic",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.05994",
+    "guid": "oai:arXiv.org:2612.05994v1",
+    "author": "Pieter Belmans, Michel Van den Bergh",
+    "thumbnail": "",
+    "description": "arXiv:2612.05994v1 Announce Type: new \nAbstract: We prove that every central division algebra of degree 5 is cyclic. More precisely, we construct a noncentral element whose fifth power is central, which is sufficient by Albert's cyclicity criterion.",
+    "content": "arXiv:2612.05994v1 Announce Type: new \nAbstract: We prove that every central division algebra of degree 5 is cyclic. More precisely, we construct a noncentral element whose fifth power is central, which is sufficient by Albert's cyclicity criterion.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Twisted-unitary units in the integral group ring of the Promislow group",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.05945",
+    "guid": "oai:arXiv.org:2612.05945v1",
+    "author": "Laurent Bartholdi, Roman Mikhailov",
+    "thumbnail": "",
+    "description": "arXiv:2612.05945v1 Announce Type: cross \nAbstract: We construct a non-trivial unit in the integral group ring of the torsion-free crystallographic group known as the Promislow group. Furthermore, this unit is twisted-unitary: its star-adjoint is the image of its its inverse under an involution of the group ring. Furthermore, the construction does not rely on a SAT solver search.",
+    "content": "arXiv:2612.05945v1 Announce Type: cross \nAbstract: We construct a non-trivial unit in the integral group ring of the torsion-free crystallographic group known as the Promislow group. Furthermore, this unit is twisted-unitary: its star-adjoint is the image of its its inverse under an involution of the group ring. Furthermore, the construction does not rely on a SAT solver search.",
+    "enclosure": {},
+    "categories": [
+      "math.GR",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Lie Metabelian Skew-Symmetric Elements in Group Algebras",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.05881",
+    "guid": "oai:arXiv.org:2612.05881v1",
+    "author": "Zsolt Adam Balogh",
+    "thumbnail": "",
+    "description": "arXiv:2612.05881v1 Announce Type: new \nAbstract: We investigate the relationship between the Lie identities satisfied by the symmetric and skew-symmetric elements of group algebras endowed with the classical involution and those satisfied by the entire group algebra. We first establish a general theorem showing that, over a field of arbitrary characteristic, every multilinear Lie identity satisfied by either the symmetric or the skew-symmetric elements of a group algebra is inherited by the entire group algebra, provided that the center of the underlying group contains an element of infinite order.\n  We then focus on the Lie-metabelian property of skew-symmetric elements. Let $G$ be a group containing no elements of order $2$ and $FG$ its group algebra over a field $F$ of characteristic $p\\ne 2$. We prove that the Lie algebra of skew-symmetric elements is Lie metabelian if and only if the entire group algebra is Lie metabelian. Furthermore, we provide a complete group-theoretical characterization of this property.",
+    "content": "arXiv:2612.05881v1 Announce Type: new \nAbstract: We investigate the relationship between the Lie identities satisfied by the symmetric and skew-symmetric elements of group algebras endowed with the classical involution and those satisfied by the entire group algebra. We first establish a general theorem showing that, over a field of arbitrary characteristic, every multilinear Lie identity satisfied by either the symmetric or the skew-symmetric elements of a group algebra is inherited by the entire group algebra, provided that the center of the underlying group contains an element of infinite order.\n  We then focus on the Lie-metabelian property of skew-symmetric elements. Let $G$ be a group containing no elements of order $2$ and $FG$ its group algebra over a field $F$ of characteristic $p\\ne 2$. We prove that the Lie algebra of skew-symmetric elements is Lie metabelian if and only if the entire group algebra is Lie metabelian. Furthermore, we provide a complete group-theoretical characterization of this property.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Strong uniformity of integral representation zeta functions of forest quivers",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.05568",
+    "guid": "oai:arXiv.org:2612.05568v1",
+    "author": "Seungjai Lee, Joshua Maglione, Christopher Voll",
+    "thumbnail": "",
+    "description": "arXiv:2612.05568v1 Announce Type: cross \nAbstract: We compute integral representation zeta functions of forest quivers, i.e. quivers whose underlying undirected graphs are forests, defined over global and local number rings. We prove that global such zeta functions are strongly uniform: their local Euler factors are given by a single rational function, independent of the place. This rational function, which we call the forest $P$-Igusa function, is given by the combinatorics of the quiver. Using results by F\\'eray--Reiner and Stanley, we show that the reduced zeta functions exhibit non-negativity in their numerators and affirm the Hilbert Series Conjecture in our context. Additionally, we prove that the topological and reduced zeta functions coincide at a special value, namely the volume of an order polytope of a poset, affirming that they satisfy the Coincidence Conjecture.",
+    "content": "arXiv:2612.05568v1 Announce Type: cross \nAbstract: We compute integral representation zeta functions of forest quivers, i.e. quivers whose underlying undirected graphs are forests, defined over global and local number rings. We prove that global such zeta functions are strongly uniform: their local Euler factors are given by a single rational function, independent of the place. This rational function, which we call the forest $P$-Igusa function, is given by the combinatorics of the quiver. Using results by F\\'eray--Reiner and Stanley, we show that the reduced zeta functions exhibit non-negativity in their numerators and affirm the Hilbert Series Conjecture in our context. Additionally, we prove that the topological and reduced zeta functions coincide at a special value, namely the volume of an order polytope of a poset, affirming that they satisfy the Coincidence Conjecture.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Strongly clear rings and strongly clear matrices over local rings and integral domains",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.05413",
+    "guid": "oai:arXiv.org:2612.05413v1",
+    "author": "Oleh Romaniv, Andrij Sagan",
+    "thumbnail": "",
+    "description": "arXiv:2612.05413v1 Announce Type: new \nAbstract: In this paper, we develop the theory of strongly clear elements and strongly clear matrices over local rings, semilocal rings, and commutative integral domains. Recall that an element of an associative ring with identity is called clear, or generalized clean, if it is the sum of a unit-regular element and a unit. Requiring the summands to commute splits this notion in the noncommutative setting into two genuinely distinct classes: elements that are strongly clear in the sense of unit-regularity, and elements that are strongly clear in the sense of strong regularity, where the regular summand admits a group inverse. We show that the latter class coincides precisely with the class of elements expressible as a sum of a unit and a product of an idempotent with a unit such that all three elements pairwise commute, as well as with products of a commuting unit and a strongly clean element. A complete system of explicit matrix witnesses is constructed to separate strongly clean, strongly two-good, strongly clear in the sense of strong regularity, strongly clear in the sense of unit-regularity, and ordinary clear elements. For commutative rings, we establish a Pierce decomposition criterion and a Pierce sheaf stalk characterization over the Stone space of the Boolean ring of idempotents, leading to a complete description of commutative semilocal strongly clear rings. Over commutative semilocal rings, and in particular commutative local rings, we prove a sharp dichotomy for full matrix rings and upper triangular matrix rings of arbitrary order.",
+    "content": "arXiv:2612.05413v1 Announce Type: new \nAbstract: In this paper, we develop the theory of strongly clear elements and strongly clear matrices over local rings, semilocal rings, and commutative integral domains. Recall that an element of an associative ring with identity is called clear, or generalized clean, if it is the sum of a unit-regular element and a unit. Requiring the summands to commute splits this notion in the noncommutative setting into two genuinely distinct classes: elements that are strongly clear in the sense of unit-regularity, and elements that are strongly clear in the sense of strong regularity, where the regular summand admits a group inverse. We show that the latter class coincides precisely with the class of elements expressible as a sum of a unit and a product of an idempotent with a unit such that all three elements pairwise commute, as well as with products of a commuting unit and a strongly clean element. A complete system of explicit matrix witnesses is constructed to separate strongly clean, strongly two-good, strongly clear in the sense of strong regularity, strongly clear in the sense of unit-regularity, and ordinary clear elements. For commutative rings, we establish a Pierce decomposition criterion and a Pierce sheaf stalk characterization over the Stone space of the Boolean ring of idempotents, leading to a complete description of commutative semilocal strongly clear rings. Over commutative semilocal rings, and in particular commutative local rings, we prove a sharp dichotomy for full matrix rings and upper triangular matrix rings of arbitrary order.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.AC"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "The Noetherian property for enveloping algebras in positive characteristic",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.05244",
+    "guid": "oai:arXiv.org:2612.05244v1",
+    "author": "Joel Summerfield, Lewis Topley",
+    "thumbnail": "",
+    "description": "arXiv:2612.05244v1 Announce Type: new \nAbstract: The Sierra--Walton conjecture posits that if $L$ is a Lie algebra over a field of characteristic zero then the enveloping algebra $U(L)$ is Noetherian if and only if $L$ is finite-dimensional. The purpose of this article is to attack the conjecture over a field of positive characteristic. We demonstrate that the conjecture holds for graded Lie algebras whose homogeneous component of degree $0$ is finite-dimensional and which contain an $\\mathbb{N}$-graded Lie subalgebra of non-zero polylogarithmic growth. In contrast to existing characteristic zero results, we do not have to assume that our Lie algebra is simple or perfect.",
+    "content": "arXiv:2612.05244v1 Announce Type: new \nAbstract: The Sierra--Walton conjecture posits that if $L$ is a Lie algebra over a field of characteristic zero then the enveloping algebra $U(L)$ is Noetherian if and only if $L$ is finite-dimensional. The purpose of this article is to attack the conjecture over a field of positive characteristic. We demonstrate that the conjecture holds for graded Lie algebras whose homogeneous component of degree $0$ is finite-dimensional and which contain an $\\mathbb{N}$-graded Lie subalgebra of non-zero polylogarithmic growth. In contrast to existing characteristic zero results, we do not have to assume that our Lie algebra is simple or perfect.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.QA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Understanding the counterexample to K\\\"{o}the's conjecture",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.04921",
+    "guid": "oai:arXiv.org:2612.04921v1",
+    "author": "Pace P. Nielsen, Manuel L. Reyes",
+    "thumbnail": "",
+    "description": "arXiv:2612.04921v1 Announce Type: new \nAbstract: K\\\"{o}the's conjecture was recently resolved by the autonomous construction of a counterexample. We explain that example in terms that we hope will be useful for the ring theory community and beyond. Along the way, we give motivation for some of the choices in its construction, compress unwieldy notation, remove extraneous aspects of the proof, and provide a line of provenance for some of its ideas.",
+    "content": "arXiv:2612.04921v1 Announce Type: new \nAbstract: K\\\"{o}the's conjecture was recently resolved by the autonomous construction of a counterexample. We explain that example in terms that we hope will be useful for the ring theory community and beyond. Along the way, we give motivation for some of the choices in its construction, compress unwieldy notation, remove extraneous aspects of the proof, and provide a line of provenance for some of its ideas.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "The Serre Property for Leavitt Path Algebras of Arbitrary Graphs",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.04704",
+    "guid": "oai:arXiv.org:2612.04704v1",
+    "author": "Kulumani M Rangaswamy",
+    "thumbnail": "",
+    "description": "arXiv:2612.04704v1 Announce Type: new \nAbstract: A ring with identity has the Serre property if every finitely generated projective module is free. Hazrat and the author determined the Leavitt path algebras of finite graphs with this property. We extend this to arbitrary graphs. As such algebras need not be unital, we define the Serre property for rings with local units via U-free modules, imposing the condition for every set of local units. For graphs with finitely many vertices, the property forces the graph to be finite. For graphs with infinitely many vertices, it holds exactly when the algebra is purely infinite simple with its Grothendieck group zero.",
+    "content": "arXiv:2612.04704v1 Announce Type: new \nAbstract: A ring with identity has the Serre property if every finitely generated projective module is free. Hazrat and the author determined the Leavitt path algebras of finite graphs with this property. We extend this to arbitrary graphs. As such algebras need not be unital, we define the Serre property for rings with local units via U-free modules, imposing the condition for every set of local units. For graphs with finitely many vertices, the property forces the graph to be finite. For graphs with infinitely many vertices, it holds exactly when the algebra is purely infinite simple with its Grothendieck group zero.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Commuting graphs of finite-dimensional flexible composition algebras",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.04576",
+    "guid": "oai:arXiv.org:2612.04576v1",
+    "author": "Svetlana Zhilina, Danil Pavlinov",
+    "thumbnail": "",
+    "description": "arXiv:2612.04576v1 Announce Type: new \nAbstract: Commuting graphs of finite-dimensional flexible composition algebras over an arbitrary field $\\mathbb{F}$ are considered: their connected components are described, and their diameters are computed. Such algebras are either Hurwitz or symmetric composition algebras, and the latter consist of Okubo algebras and forms of para-Hurwitz algebras.\n  The most interesting and difficult case is provided by Okubo algebras, where the main result relies upon two key statements. First, it is shown that, given an arbitrary nonzero element $x$, at least one of the following two possibilities holds: its centralizer either coincides with the two-dimensional subalgebra $\\operatorname{alg} \\langle x \\rangle$ generated by $x$, or contains an element $y$ such that $\\operatorname{alg} \\langle y \\rangle$ is one-dimensional. Second, it is proved that if each of the two elements generates a one-dimensional subalgebra, then their centralizers have nonzero intersection.",
+    "content": "arXiv:2612.04576v1 Announce Type: new \nAbstract: Commuting graphs of finite-dimensional flexible composition algebras over an arbitrary field $\\mathbb{F}$ are considered: their connected components are described, and their diameters are computed. Such algebras are either Hurwitz or symmetric composition algebras, and the latter consist of Okubo algebras and forms of para-Hurwitz algebras.\n  The most interesting and difficult case is provided by Okubo algebras, where the main result relies upon two key statements. First, it is shown that, given an arbitrary nonzero element $x$, at least one of the following two possibilities holds: its centralizer either coincides with the two-dimensional subalgebra $\\operatorname{alg} \\langle x \\rangle$ generated by $x$, or contains an element $y$ such that $\\operatorname{alg} \\langle y \\rangle$ is one-dimensional. Second, it is proved that if each of the two elements generates a one-dimensional subalgebra, then their centralizers have nonzero intersection.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Deck Groupoids of Link Complements",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.04561",
+    "guid": "oai:arXiv.org:2612.04561v1",
+    "author": "Xerxes D. Arsiwalla, Louis H. Kauffman",
+    "thumbnail": "",
+    "description": "arXiv:2612.04561v1 Announce Type: cross \nAbstract: Deck groupoids were recently constructed synthetically (in the context of multivariate Alexander quandles) as disjoint unions of delooping groupoids of Deck subgroups corresponding to individual link components. Here, we provide the topological origin of these groupoids, showing how they arise naturally from the fundamental groupoid $\\Pi(L)$, rather than the fundamental group, of the link complement of $S^3$. Along the way, we also identify vertex and peripheral subgroupoids of $\\Pi(L)$, which encapsulate rich peripheral and meridional data of the link complement. Finally, we show that the $i$-th vertex group of the Deck groupoid can be interpreted as the Deck group of the $i$-th coordinate-wise cyclic cover.",
+    "content": "arXiv:2612.04561v1 Announce Type: cross \nAbstract: Deck groupoids were recently constructed synthetically (in the context of multivariate Alexander quandles) as disjoint unions of delooping groupoids of Deck subgroups corresponding to individual link components. Here, we provide the topological origin of these groupoids, showing how they arise naturally from the fundamental groupoid $\\Pi(L)$, rather than the fundamental group, of the link complement of $S^3$. Along the way, we also identify vertex and peripheral subgroupoids of $\\Pi(L)$, which encapsulate rich peripheral and meridional data of the link complement. Finally, we show that the $i$-th vertex group of the Deck groupoid can be interpreted as the Deck group of the $i$-th coordinate-wise cyclic cover.",
+    "enclosure": {},
+    "categories": [
+      "math.GT",
+      "math.AT",
+      "math.CT",
+      "math.GR",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Semirings with Modular Lattices of (Subtractive) Ideals",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.04556",
+    "guid": "oai:arXiv.org:2612.04556v1",
+    "author": "Jawad Abuhlail",
+    "thumbnail": "",
+    "description": "arXiv:2612.04556v1 Announce Type: new \nAbstract: The lattices $\\mathfrak{I}(S)$ ($\\mathfrak{K}(S)$)\\ of (subtractive) ideals of any semiring is complete but not necessarily modular even for commutative additively idempotent semirings. We call a semiring $S$ \\emph{bi-modular} ($% k $\\emph{-bi-modular}) iff $\\mathfrak{I}(S)$ ($\\mathfrak{K}(S)$) is modular. We investigate two main classes of $k$-bi-modular semirings, namely the \\emph{bi-Kuratowski semirings} and the \\emph{bi-nucleus semirings} whose intersection contains \\emph{properly} the class of bi-subtractive semirings. We provide several characterizations of these semirings and illustrate our results with numerous examples and counterexamples. Moreover, we provide one-sided versions of our main results for non-commutative semirings using (subtractive) left/right ideals and provide counterexamples showing that these notions are \\emph{not} left/right symmetric and that some results for some \\emph{bi-notions} fail to have one-sided versions.",
+    "content": "arXiv:2612.04556v1 Announce Type: new \nAbstract: The lattices $\\mathfrak{I}(S)$ ($\\mathfrak{K}(S)$)\\ of (subtractive) ideals of any semiring is complete but not necessarily modular even for commutative additively idempotent semirings. We call a semiring $S$ \\emph{bi-modular} ($% k $\\emph{-bi-modular}) iff $\\mathfrak{I}(S)$ ($\\mathfrak{K}(S)$) is modular. We investigate two main classes of $k$-bi-modular semirings, namely the \\emph{bi-Kuratowski semirings} and the \\emph{bi-nucleus semirings} whose intersection contains \\emph{properly} the class of bi-subtractive semirings. We provide several characterizations of these semirings and illustrate our results with numerous examples and counterexamples. Moreover, we provide one-sided versions of our main results for non-commutative semirings using (subtractive) left/right ideals and provide counterexamples showing that these notions are \\emph{not} left/right symmetric and that some results for some \\emph{bi-notions} fail to have one-sided versions.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "The geometric classification of left-symmetric algebras and superalgebras",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03379",
+    "guid": "oai:arXiv.org:2612.03379v2",
+    "author": "Kobiljon Abdurasulov, Nigora Daukeyeva, Azamat Saydaliyev",
+    "thumbnail": "",
+    "description": "arXiv:2612.03379v2 Announce Type: replace \nAbstract: We study the geometric classification of complex left-symmetric algebras and left-symmetric superalgebras in low dimensions. Based on the algebraic classifications of $3$-dimensional left-symmetric algebras (due to Bai, together with the classical classification of $3$-dimensional commutative associative algebras) and of $2$- and $3$-dimensional left-symmetric superalgebras (due to Zhang and Bai), we describe the irreducible components of the corresponding varieties. On the way, we correct some inaccuracies of these algebraic classifications; in particular, we add a one-parameter family of left-symmetric algebras which is missing in the list of Bai and a family of left-symmetric superalgebras which is missing in the list of Zhang and Bai. For the variety of $3$-dimensional left-symmetric algebras, we show that its dimension is $10$ and that it has $19$ irreducible components; six of them are the orbit closures of rigid algebras. For left-symmetric superalgebras of dimensions $(1|1)$, $(1|2)$ and $(2|1)$, we describe the irreducible components, compute their dimensions and identify the rigid superalgebras: the corresponding varieties have dimensions $2$, $5$ and $6$, and they have $3$, $8$ and $10$ irreducible components, respectively; each of them contains exactly one rigid superalgebra.",
+    "content": "arXiv:2612.03379v2 Announce Type: replace \nAbstract: We study the geometric classification of complex left-symmetric algebras and left-symmetric superalgebras in low dimensions. Based on the algebraic classifications of $3$-dimensional left-symmetric algebras (due to Bai, together with the classical classification of $3$-dimensional commutative associative algebras) and of $2$- and $3$-dimensional left-symmetric superalgebras (due to Zhang and Bai), we describe the irreducible components of the corresponding varieties. On the way, we correct some inaccuracies of these algebraic classifications; in particular, we add a one-parameter family of left-symmetric algebras which is missing in the list of Bai and a family of left-symmetric superalgebras which is missing in the list of Zhang and Bai. For the variety of $3$-dimensional left-symmetric algebras, we show that its dimension is $10$ and that it has $19$ irreducible components; six of them are the orbit closures of rigid algebras. For left-symmetric superalgebras of dimensions $(1|1)$, $(1|2)$ and $(2|1)$, we describe the irreducible components, compute their dimensions and identify the rigid superalgebras: the corresponding varieties have dimensions $2$, $5$ and $6$, and they have $3$, $8$ and $10$ irreducible components, respectively; each of them contains exactly one rigid superalgebra.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Symmetric invariants and the center of the universal enveloping algebra of the modular Witt--Jacobson algebra $W_2$",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.02293",
+    "guid": "oai:arXiv.org:2612.02293v2",
+    "author": "Leonid Bedratyuk",
+    "thumbnail": "",
+    "description": "arXiv:2612.02293v2 Announce Type: replace \nAbstract: Let $\\kk$ be an algebraically closed field of characteristic $p>2$ and $L=W_2=\\Der_{\\kk}\\bigl(\\kk[x,y]/(x^p,y^p)\\bigr)$. Using a differential realization of the coadjoint module, we construct two homogeneous symmetric invariants $I_1,I_2$ of degrees $p+1$ and $p(p-1)$. For them, we find central lifts $z_1,z_2\\in U(L)$ with principal PBW symbols $I_1,I_2$. We prove the equalities $$ S(L)^L=S(L)^p[I_1,I_2], \\qquad Z(U(L))=Z_p[z_1,z_2], $$ where $Z_p$ is the $p$-center of $U(L)$. Both algebras are free modules of rank $p^2$ over $S(L)^p$ and $Z_p$, respectively, and $\\operatorname{gr}Z(U(L))=S(L)^L$. The proof of the generation of symmetric invariants uses a two-dimensional linear subspace of $L^*$, all nonzero points of which are regular, a comparison of the Jacobian form of the invariants with the form constructed from Pfaffian minors, and Skryabin's theorem. We formulate a general criterion for central lifting for finite-dimensional $\\mathbb{Z}$-graded Lie algebras, based on Hopf operators and not requiring a restricted structure. For $W_2$, this criterion gives lifts of $I_1,I_2$ for $p\\geq5$. In characteristic $3$, central lifts are constructed using the antipode and explicit corrections of lower PBW degrees.",
+    "content": "arXiv:2612.02293v2 Announce Type: replace \nAbstract: Let $\\kk$ be an algebraically closed field of characteristic $p>2$ and $L=W_2=\\Der_{\\kk}\\bigl(\\kk[x,y]/(x^p,y^p)\\bigr)$. Using a differential realization of the coadjoint module, we construct two homogeneous symmetric invariants $I_1,I_2$ of degrees $p+1$ and $p(p-1)$. For them, we find central lifts $z_1,z_2\\in U(L)$ with principal PBW symbols $I_1,I_2$. We prove the equalities $$ S(L)^L=S(L)^p[I_1,I_2], \\qquad Z(U(L))=Z_p[z_1,z_2], $$ where $Z_p$ is the $p$-center of $U(L)$. Both algebras are free modules of rank $p^2$ over $S(L)^p$ and $Z_p$, respectively, and $\\operatorname{gr}Z(U(L))=S(L)^L$. The proof of the generation of symmetric invariants uses a two-dimensional linear subspace of $L^*$, all nonzero points of which are regular, a comparison of the Jacobian form of the invariants with the form constructed from Pfaffian minors, and Skryabin's theorem. We formulate a general criterion for central lifting for finite-dimensional $\\mathbb{Z}$-graded Lie algebras, based on Hopf operators and not requiring a restricted structure. For $W_2$, this criterion gives lifts of $I_1,I_2$ for $p\\geq5$. In characteristic $3$, central lifts are constructed using the antipode and explicit corrections of lower PBW degrees.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Which groups are automorphism groups of racks?",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.01235",
+    "guid": "oai:arXiv.org:2612.01235v2",
+    "author": "Gigel Militaru",
+    "thumbnail": "",
+    "description": "arXiv:2612.01235v2 Announce Type: replace-cross \nAbstract: Every group is the automorphism group of a graph, of a field and even of a set-theoretic solution of the quantum Yang--Baxter equation. We show that this is no longer true for racks and quandles: the quaternion group $Q_8$ is not the automorphism group of any rack and it is the smallest group with this property. In the terminology of L\\'aszl\\'o Babai, the categories of racks and of quandles are therefore neither universal nor finitely universal. More generally, a non-abelian group $G$ is never the automorphism group of a rack if some element $z \\neq 1$ belongs to every cyclic subgroup of $G$ generated by a non-central element; this is the case, for instance, for all generalized quaternion groups and all Hamiltonian groups. We also prove that the dicyclic group ${\\rm Dic}_n$ of order $4n$ is the automorphism group of a rack if and only if $n$ is odd. On the positive side, we prove that the dihedral groups, the alternating groups, and the centralizers of finite families of pairwise commuting and pairwise non-conjugate non-identity permutations of a finite set are automorphism groups of finite quandles. In particular, every finite abelian group is the automorphism group of a finite quandle.",
+    "content": "arXiv:2612.01235v2 Announce Type: replace-cross \nAbstract: Every group is the automorphism group of a graph, of a field and even of a set-theoretic solution of the quantum Yang--Baxter equation. We show that this is no longer true for racks and quandles: the quaternion group $Q_8$ is not the automorphism group of any rack and it is the smallest group with this property. In the terminology of L\\'aszl\\'o Babai, the categories of racks and of quandles are therefore neither universal nor finitely universal. More generally, a non-abelian group $G$ is never the automorphism group of a rack if some element $z \\neq 1$ belongs to every cyclic subgroup of $G$ generated by a non-central element; this is the case, for instance, for all generalized quaternion groups and all Hamiltonian groups. We also prove that the dicyclic group ${\\rm Dic}_n$ of order $4n$ is the automorphism group of a rack if and only if $n$ is odd. On the positive side, we prove that the dihedral groups, the alternating groups, and the centralizers of finite families of pairwise commuting and pairwise non-conjugate non-identity permutations of a finite set are automorphism groups of finite quandles. In particular, every finite abelian group is the automorphism group of a finite quandle.",
+    "enclosure": {},
+    "categories": [
+      "math.GR",
+      "math.GT",
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2612.00720",
+    "guid": "oai:arXiv.org:2612.00720v3",
+    "author": "Tejasvi Singh Tomar",
+    "thumbnail": "",
+    "description": "arXiv:2612.00720v3 Announce Type: replace-cross \nAbstract: Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional. Inner product modulo a prime $q$ on $k$-bit inputs needs $2^{\\Omega(k)}$ gates in depth-two circuits whose top gate is a $\\mathrm{MOD}_m$ gate, for fixed $m$ coprime to $q$ such as $6$, and whose bottom gates depend on one linear form with bounded integer weights. $\\mathrm{MOD}_q$ needs $2^{\\Omega(n)}$ gates in $\\mathrm{MOD}_m\\circ\\mathrm{MOD}_{m'}$ circuits, such as $\\mathrm{MOD}_{15}\\circ\\mathrm{MOD}_2$, when $q$ is coprime to $mm'$. Polynomial lower bounds hold against $\\mathrm{MOD}_m\\circ\\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, \"Euclidean geometry in the asymptotic spectrum of tensors\". Under it, depth-two circuits need $N^{(1+\\sqrt{2})/2}$ wires for Kronecker products of invertible $2\\times 2$ matrices with nonzero entries over any field, and in unbounded depth every invertible nonmonomial $2\\times 2$ Kronecker power of order $N$ needs $\\Omega(N\\sqrt{\\log N})$ gates over every field; an example is the Sierpinski matrix in XOR circuits. Unconditionally, $N(\\log N)^{1/2+o(1)}$ gates suffice for these Kronecker powers. Via the approach of Alman and Li, Boolean inner product, an $\\mathrm{AC}^0$ function, needs $2^{\\Omega(n)}$ gates in $\\mathrm{SUM}\\circ\\mathrm{ETHR}$ and $\\mathrm{MOD}_p\\circ\\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.",
+    "content": "arXiv:2612.00720v3 Announce Type: replace-cross \nAbstract: Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional. Inner product modulo a prime $q$ on $k$-bit inputs needs $2^{\\Omega(k)}$ gates in depth-two circuits whose top gate is a $\\mathrm{MOD}_m$ gate, for fixed $m$ coprime to $q$ such as $6$, and whose bottom gates depend on one linear form with bounded integer weights. $\\mathrm{MOD}_q$ needs $2^{\\Omega(n)}$ gates in $\\mathrm{MOD}_m\\circ\\mathrm{MOD}_{m'}$ circuits, such as $\\mathrm{MOD}_{15}\\circ\\mathrm{MOD}_2$, when $q$ is coprime to $mm'$. Polynomial lower bounds hold against $\\mathrm{MOD}_m\\circ\\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, \"Euclidean geometry in the asymptotic spectrum of tensors\". Under it, depth-two circuits need $N^{(1+\\sqrt{2})/2}$ wires for Kronecker products of invertible $2\\times 2$ matrices with nonzero entries over any field, and in unbounded depth every invertible nonmonomial $2\\times 2$ Kronecker power of order $N$ needs $\\Omega(N\\sqrt{\\log N})$ gates over every field; an example is the Sierpinski matrix in XOR circuits. Unconditionally, $N(\\log N)^{1/2+o(1)}$ gates suffice for these Kronecker powers. Via the approach of Alman and Li, Boolean inner product, an $\\mathrm{AC}^0$ function, needs $2^{\\Omega(n)}$ gates in $\\mathrm{SUM}\\circ\\mathrm{ETHR}$ and $\\mathrm{MOD}_p\\circ\\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "cs.CC",
+      "cs.DM",
+      "cs.DS",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Stability for $K_{2}$ functor of simply-laced Chevalley groups over Laurent polynomial rings",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2611.37803",
+    "guid": "oai:arXiv.org:2611.37803v2",
+    "author": "Chandan Bhaumik",
+    "thumbnail": "",
+    "description": "arXiv:2611.37803v2 Announce Type: replace-cross \nAbstract: This article is devoted to establishing stability theorems for the $K_{2}$-functor of Chevalley groups $G(\\Phi,-)$ of simply-laced type root systems $\\Phi$ over Laurent polynomial extensions of a Noetherian domain. As an application, we obtain a $K_2$-homotopy invariance property for Laurent polynomial rings.",
+    "content": "arXiv:2611.37803v2 Announce Type: replace-cross \nAbstract: This article is devoted to establishing stability theorems for the $K_{2}$-functor of Chevalley groups $G(\\Phi,-)$ of simply-laced type root systems $\\Phi$ over Laurent polynomial extensions of a Noetherian domain. As an application, we obtain a $K_2$-homotopy invariance property for Laurent polynomial rings.",
+    "enclosure": {},
+    "categories": [
+      "math.KT",
+      "math.GR",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "$\\mathcal{PGF}=\\mathcal{GP}$ for algebras finite over commutative Noetherian rings",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2611.28900",
+    "guid": "oai:arXiv.org:2611.28900v2",
+    "author": "Yuhui Hua, Shun-Jie Li, Chencheng Zhang",
+    "thumbnail": "",
+    "description": "arXiv:2611.28900v2 Announce Type: replace-cross \nAbstract: Let $S$ be a commutative Noetherian ring, $A$ be a finite $S$-algebra, i.e., $A$ is finitely generated as an $S$-module. We prove that an $A$-module is projectively coresolved Gorenstein flat if and only if it is Gorenstein projective. In other words, $\\mathcal{PGF}(A)=\\mathcal{GP}(A)$.",
+    "content": "arXiv:2611.28900v2 Announce Type: replace-cross \nAbstract: Let $S$ be a commutative Noetherian ring, $A$ be a finite $S$-algebra, i.e., $A$ is finitely generated as an $S$-module. We prove that an $A$-module is projectively coresolved Gorenstein flat if and only if it is Gorenstein projective. In other words, $\\mathcal{PGF}(A)=\\mathcal{GP}(A)$.",
+    "enclosure": {},
+    "categories": [
+      "math.AC",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "All totally real abelian number fields of class number one are Euclidean",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2610.24900",
+    "guid": "oai:arXiv.org:2610.24900v3",
+    "author": "Harald Grobner",
+    "thumbnail": "",
+    "description": "arXiv:2610.24900v3 Announce Type: replace-cross \nAbstract: It is a famous result of Narkiewicz that there are at most two real quadratic and at most one totally real cubic Galois extensions $K/\\mathbb Q$, whose ring of integers $\\mathcal O_K$ is a unique factorization domain (UFD), but not Euclidean. As predicted by another famous result due to Weinberger, these exceptions should in fact not exist, as their existence would contradict a version of the Extended Riemann hypothesis. Building on recent spectacular progress on the (Quasi-)Riemann hypothesis for Hecke characters, in this short note we close the above final gap provided by Narkiewicz's result, and show, more generally, that the ring of integers $\\mathcal O_K$ of any totally real abelian number field $K$ is a UFD, if and only if it is Euclidean. By referring to an additional announced uniform zero-free half-plane for general Dedekind zeta functions, we also establish the corresponding result for certain explicit new families of non-Galois cubic, quartic and quintic fields of unit rank one or two.",
+    "content": "arXiv:2610.24900v3 Announce Type: replace-cross \nAbstract: It is a famous result of Narkiewicz that there are at most two real quadratic and at most one totally real cubic Galois extensions $K/\\mathbb Q$, whose ring of integers $\\mathcal O_K$ is a unique factorization domain (UFD), but not Euclidean. As predicted by another famous result due to Weinberger, these exceptions should in fact not exist, as their existence would contradict a version of the Extended Riemann hypothesis. Building on recent spectacular progress on the (Quasi-)Riemann hypothesis for Hecke characters, in this short note we close the above final gap provided by Narkiewicz's result, and show, more generally, that the ring of integers $\\mathcal O_K$ of any totally real abelian number field $K$ is a UFD, if and only if it is Euclidean. By referring to an additional announced uniform zero-free half-plane for general Dedekind zeta functions, we also establish the corresponding result for certain explicit new families of non-Galois cubic, quartic and quintic fields of unit rank one or two.",
+    "enclosure": {},
+    "categories": [
+      "math.NT",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "K\\\"ahlerian oxidation and reduction of Lie algebras with K\\\"ahler structures",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2609.26417",
+    "guid": "oai:arXiv.org:2609.26417v3",
+    "author": "Mustapha Bachaou, Ignacio Bajo, Mohamed Louzari",
+    "thumbnail": "",
+    "description": "arXiv:2609.26417v3 Announce Type: replace-cross \nAbstract: A K\\\"ahler structure on a real Lie algebra $\\mathfrak{g}$ is a pair $(\\omega, J)$ of a 2-cocycle and a complex structure on $\\mathfrak{g}$ which are compatible in the sense that $J$ is skew-symmetric with respect to $\\omega$. This paper investigates K\\\"ahler structures on Lie algebras, with a particular focus on the nilpotent case. We introduce an algebraic framework for the K\\\"ahlerian reduction and oxidation of Lie algebras by one-dimensional and two-dimensional ideals. Our main structural result demonstrates that every indecomposable, quasi-nilpotent K\\\"ahlerian nilpotent Lie algebra of dimension greater than four can be inductively reconstructed through a finite sequence of K\\\"ahlerian central oxidations by planes. This reduction sequence originates from a base algebra that is either $\\{0\\}$, $\\mathbb{R}^2$, or one admitting a strongly non-nilpotent complex structure. Moreover, if the complex structure is nilpotent, all intermediate reductions also have a nilpotent complex structure.",
+    "content": "arXiv:2609.26417v3 Announce Type: replace-cross \nAbstract: A K\\\"ahler structure on a real Lie algebra $\\mathfrak{g}$ is a pair $(\\omega, J)$ of a 2-cocycle and a complex structure on $\\mathfrak{g}$ which are compatible in the sense that $J$ is skew-symmetric with respect to $\\omega$. This paper investigates K\\\"ahler structures on Lie algebras, with a particular focus on the nilpotent case. We introduce an algebraic framework for the K\\\"ahlerian reduction and oxidation of Lie algebras by one-dimensional and two-dimensional ideals. Our main structural result demonstrates that every indecomposable, quasi-nilpotent K\\\"ahlerian nilpotent Lie algebra of dimension greater than four can be inductively reconstructed through a finite sequence of K\\\"ahlerian central oxidations by planes. This reduction sequence originates from a base algebra that is either $\\{0\\}$, $\\mathbb{R}^2$, or one admitting a strongly non-nilpotent complex structure. Moreover, if the complex structure is nilpotent, all intermediate reductions also have a nilpotent complex structure.",
+    "enclosure": {},
+    "categories": [
+      "math.DG",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Inverse theorems and non-arithmetic critical pairs for restricted sumsets in $\\mathbb{Z}_p$",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2609.10148",
+    "guid": "oai:arXiv.org:2609.10148v5",
+    "author": "Jiantao Li, Haobo Long, Xinyi Liang",
+    "thumbnail": "",
+    "description": "arXiv:2609.10148v5 Announce Type: replace-cross \nAbstract: Let $A,B\\subset\\mathbb{Z}_p$ be nonempty with $|A|\\neq|B|$, and let $A\\rplus B$ be the set of sums $a+b$ with $a\\in A$, $b\\in B$ and $a\\neq b$. Alon, Nathanson and Ruzsa proved $|A\\rplus B|\\ge\\min\\{p,|A|+|B|-2\\}$. Liu and Qian conjectured that when $|A|+|B|\\le p$ equality forces $A$ and $B$ to be arithmetic progressions with a common difference, with $B$ the first or the last $|B|$ terms of $A$. We refute the conjecture. For every prime $p\\ge11$ there is a critical pair with $|A|+|B|=p$, $A+B=\\mathbb{Z}_p$ and neither set an arithmetic progression, and for $p=13$ one with $|A|+|B|=p-2$.\n  These pairs satisfy $|A|+2|B|\\ge p+2$, and the inequality $|A+B|\\le|A\\rplus B|+|A\\cap B|$ shows that no counterexample can do better. We conjecture that every critical pair with $|A|+2|B|\\le p+1$ is arithmetic, and prove this when $|A+B|=|A|+|B|-1$. In the conjectured range the statement is equivalent to the minimality of the ordinary sumset, to a defect of one element, and to the emptiness of the band $|A|+|B|\\le|A+B|\\le p-1$. We also describe all critical pairs with $A+B=\\mathbb{Z}_p$ at $p=|A|+2|B|-2$, and prove that every critical pair satisfies $|A\\cap(A+t)|\\ge|A|-|B|$ for $t\\in B-B$ and that one with a uniquely represented restricted sum is arithmetic whenever all critical pairs with a smaller second set are.",
+    "content": "arXiv:2609.10148v5 Announce Type: replace-cross \nAbstract: Let $A,B\\subset\\mathbb{Z}_p$ be nonempty with $|A|\\neq|B|$, and let $A\\rplus B$ be the set of sums $a+b$ with $a\\in A$, $b\\in B$ and $a\\neq b$. Alon, Nathanson and Ruzsa proved $|A\\rplus B|\\ge\\min\\{p,|A|+|B|-2\\}$. Liu and Qian conjectured that when $|A|+|B|\\le p$ equality forces $A$ and $B$ to be arithmetic progressions with a common difference, with $B$ the first or the last $|B|$ terms of $A$. We refute the conjecture. For every prime $p\\ge11$ there is a critical pair with $|A|+|B|=p$, $A+B=\\mathbb{Z}_p$ and neither set an arithmetic progression, and for $p=13$ one with $|A|+|B|=p-2$.\n  These pairs satisfy $|A|+2|B|\\ge p+2$, and the inequality $|A+B|\\le|A\\rplus B|+|A\\cap B|$ shows that no counterexample can do better. We conjecture that every critical pair with $|A|+2|B|\\le p+1$ is arithmetic, and prove this when $|A+B|=|A|+|B|-1$. In the conjectured range the statement is equivalent to the minimality of the ordinary sumset, to a defect of one element, and to the emptiness of the band $|A|+|B|\\le|A+B|\\le p-1$. We also describe all critical pairs with $A+B=\\mathbb{Z}_p$ at $p=|A|+2|B|-2$, and prove that every critical pair satisfies $|A\\cap(A+t)|\\ge|A|-|B|$ for $t\\in B-B$ and that one with a uniquely represented restricted sum is arithmetic whenever all critical pairs with a smaller second set are.",
+    "enclosure": {},
+    "categories": [
+      "math.NT",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "The geometric classification of left-symmetric algebras and superalgebras",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2607.28254",
+    "guid": "oai:arXiv.org:2607.28254v2",
+    "author": "Kobiljon Abdurasulov, Nigora Daukeyeva, Azamat Saydaliyev",
+    "thumbnail": "",
+    "description": "arXiv:2607.28254v2 Announce Type: replace \nAbstract: We study the geometric classification of complex left-symmetric algebras and left-symmetric superalgebras in low dimensions. Based on the algebraic classifications of $3$-dimensional left-symmetric algebras (due to Bai, together with the classical classification of $3$-dimensional commutative associative algebras) and of $2$- and $3$-dimensional left-symmetric superalgebras (due to Zhang and Bai), we describe the irreducible components of the corresponding varieties. On the way, we correct some inaccuracies of these algebraic classifications; in particular, we add a one-parameter family of left-symmetric algebras which is missing in the list of Bai and a family of left-symmetric superalgebras which is missing in the list of Zhang and Bai. For the variety of $3$-dimensional left-symmetric algebras, we show that its dimension is $10$ and that it has $19$ irreducible components; six of them are the orbit closures of rigid algebras. For left-symmetric superalgebras of dimensions $(1|1)$, $(1|2)$ and $(2|1)$, we describe the irreducible components, compute their dimensions and identify the rigid superalgebras: the corresponding varieties have dimensions $2$, $5$ and $6$, and they have $3$, $8$ and $10$ irreducible components, respectively; each of them contains exactly one rigid superalgebra.",
+    "content": "arXiv:2607.28254v2 Announce Type: replace \nAbstract: We study the geometric classification of complex left-symmetric algebras and left-symmetric superalgebras in low dimensions. Based on the algebraic classifications of $3$-dimensional left-symmetric algebras (due to Bai, together with the classical classification of $3$-dimensional commutative associative algebras) and of $2$- and $3$-dimensional left-symmetric superalgebras (due to Zhang and Bai), we describe the irreducible components of the corresponding varieties. On the way, we correct some inaccuracies of these algebraic classifications; in particular, we add a one-parameter family of left-symmetric algebras which is missing in the list of Bai and a family of left-symmetric superalgebras which is missing in the list of Zhang and Bai. For the variety of $3$-dimensional left-symmetric algebras, we show that its dimension is $10$ and that it has $19$ irreducible components; six of them are the orbit closures of rigid algebras. For left-symmetric superalgebras of dimensions $(1|1)$, $(1|2)$ and $(2|1)$, we describe the irreducible components, compute their dimensions and identify the rigid superalgebras: the corresponding varieties have dimensions $2$, $5$ and $6$, and they have $3$, $8$ and $10$ irreducible components, respectively; each of them contains exactly one rigid superalgebra.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "The Multisign Algebra: A Generalization of the Sign Concept",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2512.05421",
+    "guid": "oai:arXiv.org:2512.05421v3",
+    "author": "Sebasti\\'an Aliaga-Rojas, Pamela Landero-Sep\\'ulveda, Mario Inostroza-Ponta",
+    "thumbnail": "",
+    "description": "arXiv:2512.05421v3 Announce Type: replace \nAbstract: We introduce Multisign Algebra, a generalization of the classical sign concept in which each nonzero element combines a magnitude with one of $s\\geq2$ discrete signs. We extend a single-valued additive construction on metric spiders to abstract magnitude monoids and equip the resulting numerical system with an internal multiplication. Under addition, elements with distinct signs and equal magnitudes sum to zero. Addition is commutative and satisfies signed-associativity, while each nonzero element admits exactly $s-1$ bilateral additive inverses. We prove that this number attains the upper bound imposed by the axioms of an $n$i-signed-group on the same canonically labelled multisign set with zero as its identity. We characterize the $\\binom{s}{2}$ maximal associative additive subsemigroups as abelian groups isomorphic to the Grothendieck group of the magnitude monoid and establish that equations of the form $x\\oplus u=v$ admit either one or $s-1$ solutions. Multiplication is associative, commutative, and distributive over addition, and the group of nonzero elements under multiplication is isomorphic to $\\mathbb{Z}/s\\mathbb{Z}\\times P^{\\times}$, where $P^{\\times}$ is the multiplicative group of nonzero magnitudes. We characterize multiplicative orders and roots, and show that multiplication by nonzero elements induces automorphisms of the additive structure. We define generalized rings, fields, modules, vector spaces, and algebras with a prescribed number of bilateral additive inverses per nonzero element. We prove that the full magnitude assumptions characterize the nonnegative cones of ordered fields and that the two-sign construction over such a cone recovers the corresponding ordered field. Finally, we establish that the multisign construction contains a classical subfield sharing its multiplicative identity if and only if $s$ is even.",
+    "content": "arXiv:2512.05421v3 Announce Type: replace \nAbstract: We introduce Multisign Algebra, a generalization of the classical sign concept in which each nonzero element combines a magnitude with one of $s\\geq2$ discrete signs. We extend a single-valued additive construction on metric spiders to abstract magnitude monoids and equip the resulting numerical system with an internal multiplication. Under addition, elements with distinct signs and equal magnitudes sum to zero. Addition is commutative and satisfies signed-associativity, while each nonzero element admits exactly $s-1$ bilateral additive inverses. We prove that this number attains the upper bound imposed by the axioms of an $n$i-signed-group on the same canonically labelled multisign set with zero as its identity. We characterize the $\\binom{s}{2}$ maximal associative additive subsemigroups as abelian groups isomorphic to the Grothendieck group of the magnitude monoid and establish that equations of the form $x\\oplus u=v$ admit either one or $s-1$ solutions. Multiplication is associative, commutative, and distributive over addition, and the group of nonzero elements under multiplication is isomorphic to $\\mathbb{Z}/s\\mathbb{Z}\\times P^{\\times}$, where $P^{\\times}$ is the multiplicative group of nonzero magnitudes. We characterize multiplicative orders and roots, and show that multiplication by nonzero elements induces automorphisms of the additive structure. We define generalized rings, fields, modules, vector spaces, and algebras with a prescribed number of bilateral additive inverses per nonzero element. We prove that the full magnitude assumptions characterize the nonnegative cones of ordered fields and that the two-sign construction over such a cone recovers the corresponding ordered field. Finally, we establish that the multisign construction contains a classical subfield sharing its multiplicative identity if and only if $s$ is even.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Encoding syntactic objects and Merge operations in function spaces",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2507.13501",
+    "guid": "oai:arXiv.org:2507.13501v3",
+    "author": "Matilde Marcolli, Robert C. Berwick",
+    "thumbnail": "",
+    "description": "arXiv:2507.13501v3 Announce Type: replace-cross \nAbstract: We provide a mathematical argument showing that, given a representation of lexical items as functions (wavelets, for instance) in some function space, it is possible to construct a faithful representation of arbitrary syntactic objects in the same function space. This space can be endowed with a commutative non-associative semiring structure built using the second Renyi entropy. The resulting representation of syntactic objects is compatible with the magma structure. The resulting set of functions is an algebra over an operad, where the operations in the operad model circuits that transform the input wave forms into a combined output that encodes the syntactic structure. The action of Merge on workspaces is faithfully implemented as action on these circuits, through a coproduct and a Hopf algebra Markov chain. The results obtained here provide a constructive argument showing the theoretical possibility of a neurocomputational realization of the core computational structure of syntax. We also present a particular case of this general construction where this type of realization of Merge is implemented as a cross frequency phase synchronization on sinusoidal waves. This also shows that Merge can be expressed in terms of the successor function of a semiring, thus clarifying the well known observation of its similarities with the successor function of arithmetic.",
+    "content": "arXiv:2507.13501v3 Announce Type: replace-cross \nAbstract: We provide a mathematical argument showing that, given a representation of lexical items as functions (wavelets, for instance) in some function space, it is possible to construct a faithful representation of arbitrary syntactic objects in the same function space. This space can be endowed with a commutative non-associative semiring structure built using the second Renyi entropy. The resulting representation of syntactic objects is compatible with the magma structure. The resulting set of functions is an algebra over an operad, where the operations in the operad model circuits that transform the input wave forms into a combined output that encodes the syntactic structure. The action of Merge on workspaces is faithfully implemented as action on these circuits, through a coproduct and a Hopf algebra Markov chain. The results obtained here provide a constructive argument showing the theoretical possibility of a neurocomputational realization of the core computational structure of syntax. We also present a particular case of this general construction where this type of realization of Merge is implemented as a cross frequency phase synchronization on sinusoidal waves. This also shows that Merge can be expressed in terms of the successor function of a semiring, thus clarifying the well known observation of its similarities with the successor function of arithmetic.",
+    "enclosure": {},
+    "categories": [
+      "cs.CL",
+      "math.RA",
+      "q-bio.NC"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "$\\delta$-Novikov and $\\delta$-Novikov--Poisson algebras",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2505.08043",
+    "guid": "oai:arXiv.org:2505.08043v3",
+    "author": "Ivan Kaygorodov",
+    "thumbnail": "",
+    "description": "arXiv:2505.08043v3 Announce Type: replace \nAbstract: This article considers the structure and properties of $\\delta$-Novikov algebras, a generalization of Novikov algebras characterized by a scalar parameter $\\delta$. Unlike Novikov algebras, they have simple non-commutative finite-dimensional algebras for $\\delta=-1;$ on the other hand, for every $\\delta\\neq1$, not all of them embed into commutative associative algebras with a $\\delta$-derivation. We introduce $\\delta$-Novikov--Poisson algebras, extending several theorems from classical Novikov--Poisson algebras. For $\\delta\\neq1$, the commutator algebras of $\\delta$-Novikov algebras are metabelian Lie algebras, and every identity of these commutator algebras follows from the identities of metabelian Lie algebras. We construct $\\delta$-Poisson and transposed $\\delta$-Poisson algebras through $\\delta$-derivations on commutative associative algebras, and show that for every $\\delta$ there are transposed $(\\delta+1)$-Poisson algebras that cannot be embedded into $\\delta$-Novikov--Poisson algebras under the commutator product. Finally, we prove that the $\\delta$-Novikov operad is not Koszul for any value of $\\delta$, extending the known results for $\\delta=1$ and $\\delta=0$, and that a minimal ideal $I$ of a $\\delta$-Novikov algebra is simple or satisfies $I^2=0$.",
+    "content": "arXiv:2505.08043v3 Announce Type: replace \nAbstract: This article considers the structure and properties of $\\delta$-Novikov algebras, a generalization of Novikov algebras characterized by a scalar parameter $\\delta$. Unlike Novikov algebras, they have simple non-commutative finite-dimensional algebras for $\\delta=-1;$ on the other hand, for every $\\delta\\neq1$, not all of them embed into commutative associative algebras with a $\\delta$-derivation. We introduce $\\delta$-Novikov--Poisson algebras, extending several theorems from classical Novikov--Poisson algebras. For $\\delta\\neq1$, the commutator algebras of $\\delta$-Novikov algebras are metabelian Lie algebras, and every identity of these commutator algebras follows from the identities of metabelian Lie algebras. We construct $\\delta$-Poisson and transposed $\\delta$-Poisson algebras through $\\delta$-derivations on commutative associative algebras, and show that for every $\\delta$ there are transposed $(\\delta+1)$-Poisson algebras that cannot be embedded into $\\delta$-Novikov--Poisson algebras under the commutator product. Finally, we prove that the $\\delta$-Novikov operad is not Koszul for any value of $\\delta$, extending the known results for $\\delta=1$ and $\\delta=0$, and that a minimal ideal $I$ of a $\\delta$-Novikov algebra is simple or satisfies $I^2=0$.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "On compatibility of Koszul- and higher preprojective gradings",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/2411.13283",
+    "guid": "oai:arXiv.org:2411.13283v4",
+    "author": "Darius Dramburg, Mads Hustad Sand{\\o}y",
+    "thumbnail": "",
+    "description": "arXiv:2411.13283v4 Announce Type: replace-cross \nAbstract: We investigate compatibility of gradings for an almost Koszul or Koszul algebra $R$ that is also the higher preprojective algebra $\\Pi_{n+1}(A)$ of an $n$-hereditary algebra $A$. For an $n$-representation finite algebra $A$, we show that $A$ must be Koszul if $\\Pi_{n+1}(A)$ can be endowed with a $(p, n+1)$-Koszul grading for some $p \\geq 1$. For an $n$-representation infinite algebra $A$, we show that $A$ must be Koszul if $\\Pi_{n+1}(A)$ can be endowed with a Koszul grading. From this we deduce in both cases that a higher preprojective grading of an (almost) Koszul algebra $R = \\Pi_{n+1}(A)$ forms, up to an automorphism, a $\\mathbb{Z}^2$-grading with the (almost) Koszul grading. As an application, we show that $n$-APR tilting preserves the property of being Koszul for $n$-representation infinite algebras.",
+    "content": "arXiv:2411.13283v4 Announce Type: replace-cross \nAbstract: We investigate compatibility of gradings for an almost Koszul or Koszul algebra $R$ that is also the higher preprojective algebra $\\Pi_{n+1}(A)$ of an $n$-hereditary algebra $A$. For an $n$-representation finite algebra $A$, we show that $A$ must be Koszul if $\\Pi_{n+1}(A)$ can be endowed with a $(p, n+1)$-Koszul grading for some $p \\geq 1$. For an $n$-representation infinite algebra $A$, we show that $A$ must be Koszul if $\\Pi_{n+1}(A)$ can be endowed with a Koszul grading. From this we deduce in both cases that a higher preprojective grading of an (almost) Koszul algebra $R = \\Pi_{n+1}(A)$ forms, up to an automorphism, a $\\mathbb{Z}^2$-grading with the (almost) Koszul grading. As an application, we show that $n$-APR tilting preserves the property of being Koszul for $n$-representation infinite algebras.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Algebraic Holomorphic Functions on Graphs",
+    "pubDate": "2026-12-04 05:00:00",
+    "link": "https://arxiv.org/abs/1612.09036",
+    "guid": "oai:arXiv.org:1612.09036v2",
+    "author": "Hossein Mohades, Ali Mohaddes",
+    "thumbnail": "",
+    "description": "arXiv:1612.09036v2 Announce Type: replace \nAbstract: We study holomorphic functions on graphs taking values in a finite field $\\F_q$ ($q$ odd), the ring $\\Z/k\\Z$, or complex numbers, in the sense of Barre--Zeghib: a function $\\phi$ is holomorphic if both $\\phi$ and $\\phi^2$ are harmonic. We prove existence results on locally finite trees of minimum degree at least $4$ and obtain local counting formulas under a mild non-degeneracy assumption, and characterize the existence of non-constant holomorphic functions on cycles of odd prime length. We introduce holomorphic rigidity for graphs and we prove that the moduli $k$ for which the family of all odd-prime-length cycles is holomorphically rigid are the positive integers not divisible by the square of any odd prime. Therefore it is proved that the associated Dirichlet series is \\[ \\frac{\\zeta(s)}{(1 - 2^{-s})\\zeta(2s)(1 + 2^{-s})}. \\] We then prove that this characterization is stable under the formation of finite bouquets of prime cycles. Next, we examine linear holomorphic maps on a Cayley graph over $\\F_q$. We also give precise definitions and a simply-transitive action result for $\\C$-holomorphic functions on the Bruhat--Tits tree of $\\PGL_2(\\Q_2)$. Furthermore, we introduce a higher notion of $n$-holomorphicity and show that the simply-transitive action extends to every $\\PGL_2(\\Q_p)$ provided one uses the $p$-holomorphic condition.",
+    "content": "arXiv:1612.09036v2 Announce Type: replace \nAbstract: We study holomorphic functions on graphs taking values in a finite field $\\F_q$ ($q$ odd), the ring $\\Z/k\\Z$, or complex numbers, in the sense of Barre--Zeghib: a function $\\phi$ is holomorphic if both $\\phi$ and $\\phi^2$ are harmonic. We prove existence results on locally finite trees of minimum degree at least $4$ and obtain local counting formulas under a mild non-degeneracy assumption, and characterize the existence of non-constant holomorphic functions on cycles of odd prime length. We introduce holomorphic rigidity for graphs and we prove that the moduli $k$ for which the family of all odd-prime-length cycles is holomorphically rigid are the positive integers not divisible by the square of any odd prime. Therefore it is proved that the associated Dirichlet series is \\[ \\frac{\\zeta(s)}{(1 - 2^{-s})\\zeta(2s)(1 + 2^{-s})}. \\] We then prove that this characterization is stable under the formation of finite bouquets of prime cycles. Next, we examine linear holomorphic maps on a Cayley graph over $\\F_q$. We also give precise definitions and a simply-transitive action result for $\\C$-holomorphic functions on the Bruhat--Tits tree of $\\PGL_2(\\Q_2)$. Furthermore, we introduce a higher notion of $n$-holomorphicity and show that the simply-transitive action extends to every $\\PGL_2(\\Q_p)$ provided one uses the $p$-holomorphic condition.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Leaf-restriction Hopf algebras on reduced forests and nested cumulants",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03509",
+    "guid": "oai:arXiv.org:2612.03509",
+    "author": "Xing Gao, Yong Yu",
+    "thumbnail": "",
+    "description": "arXiv:2612.03509 Announce Type: cross \nAbstract: We construct leaf-restriction Hopf algebras on reduced forests subject to local admissibility bounds, without contracting edges, and characterize coassociativity by an explicit compatibility condition. Admissible leaf partitions yield a cancellation-free antipode formula and a basis of the space of primitive elements that freely generates the Hopf algebra as a commutative algebra. The maximum admissible block number $\\mathcal N_λ(τ)$ determines the reduced-coproduct depth of $τ$ and satisfies a recursion for reduced and mixing trees. As an application, we recover nested cumulants by evaluating the primitive elements associated with the blocks of admissible leaf partitions. Under approximate factorization, we bound the filtered degree of each such value in terms of the leaf degrees and the maximum admissible block number.",
+    "content": "arXiv:2612.03509 Announce Type: cross \nAbstract: We construct leaf-restriction Hopf algebras on reduced forests subject to local admissibility bounds, without contracting edges, and characterize coassociativity by an explicit compatibility condition. Admissible leaf partitions yield a cancellation-free antipode formula and a basis of the space of primitive elements that freely generates the Hopf algebra as a commutative algebra. The maximum admissible block number $\\mathcal N_λ(τ)$ determines the reduced-coproduct depth of $τ$ and satisfies a recursion for reduced and mixing trees. As an application, we recover nested cumulants by evaluating the primitive elements associated with the blocks of admissible leaf partitions. Under approximate factorization, we bound the filtered degree of each such value in terms of the leaf degrees and the maximum admissible block number.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Noetherian Artin--Schelter regular algebras are domains",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03454",
+    "guid": "oai:arXiv.org:2612.03454v1",
+    "author": "Zeyu Chen, Silu Liu",
+    "thumbnail": "",
+    "description": "arXiv:2612.03454v1 Announce Type: new \nAbstract: We prove that every noetherian Artin--Schelter regular algebra is a domain. The proof is based on the work of Yekutieli--Zhang on the behavior of dualizing complexes under localizations.",
+    "content": "arXiv:2612.03454v1 Announce Type: new \nAbstract: We prove that every noetherian Artin--Schelter regular algebra is a domain. The proof is based on the work of Yekutieli--Zhang on the behavior of dualizing complexes under localizations.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "The geometric classification of left-symmetric algebras and superalgebras",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03379",
+    "guid": "oai:arXiv.org:2612.03379v1",
+    "author": "Kobiljon Abdurasulov, Nigora Daukeyeva, Azamat Saydaliyev",
+    "thumbnail": "",
+    "description": "arXiv:2612.03379v1 Announce Type: new \nAbstract: We study the geometric classification of complex left-symmetric algebras and left-symmetric superalgebras in low dimensions. Based on the algebraic classifications of $3$-dimensional left-symmetric algebras (due to Bai, together with the classical classification of $3$-dimensional commutative associative algebras) and of $2$- and $3$-dimensional left-symmetric superalgebras (due to Zhang and Bai), we describe the irreducible components of the corresponding varieties. On the way, we correct some inaccuracies of these algebraic classifications; in particular, we add a one-parameter family of left-symmetric algebras which is missing in the list of Bai and a family of left-symmetric superalgebras which is missing in the list of Zhang and Bai. For the variety of $3$-dimensional left-symmetric algebras, we show that its dimension is $10$ and that it has $19$ irreducible components; six of them are the orbit closures of rigid algebras. For left-symmetric superalgebras of dimensions $(1|1)$, $(1|2)$ and $(2|1)$, we describe the irreducible components, compute their dimensions and identify the rigid superalgebras: the corresponding varieties have dimensions $2$, $5$ and $6$, and they have $3$, $8$ and $10$ irreducible components, respectively; each of them contains exactly one rigid superalgebra.",
+    "content": "arXiv:2612.03379v1 Announce Type: new \nAbstract: We study the geometric classification of complex left-symmetric algebras and left-symmetric superalgebras in low dimensions. Based on the algebraic classifications of $3$-dimensional left-symmetric algebras (due to Bai, together with the classical classification of $3$-dimensional commutative associative algebras) and of $2$- and $3$-dimensional left-symmetric superalgebras (due to Zhang and Bai), we describe the irreducible components of the corresponding varieties. On the way, we correct some inaccuracies of these algebraic classifications; in particular, we add a one-parameter family of left-symmetric algebras which is missing in the list of Bai and a family of left-symmetric superalgebras which is missing in the list of Zhang and Bai. For the variety of $3$-dimensional left-symmetric algebras, we show that its dimension is $10$ and that it has $19$ irreducible components; six of them are the orbit closures of rigid algebras. For left-symmetric superalgebras of dimensions $(1|1)$, $(1|2)$ and $(2|1)$, we describe the irreducible components, compute their dimensions and identify the rigid superalgebras: the corresponding varieties have dimensions $2$, $5$ and $6$, and they have $3$, $8$ and $10$ irreducible components, respectively; each of them contains exactly one rigid superalgebra.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Embeddings of simple $n$-Lie algebras into derived central quotients of Cantarini--Kac algebras of type~$S$",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03345",
+    "guid": "oai:arXiv.org:2612.03345v1",
+    "author": "Luisa M. Camacho, Xinru Cao, Bakhrom A. Omirov, Yuhui Tan",
+    "thumbnail": "",
+    "description": "arXiv:2612.03345v1 Announce Type: new \nAbstract: It is established that for every unital simple generalized Poisson $n$-Lie algebra $\\mathcal{GP}$ ($n\\geq 3$), its derived central quotient is a simple $n$-Lie algebra. We realize the underlying $n$-Lie algebra of $\\mathcal{GP}$ as a subalgebra of the Jacobian algebra $\\mathcal S=\\mathbb K[[x_1,\\ldots,x_n]]$, where $\\mathbb K$ is the fraction field of the underlying commutative algebra. This realization induces an embedding of the derived central quotient into $\\mathcal S/\\mathbb K$. For a nonzero weighted Jacobian and Wronskian brackets defined by commuting derivations on a unital commutative domain, we show that the associated Poisson or generalized Poisson $n$-Lie algebra is simple precisely when the weight is invertible and the domain has no nonzero proper ideal invariant under all the defining derivations. A simplicity criterion is obtained for Pozhidaev's monomial algebras. The resulting simple algebras, the $(n+1)$-dimensional vector product algebra $O^n$, and the Cantarini--Kac algebras of types $W$ and $SW$ all admit explicit embeddings into algebras of type~$S$. For each $m\\geq1$, the Wronskian construction with $m$ fixed columns yields a family of simple $n$-Lie algebras. The corresponding Jacobian construction never yields a simple $n$-Lie algebra on the full coefficient algebra. Every embedding of a simple $n$-Lie algebra $\\mathcal L$ into an algebra $\\mathcal S$ of type~$S$ induces an embedding of $\\mathcal L$ into the derived central quotient of $\\mathcal S$. In view of the embeddings above, we conjecture that every infinite-dimensional simple $n$-Lie algebra over an algebraically closed field of characteristic zero embeds into the derived central quotient of a Cantarini--Kac algebra of type~$S$.",
+    "content": "arXiv:2612.03345v1 Announce Type: new \nAbstract: It is established that for every unital simple generalized Poisson $n$-Lie algebra $\\mathcal{GP}$ ($n\\geq 3$), its derived central quotient is a simple $n$-Lie algebra. We realize the underlying $n$-Lie algebra of $\\mathcal{GP}$ as a subalgebra of the Jacobian algebra $\\mathcal S=\\mathbb K[[x_1,\\ldots,x_n]]$, where $\\mathbb K$ is the fraction field of the underlying commutative algebra. This realization induces an embedding of the derived central quotient into $\\mathcal S/\\mathbb K$. For a nonzero weighted Jacobian and Wronskian brackets defined by commuting derivations on a unital commutative domain, we show that the associated Poisson or generalized Poisson $n$-Lie algebra is simple precisely when the weight is invertible and the domain has no nonzero proper ideal invariant under all the defining derivations. A simplicity criterion is obtained for Pozhidaev's monomial algebras. The resulting simple algebras, the $(n+1)$-dimensional vector product algebra $O^n$, and the Cantarini--Kac algebras of types $W$ and $SW$ all admit explicit embeddings into algebras of type~$S$. For each $m\\geq1$, the Wronskian construction with $m$ fixed columns yields a family of simple $n$-Lie algebras. The corresponding Jacobian construction never yields a simple $n$-Lie algebra on the full coefficient algebra. Every embedding of a simple $n$-Lie algebra $\\mathcal L$ into an algebra $\\mathcal S$ of type~$S$ induces an embedding of $\\mathcal L$ into the derived central quotient of $\\mathcal S$. In view of the embeddings above, we conjecture that every infinite-dimensional simple $n$-Lie algebra over an algebraically closed field of characteristic zero embeds into the derived central quotient of a Cantarini--Kac algebra of type~$S$.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Pertinency, Prime Smash Products, and Auslander Isomorphisms for Graded Algebras",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03241",
+    "guid": "oai:arXiv.org:2612.03241v1",
+    "author": "Haonan Li, Ruipeng Zhu",
+    "thumbnail": "",
+    "description": "arXiv:2612.03241v1 Announce Type: new \nAbstract: We study pertinency, reflection numbers, primeness of smash products and Auslander morphisms for finite group actions and semisimple Hopf actions on noetherian connected graded algebras over a field of characteristic zero. For a finite group $G$ acting faithfully by graded automorphisms on such an algebra $R$ of finite global dimension and finite GK-dimension, we prove that the reflection number is no more than the pertinency without any further homological assumptions. This settles a conjecture of Bao, He, and Zhang without requiring Koszulity, AS-regularity, or the Cohen--Macaulay property. For a finite-dimensional semisimple Hopf algebra $H$ acting homogeneously and inner faithfully on a noetherian connected graded PI AS-regular algebra $R$, we prove that the smash product $R\\#H$ is prime, with no assumption on the homological determinant. If the homological determinant is trivial, we further prove the Auslander morphism $R\\# H\\cong\\underline{\\operatorname{End}}_{R^H}(R)$ is an isomorphism in this PI setting and in the setting for faithful finite group actions on noetherian connected graded Koszul GK-Cohen--Macaulay AS-regular algebras of GK-dimension at least two. These give affirmative answers to the conjecture of Chan, Kirkman, Walton, and Zhang in the two settings.",
+    "content": "arXiv:2612.03241v1 Announce Type: new \nAbstract: We study pertinency, reflection numbers, primeness of smash products and Auslander morphisms for finite group actions and semisimple Hopf actions on noetherian connected graded algebras over a field of characteristic zero. For a finite group $G$ acting faithfully by graded automorphisms on such an algebra $R$ of finite global dimension and finite GK-dimension, we prove that the reflection number is no more than the pertinency without any further homological assumptions. This settles a conjecture of Bao, He, and Zhang without requiring Koszulity, AS-regularity, or the Cohen--Macaulay property. For a finite-dimensional semisimple Hopf algebra $H$ acting homogeneously and inner faithfully on a noetherian connected graded PI AS-regular algebra $R$, we prove that the smash product $R\\#H$ is prime, with no assumption on the homological determinant. If the homological determinant is trivial, we further prove the Auslander morphism $R\\# H\\cong\\underline{\\operatorname{End}}_{R^H}(R)$ is an isomorphism in this PI setting and in the setting for faithful finite group actions on noetherian connected graded Koszul GK-Cohen--Macaulay AS-regular algebras of GK-dimension at least two. These give affirmative answers to the conjecture of Chan, Kirkman, Walton, and Zhang in the two settings.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Computing the Algebraic Wasserstein Mean on Upper Triangular Matrices",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03176",
+    "guid": "oai:arXiv.org:2612.03176",
+    "author": "Huajun Huang, Sejong Kim",
+    "thumbnail": "",
+    "description": "arXiv:2612.03176 Announce Type: cross \nAbstract: For real upper triangular matrices with positive diagonal, we solve the algebraic equation for the Bures--Wasserstein mean by eliminating one superdiagonal at a time. The diagonal of the mean is explicit. At each subsequent entry the equation is linear in the unknown, with a strictly positive coefficient even when diagonal entries coincide. For nonnegative weights of sum one, the recursion proves existence, uniqueness, and real-analytic dependence on the inputs and weights, and gives an algorithm that computes the mean of $m$ matrices of order $n$ in $O(mn^3)$ operations and $O(mn^2)$ storage. The computed square roots also serve in a linearized solve of the same complexity and in the construction of explicit input perturbations for which a computed mean is exact. We give a local a posteriori bound for the forward error. Two alternatives to elimination, the Picard and projection iterations, converge from every starting matrix in the group. Their derivative spectra depend only on the weights and the input diagonals. The projection iteration has strictly smaller spectral radius and terminates in finitely many steps when the diagonals of the positive-weight inputs are proportional. In contrast, the error associated with a small residual can grow with the off-diagonal entries even when both spectra stay fixed.",
+    "content": "arXiv:2612.03176 Announce Type: cross \nAbstract: For real upper triangular matrices with positive diagonal, we solve the algebraic equation for the Bures--Wasserstein mean by eliminating one superdiagonal at a time. The diagonal of the mean is explicit. At each subsequent entry the equation is linear in the unknown, with a strictly positive coefficient even when diagonal entries coincide. For nonnegative weights of sum one, the recursion proves existence, uniqueness, and real-analytic dependence on the inputs and weights, and gives an algorithm that computes the mean of $m$ matrices of order $n$ in $O(mn^3)$ operations and $O(mn^2)$ storage. The computed square roots also serve in a linearized solve of the same complexity and in the construction of explicit input perturbations for which a computed mean is exact. We give a local a posteriori bound for the forward error. Two alternatives to elimination, the Picard and projection iterations, converge from every starting matrix in the group. Their derivative spectra depend only on the weights and the input diagonals. The projection iteration has strictly smaller spectral radius and terminates in finitely many steps when the diagonals of the positive-weight inputs are proportional. In contrast, the error associated with a small residual can grow with the off-diagonal entries even when both spectra stay fixed.",
+    "enclosure": {},
+    "categories": [
+      "math.NA",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "New semifields from Drinfeld modules",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.03134",
+    "guid": "oai:arXiv.org:2612.03134",
+    "author": "Giacomo Micheli, Mihran Papikian",
+    "thumbnail": "",
+    "description": "arXiv:2612.03134 Announce Type: cross \nAbstract: Let $k=\\mathbb{F}_{q^n}$ and let $φ$ be the Drinfeld module over $k$ defined by $φ_T=τ^n$, whose endomorphism ring is the twisted polynomial ring $k\\{τ\\}$. For a prime $\\mathfrak{p}$ of $\\mathbb{F}_q[T]$ of degree $d$, a subspace of $k\\{τ\\}$ of dimension $nd$ over $\\mathbb{F}_q$ whose nonzero elements act invertibly on the torsion module $φ[\\mathfrak{p}]$ defines a semifield of order $q^{nd}$. We study the invertibility through the kernel of an endomorphism $u$, considered as a module over $\\mathbb{F}_q[T]$: if $u$ has nonzero constant term and $τ$-degree less than $2d$, and does not act invertibly on $φ[\\mathfrak{p}]$, then its kernel is the direct sum of a line over $\\mathbb{F}_{q^d}$ and a residual part, whose invariants are computed from the coefficients of $u$ and from the action of $u$ on the torsion modules $φ[T-μ]$, $μ\\in \\mathbb{F}_q^\\times$. Using endomorphisms whose residual part has dimension one over $\\mathbb{F}_q$, we construct, for every prime power $q$ and every even $d\\geq 4$, semifields of order $q^{2d}$ with center $\\mathbb{F}_q$ whose left, middle and right nuclei have orders $q^2$, $q$ and $q^d$, and, for $q\\geq 3$, semifields of order $q^8$ with center $\\mathbb{F}_q$ whose nuclei have orders $q^4$, $q$ and $q^2$. To the best of our knowledge, these nuclear parameters are not realized by the previously known families of semifields.",
+    "content": "arXiv:2612.03134 Announce Type: cross \nAbstract: Let $k=\\mathbb{F}_{q^n}$ and let $φ$ be the Drinfeld module over $k$ defined by $φ_T=τ^n$, whose endomorphism ring is the twisted polynomial ring $k\\{τ\\}$. For a prime $\\mathfrak{p}$ of $\\mathbb{F}_q[T]$ of degree $d$, a subspace of $k\\{τ\\}$ of dimension $nd$ over $\\mathbb{F}_q$ whose nonzero elements act invertibly on the torsion module $φ[\\mathfrak{p}]$ defines a semifield of order $q^{nd}$. We study the invertibility through the kernel of an endomorphism $u$, considered as a module over $\\mathbb{F}_q[T]$: if $u$ has nonzero constant term and $τ$-degree less than $2d$, and does not act invertibly on $φ[\\mathfrak{p}]$, then its kernel is the direct sum of a line over $\\mathbb{F}_{q^d}$ and a residual part, whose invariants are computed from the coefficients of $u$ and from the action of $u$ on the torsion modules $φ[T-μ]$, $μ\\in \\mathbb{F}_q^\\times$. Using endomorphisms whose residual part has dimension one over $\\mathbb{F}_q$, we construct, for every prime power $q$ and every even $d\\geq 4$, semifields of order $q^{2d}$ with center $\\mathbb{F}_q$ whose left, middle and right nuclei have orders $q^2$, $q$ and $q^d$, and, for $q\\geq 3$, semifields of order $q^8$ with center $\\mathbb{F}_q$ whose nuclei have orders $q^4$, $q$ and $q^2$. To the best of our knowledge, these nuclear parameters are not realized by the previously known families of semifields.",
+    "enclosure": {},
+    "categories": [
+      "math.NT",
+      "math.CO",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "GK-homogeneity and minimal prime factors of noetherian Hopf algebras",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.02956",
+    "guid": "oai:arXiv.org:2612.02956v1",
+    "author": "Wentao Zhao, Jingheng Zhou",
+    "thumbnail": "",
+    "description": "arXiv:2612.02956v1 Announce Type: new \nAbstract: Let \\(H\\) be a left and right noetherian Hopf algebra over an arbitrary field \\(\\Bbbk\\). We prove that every nonzero one-sided ideal and every minimal prime factor of \\(H\\) has the same Gelfand-Kirillov dimension as \\(H\\). These results answer Brown and Goodearl's question on the dimensions of minimal prime factors and the GK-homogeneity part of Brown's question on removing the GK-Cohen-Macaulay hypothesis. The proof uses a uniform lower bound for the dimension of the image of a finite-dimensional right coideal \\(W\\) under left multiplication by \\(0\\ne a\\in H\\). The bound is \\(\\dim_{\\Bbbk}W/(t_ag)\\), where \\(t_a\\) is the tensor rank of \\(Δ(a)\\) and \\(g\\) is the left Goldie dimension of \\(H\\). For affine \\(H\\), we further show that \\(H\\) and every prime factor arising in an affiliated series of the right regular module have equivalent growth functions. In the semiprime case, the growth functions of all minimal prime factors are comparable to that of \\(H\\) in each degree with a common constant.",
+    "content": "arXiv:2612.02956v1 Announce Type: new \nAbstract: Let \\(H\\) be a left and right noetherian Hopf algebra over an arbitrary field \\(\\Bbbk\\). We prove that every nonzero one-sided ideal and every minimal prime factor of \\(H\\) has the same Gelfand-Kirillov dimension as \\(H\\). These results answer Brown and Goodearl's question on the dimensions of minimal prime factors and the GK-homogeneity part of Brown's question on removing the GK-Cohen-Macaulay hypothesis. The proof uses a uniform lower bound for the dimension of the image of a finite-dimensional right coideal \\(W\\) under left multiplication by \\(0\\ne a\\in H\\). The bound is \\(\\dim_{\\Bbbk}W/(t_ag)\\), where \\(t_a\\) is the tensor rank of \\(Δ(a)\\) and \\(g\\) is the left Goldie dimension of \\(H\\). For affine \\(H\\), we further show that \\(H\\) and every prime factor arising in an affiliated series of the right regular module have equivalent growth functions. In the semiprime case, the growth functions of all minimal prime factors are comparable to that of \\(H\\) in each degree with a common constant.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "A combinatorial index formula for type A Lie poset algebras of arbitrary height",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.02891",
+    "guid": "oai:arXiv.org:2612.02891",
+    "author": "Vincent E. Coll",
+    "thumbnail": "",
+    "description": "arXiv:2612.02891 Announce Type: cross \nAbstract: We give a combinatorial formula for the index of the type A Lie poset algebra of every nonempty finite poset, without a restriction on height. Besides the numbers of vertices and strict relations, the formula uses the predecessor and successor counts at each vertex and a family of connected subsets. A subset belongs to this family when each of its vertices has equally many predecessors and successors outside the subset. Every qualifying subset is counted, including singletons and nested subsets. We prove that this family is laminar, meaning that any two of its members are disjoint or one contains the other, and has at most as many members as the poset has vertices. The proof of the index formula begins with elementary reductions of the Kirillov form, retains the resulting central cocycle, and converts a terminating signed recursion into the stated subset count. We recover the known formula in height at most two and give specializations and examples in higher height.",
+    "content": "arXiv:2612.02891 Announce Type: cross \nAbstract: We give a combinatorial formula for the index of the type A Lie poset algebra of every nonempty finite poset, without a restriction on height. Besides the numbers of vertices and strict relations, the formula uses the predecessor and successor counts at each vertex and a family of connected subsets. A subset belongs to this family when each of its vertices has equally many predecessors and successors outside the subset. Every qualifying subset is counted, including singletons and nested subsets. We prove that this family is laminar, meaning that any two of its members are disjoint or one contains the other, and has at most as many members as the poset has vertices. The proof of the index formula begins with elementary reductions of the Kirillov form, retains the resulting central cocycle, and converts a terminating signed recursion into the stated subset count. We recover the known formula in height at most two and give specializations and examples in higher height.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Centralizers in free group algebras: the curve is always a line",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.02789",
+    "guid": "oai:arXiv.org:2612.02789v1",
+    "author": "Alexei G. Myasnikov, Nikita A. Miasnikov",
+    "thumbnail": "",
+    "description": "arXiv:2612.02789v1 Announce Type: new \nAbstract: Let $k$ be a field and $F$ a free group. In 2016 Miasnikov proved that the centralizer $C$ of a non-scalar element $u\\in kF$ is either $k[t,t^{-1}]$ or the coordinate ring of the complement of a $k$-point $p$ in a proper nonsingular curve $W$ over $k$, and asked in effect whether $W$ can fail to be a line. We give an argument that it cannot: $C\\cong k[t]$ whenever $u$ is not supported on a cyclic subgroup. The proof combines the fact that $KF$ is a fir for every field $K$ with Gauss's lemma for group algebras of bi-ordered groups.",
+    "content": "arXiv:2612.02789v1 Announce Type: new \nAbstract: Let $k$ be a field and $F$ a free group. In 2016 Miasnikov proved that the centralizer $C$ of a non-scalar element $u\\in kF$ is either $k[t,t^{-1}]$ or the coordinate ring of the complement of a $k$-point $p$ in a proper nonsingular curve $W$ over $k$, and asked in effect whether $W$ can fail to be a line. We give an argument that it cannot: $C\\cong k[t]$ whenever $u$ is not supported on a cyclic subgroup. The proof combines the fact that $KF$ is a fir for every field $K$ with Gauss's lemma for group algebras of bi-ordered groups.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.AG",
+      "math.GR"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2612.00720",
+    "guid": "oai:arXiv.org:2612.00720",
+    "author": "Tejasvi Singh Tomar",
+    "thumbnail": "",
+    "description": "arXiv:2612.00720 Announce Type: replace \nAbstract: Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional. Inner product modulo a prime $q$ on $k$-bit inputs needs $2^{Ω(k)}$ gates in depth-two circuits whose top gate is a $\\mathrm{MOD}_m$ gate, for fixed $m$ coprime to $q$ such as $6$, and whose bottom gates depend on one linear form with bounded integer weights. $\\mathrm{MOD}_q$ needs $2^{Ω(n)}$ gates in $\\mathrm{MOD}_m\\circ\\mathrm{MOD}_{m'}$ circuits, such as $\\mathrm{MOD}_{15}\\circ\\mathrm{MOD}_2$, when $q$ is coprime to $mm'$. Polynomial lower bounds hold against $\\mathrm{MOD}_m\\circ\\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, \"Euclidean geometry in the asymptotic spectrum of tensors\". Under it, depth-two circuits need $N^{(1+\\sqrt{2})/2}$ wires for Kronecker products of invertible $2\\times 2$ matrices with nonzero entries over any field, and in unbounded depth every invertible nonmonomial $2\\times 2$ Kronecker power of order $N$ needs $Ω(N\\sqrt{\\log N})$ gates over every field; an example is the Sierpinski matrix in XOR circuits. Unconditionally, $N(\\log N)^{1/2+o(1)}$ gates suffice for these Kronecker powers. Via the approach of Alman and Li, Boolean inner product, an $\\mathrm{AC}^0$ function, needs $2^{Ω(n)}$ gates in $\\mathrm{SUM}\\circ\\mathrm{ETHR}$ and $\\mathrm{MOD}_p\\circ\\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.",
+    "content": "arXiv:2612.00720 Announce Type: replace \nAbstract: Lower bounds against $\\mathrm{MOD}_m$ circuits with composite $m$ and against linear circuits for explicit matrices are long-standing open problems. The following bounds are unconditional. Inner product modulo a prime $q$ on $k$-bit inputs needs $2^{Ω(k)}$ gates in depth-two circuits whose top gate is a $\\mathrm{MOD}_m$ gate, for fixed $m$ coprime to $q$ such as $6$, and whose bottom gates depend on one linear form with bounded integer weights. $\\mathrm{MOD}_q$ needs $2^{Ω(n)}$ gates in $\\mathrm{MOD}_m\\circ\\mathrm{MOD}_{m'}$ circuits, such as $\\mathrm{MOD}_{15}\\circ\\mathrm{MOD}_2$, when $q$ is coprime to $mm'$. Polynomial lower bounds hold against $\\mathrm{MOD}_m\\circ\\mathrm{THR}$ circuits with restricted gates. Our lower bounds for linear circuits and Boolean inner product assume a theorem of an OpenAI preprint, \"Euclidean geometry in the asymptotic spectrum of tensors\". Under it, depth-two circuits need $N^{(1+\\sqrt{2})/2}$ wires for Kronecker products of invertible $2\\times 2$ matrices with nonzero entries over any field, and in unbounded depth every invertible nonmonomial $2\\times 2$ Kronecker power of order $N$ needs $Ω(N\\sqrt{\\log N})$ gates over every field; an example is the Sierpinski matrix in XOR circuits. Unconditionally, $N(\\log N)^{1/2+o(1)}$ gates suffice for these Kronecker powers. Via the approach of Alman and Li, Boolean inner product, an $\\mathrm{AC}^0$ function, needs $2^{Ω(n)}$ gates in $\\mathrm{SUM}\\circ\\mathrm{ETHR}$ and $\\mathrm{MOD}_p\\circ\\mathrm{THR}$ circuits with arbitrary weights, for every fixed prime $p$. The depth-two proof extends a price argument for abelian character tables to these Kronecker products by an explicit degeneration.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "cs.CC",
+      "cs.DM",
+      "cs.DS",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "The Harish-Chandra centre and the Azumaya locus of the second Witt--Jacobson Lie algebra",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2611.41193",
+    "guid": "oai:arXiv.org:2611.41193",
+    "author": "Chao Ma, Alexander Premet",
+    "thumbnail": "",
+    "description": "arXiv:2611.41193 Announce Type: replace \nAbstract: Let $\\mathcal{L}$ be the derivation algebra of the truncated polynomial ring $k[X,Y]/(X^p, Y^p)$ over an algebraically closed field of characteristic $p>3$. We give an explicit presentation of the centre $Z$ of the universal enveloping algebra $U(\\mathcal{L})$ and determine its singularities. As a consequence, we describe the Azumaya locus of $Z$.",
+    "content": "arXiv:2611.41193 Announce Type: replace \nAbstract: Let $\\mathcal{L}$ be the derivation algebra of the truncated polynomial ring $k[X,Y]/(X^p, Y^p)$ over an algebraically closed field of characteristic $p>3$. We give an explicit presentation of the centre $Z$ of the universal enveloping algebra $U(\\mathcal{L})$ and determine its singularities. As a consequence, we describe the Azumaya locus of $Z$.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "An example of a non-commutative division ring with abelian maximal subgroups",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2611.29601",
+    "guid": "oai:arXiv.org:2611.29601",
+    "author": "Huynh Viet Khanh",
+    "thumbnail": "",
+    "description": "arXiv:2611.29601 Announce Type: replace \nAbstract: We construct a cyclic division algebra $D$ of degree $6$ with center $F$ algebraic over $\\Q$. The multiplicative group $K^\\times$ of a maximal subfield $K$ is maximal in $D^\\times$, disproving Conjecture~C of Akbari, Ebrahimian, Momenaee Kermani, and Salehi Golsefidy. The field norm $N_{K/F}$ maps $K^\\times$ onto $F^\\times$, and its kernel is maximal in the reduced norm-one group $D^{(1)}$. The quotient $D^{(1)}/Z(D^{(1)})$ is nonabelian simple, with the image of $\\ker N_{K/F}$ as an abelian maximal subgroup. The proof uses matrix factorizations over local fields, a convolution theorem of Breuillard and Glazer, and Moret--Bailly's theorem on points over extensions with prescribed splitting.",
+    "content": "arXiv:2611.29601 Announce Type: replace \nAbstract: We construct a cyclic division algebra $D$ of degree $6$ with center $F$ algebraic over $\\Q$. The multiplicative group $K^\\times$ of a maximal subfield $K$ is maximal in $D^\\times$, disproving Conjecture~C of Akbari, Ebrahimian, Momenaee Kermani, and Salehi Golsefidy. The field norm $N_{K/F}$ maps $K^\\times$ onto $F^\\times$, and its kernel is maximal in the reduced norm-one group $D^{(1)}$. The quotient $D^{(1)}/Z(D^{(1)})$ is nonabelian simple, with the image of $\\ker N_{K/F}$ as an abelian maximal subgroup. The proof uses matrix factorizations over local fields, a convolution theorem of Breuillard and Glazer, and Moret--Bailly's theorem on points over extensions with prescribed splitting.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.GR"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "A two-categorical Snake Lemma",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2609.06428",
+    "guid": "oai:arXiv.org:2609.06428",
+    "author": "Elena Caviglia, Luca Mesiti, Tim Van der Linden",
+    "thumbnail": "",
+    "description": "arXiv:2609.06428 Announce Type: replace \nAbstract: We prove a Snake Lemma for 2-categories. Working in a 2-category with a strong bizero object, we develop short 2-exact sequences and normal image factorisations, and we prove a two-dimensional Normal Short Five Lemma. We then introduce the notion of a homologically self-dual 2-category, via a two-dimensional generalisation of the dinversion of an antinormal pair. We prove that this notion is equivalently characterised by the self-duality of homology, by a Pure Snake Lemma and by a Third Isomorphism Property. Two-dimensional di-exactness implies homological self-duality. Our main result is the Snake Lemma in a 2-di-exact 2-category: a ladder of 2-exact rows with normal verticals induces a 2-exact six-term sequence, with a connecting 1-cell that is 2-natural in the ladder. Di-exactness can be traded for two hypotheses that are not self-dual: that dinversion preserve normality, and that normal 2-epimorphisms compose. Everything specialises, on passing to a locally discrete 2-category, to its classical counterpart. We close by exhibiting three models: a 2-di-exact 2-category of abelian categories containing $\\mathsf{Coh}(X)$ for every Noetherian scheme $X$; the locally ordered 2-category of complete modular lattices, in which 2-di-exactness amounts to Dedekind's transposition principle; and the 2-category of Hilbert lattices, which is not 2-di-exact but satisfies the non-self-dual hypotheses, by a theorem of Mackey on pairs of closed subspaces.",
+    "content": "arXiv:2609.06428 Announce Type: replace \nAbstract: We prove a Snake Lemma for 2-categories. Working in a 2-category with a strong bizero object, we develop short 2-exact sequences and normal image factorisations, and we prove a two-dimensional Normal Short Five Lemma. We then introduce the notion of a homologically self-dual 2-category, via a two-dimensional generalisation of the dinversion of an antinormal pair. We prove that this notion is equivalently characterised by the self-duality of homology, by a Pure Snake Lemma and by a Third Isomorphism Property. Two-dimensional di-exactness implies homological self-duality. Our main result is the Snake Lemma in a 2-di-exact 2-category: a ladder of 2-exact rows with normal verticals induces a 2-exact six-term sequence, with a connecting 1-cell that is 2-natural in the ladder. Di-exactness can be traded for two hypotheses that are not self-dual: that dinversion preserve normality, and that normal 2-epimorphisms compose. Everything specialises, on passing to a locally discrete 2-category, to its classical counterpart. We close by exhibiting three models: a 2-di-exact 2-category of abelian categories containing $\\mathsf{Coh}(X)$ for every Noetherian scheme $X$; the locally ordered 2-category of complete modular lattices, in which 2-di-exactness amounts to Dedekind's transposition principle; and the 2-category of Hilbert lattices, which is not 2-di-exact but satisfies the non-self-dual hypotheses, by a theorem of Mackey on pairs of closed subspaces.",
+    "enclosure": {},
+    "categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Clifford and Weyl algebras in symmetric tensor categories",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2607.16910",
+    "guid": "oai:arXiv.org:2607.16910",
+    "author": "Pavel Etingof",
+    "thumbnail": "",
+    "description": "arXiv:2607.16910 Announce Type: replace \nAbstract: Let $\\mathcal C$ be a symmetric tensor category over an algebraically closed field $\\mathbf k$ of characteristic $\\ne 2$. We study Clifford and Weyl algebras of objects of $\\mathcal C$ with a (skew-)symmetric bilinear form. When the form is non-degenerate, we establish simplicity and the Azumaya property for such algebras under suitable assumptions. We also compute Clifford and Weyl algebras in the Verlinde category ${\\rm Ver}_p$ and use them to prove that if $\\mathcal C$ is Frobenius exact then the Weyl algebra of a symplectic object of $\\mathcal C$ with finite symmetric algebra is Azumaya. Using this, we introduce the symplectic Witt group $\\mathcal S\\mathcal W(\\mathcal C)$, the subgroup of the Brauer group ${\\rm Br}(\\mathcal C)$ consisting of Morita classes of such Azumaya algebras, and when $\\mathcal C={\\rm Rep}(G)\\boxtimes{\\rm sVec}$ for a finite group $G$ of order coprime to ${\\rm char}(\\mathbf k)$, express $\\mathcal S\\mathcal W(\\mathcal C)$ in terms of second Stiefel-Whitney classes of orthogonal representations of $G$.",
+    "content": "arXiv:2607.16910 Announce Type: replace \nAbstract: Let $\\mathcal C$ be a symmetric tensor category over an algebraically closed field $\\mathbf k$ of characteristic $\\ne 2$. We study Clifford and Weyl algebras of objects of $\\mathcal C$ with a (skew-)symmetric bilinear form. When the form is non-degenerate, we establish simplicity and the Azumaya property for such algebras under suitable assumptions. We also compute Clifford and Weyl algebras in the Verlinde category ${\\rm Ver}_p$ and use them to prove that if $\\mathcal C$ is Frobenius exact then the Weyl algebra of a symplectic object of $\\mathcal C$ with finite symmetric algebra is Azumaya. Using this, we introduce the symplectic Witt group $\\mathcal S\\mathcal W(\\mathcal C)$, the subgroup of the Brauer group ${\\rm Br}(\\mathcal C)$ consisting of Morita classes of such Azumaya algebras, and when $\\mathcal C={\\rm Rep}(G)\\boxtimes{\\rm sVec}$ for a finite group $G$ of order coprime to ${\\rm char}(\\mathbf k)$, express $\\mathcal S\\mathcal W(\\mathcal C)$ in terms of second Stiefel-Whitney classes of orthogonal representations of $G$.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.CT",
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Contact and 2-compatible Lie algebras",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2605.05131",
+    "guid": "oai:arXiv.org:2605.05131",
+    "author": "Elisabeth Remm",
+    "thumbnail": "",
+    "description": "arXiv:2605.05131 Announce Type: replace \nAbstract: A $n$-dimensional Lie algebra $g=(V,μ)$ is called $2$-compatible if it is isomorphic to a quadratic deformation of a Lie algebra $g_0=(V,μ_0)$. By quadratic deformation we means a formal deformation $μ_t=μ_0+t\\varphi_1+t^2\\varphi_2$ where $μ_t$ is a Lie algebra on $V \\otimes K[[t]]$. It is equivalent to say that we have the following system $\\sum_{i+j \\leq 4} \\varphi_i \\circ \\varphi_j= 0$. This notion naturally appears in the theory of classification of contact Lie algebras because any $(2p+1)$-dimensional contact Lie algebra is isomorphic to a quadratic deformation of the Heisenberg algebra $\\mathcal{H}_{2p+1}$.",
+    "content": "arXiv:2605.05131 Announce Type: replace \nAbstract: A $n$-dimensional Lie algebra $g=(V,μ)$ is called $2$-compatible if it is isomorphic to a quadratic deformation of a Lie algebra $g_0=(V,μ_0)$. By quadratic deformation we means a formal deformation $μ_t=μ_0+t\\varphi_1+t^2\\varphi_2$ where $μ_t$ is a Lie algebra on $V \\otimes K[[t]]$. It is equivalent to say that we have the following system $\\sum_{i+j \\leq 4} \\varphi_i \\circ \\varphi_j= 0$. This notion naturally appears in the theory of classification of contact Lie algebras because any $(2p+1)$-dimensional contact Lie algebra is isomorphic to a quadratic deformation of the Heisenberg algebra $\\mathcal{H}_{2p+1}$.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.DG"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Failure of Weak Approximation in Adjoint Groups",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2604.14420",
+    "guid": "oai:arXiv.org:2604.14420",
+    "author": "Chayansudha Biswas",
+    "thumbnail": "",
+    "description": "arXiv:2604.14420 Announce Type: replace \nAbstract: Platonov conjectured (orally around 1978, with a published version appearing in 1991) that adjoint groups over arbitrary infinite fields are rational as varieties, and consequently have weak approximation. The rationality part of the conjecture was disproved by Merkurjev in 1996, and this led to the construction of adjoint groups failing weak approximation with respect to two independent valuations. We construct an infinite family of adjoint groups that fail weak approximation with respect to a single valuation.",
+    "content": "arXiv:2604.14420 Announce Type: replace \nAbstract: Platonov conjectured (orally around 1978, with a published version appearing in 1991) that adjoint groups over arbitrary infinite fields are rational as varieties, and consequently have weak approximation. The rationality part of the conjecture was disproved by Merkurjev in 1996, and this led to the construction of adjoint groups failing weak approximation with respect to two independent valuations. We construct an infinite family of adjoint groups that fail weak approximation with respect to a single valuation.",
+    "enclosure": {},
+    "categories": [
+      "math.AG",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
+    "title": "Rings Whose Non-Invertible Elements Are Uniquely Strongly Clean",
+    "pubDate": "2026-12-03 05:00:00",
+    "link": "https://arxiv.org/abs/2401.03320",
+    "guid": "oai:arXiv.org:2401.03320",
+    "author": "Peter Danchev, Mehrdad Esfandiar, Omid Hasanzadeh",
+    "thumbnail": "",
+    "description": "arXiv:2401.03320 Announce Type: replace \nAbstract: We define and investigate in details the class of so-termed {\\it GUSC} rings, that are those rings whose non-invertible elements are uniquely strongly clean. These rings are a common non-trivial generalization of the so-called {\\it USC} rings, introduced by Chen-Wang-Zhou in J. Pure \\& Appl. Algebra (2009), which are rings whose elements are uniquely strongly clean. These rings also properly generalize the so-named {\\it GUC} rings, defined by Guo-Jiang in Bull. Transilvania Univ. Braşov (2023), which are rings whose non-invertible elements are uniquely clean.",
+    "content": "arXiv:2401.03320 Announce Type: replace \nAbstract: We define and investigate in details the class of so-termed {\\it GUSC} rings, that are those rings whose non-invertible elements are uniquely strongly clean. These rings are a common non-trivial generalization of the so-called {\\it USC} rings, introduced by Chen-Wang-Zhou in J. Pure \\& Appl. Algebra (2009), which are rings whose elements are uniquely strongly clean. These rings also properly generalize the so-named {\\it GUC} rings, defined by Guo-Jiang in Bull. Transilvania Univ. Braşov (2023), which are rings whose non-invertible elements are uniquely clean.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-03"
+  },
+  {
     "title": "Symmetric invariants and the center of the universal enveloping algebra of the modular Witt--Jacobson algebra $W_2$",
     "pubDate": "2026-12-02 05:00:00",
     "link": "https://arxiv.org/abs/2612.02293",
