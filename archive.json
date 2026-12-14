@@ -1,5 +1,213 @@
 [
   {
+    "title": "Algebraic bivariant $K$-theory for groups acting on trees",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18972",
+    "guid": "oai:arXiv.org:2612.18972v1",
+    "author": "Valent\\'in Nico",
+    "thumbnail": "",
+    "description": "arXiv:2612.18972v1 Announce Type: cross \nAbstract: For every group action on an oriented tree, we construct a distinguished triangle in equivariant algebraic bivariant $K$-theory, which in particular gives rise to a long exact sequence of Weibel's homotopy $K$-theory groups for the crossed product analogous to that of Pimsner in the $C^*$-algebraic setting. As an application of the distinguished triangle, we show that if $G$ is a group acting on a tree and its stabilizers satisfy the homotopy $K$-theory isomorphism conjecture with coefficients in an arbitrary $G$-algebra, then $G$ itself satisfies the conjecture. This recovers a result due to Bartels and L\\\"uck. Finally, we place our results within the framework of discretization for ample groupoids: we show that homotopy $K$-theory and groupoid homology satisfy discretization for translation groupoids arising from group actions on oriented trees.",
+    "content": "arXiv:2612.18972v1 Announce Type: cross \nAbstract: For every group action on an oriented tree, we construct a distinguished triangle in equivariant algebraic bivariant $K$-theory, which in particular gives rise to a long exact sequence of Weibel's homotopy $K$-theory groups for the crossed product analogous to that of Pimsner in the $C^*$-algebraic setting. As an application of the distinguished triangle, we show that if $G$ is a group acting on a tree and its stabilizers satisfy the homotopy $K$-theory isomorphism conjecture with coefficients in an arbitrary $G$-algebra, then $G$ itself satisfies the conjecture. This recovers a result due to Bartels and L\\\"uck. Finally, we place our results within the framework of discretization for ample groupoids: we show that homotopy $K$-theory and groupoid homology satisfy discretization for translation groupoids arising from group actions on oriented trees.",
+    "enclosure": {},
+    "categories": [
+      "math.KT",
+      "math.GR",
+      "math.OA",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Simple connectedness and the first Hochschild cohomology of tame algebras: two counterexamples",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18923",
+    "guid": "oai:arXiv.org:2612.18923v1",
+    "author": "Egor Ignatev",
+    "thumbnail": "",
+    "description": "arXiv:2612.18923v1 Announce Type: cross \nAbstract: A. Skowro\\'nski asked whether a tame triangular algebra is simply connected if and only if its first Hochschild cohomology group vanishes. We show that neither implication holds. If the characteristic of the base field is different from 2, we give a tame triangular algebra of dimension 15 whose first Hochschild cohomology group vanishes but which is not simply connected. Over an arbitrary algebraically closed field we give a tame simply connected algebra of dimension 25 whose first Hochschild cohomology group is non-zero.",
+    "content": "arXiv:2612.18923v1 Announce Type: cross \nAbstract: A. Skowro\\'nski asked whether a tame triangular algebra is simply connected if and only if its first Hochschild cohomology group vanishes. We show that neither implication holds. If the characteristic of the base field is different from 2, we give a tame triangular algebra of dimension 15 whose first Hochschild cohomology group vanishes but which is not simply connected. Over an arbitrary algebraically closed field we give a tame simply connected algebra of dimension 25 whose first Hochschild cohomology group is non-zero.",
+    "enclosure": {},
+    "categories": [
+      "math.GR",
+      "math.RA",
+      "math.RT"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Record partitions determine rooted forests: a Hopf-algebraic approach",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18870",
+    "guid": "oai:arXiv.org:2612.18870v1",
+    "author": "Adri\\'an Lillo, Mercedes Rosas",
+    "thumbnail": "",
+    "description": "arXiv:2612.18870v1 Announce Type: cross \nAbstract: A record of a labeled rooted forest is a vertex whose label exceeds those of its ancestors. Cutting above the records splits the forest into bonsai trees, whose label sets form its record partition. Using a Hopf morphism from the Connes--Kreimer algebra to the dual of the symmetric functions in noncommuting variables, we prove that a rooted forest is determined, up to isomorphism, by the record partitions of its labelings, counted with multiplicity. We conjecture that the expected numbers of bonsai trees of each order determine a tree, and verify this up to 26 vertices.",
+    "content": "arXiv:2612.18870v1 Announce Type: cross \nAbstract: A record of a labeled rooted forest is a vertex whose label exceeds those of its ancestors. Cutting above the records splits the forest into bonsai trees, whose label sets form its record partition. Using a Hopf morphism from the Connes--Kreimer algebra to the dual of the symmetric functions in noncommuting variables, we prove that a rooted forest is determined, up to isomorphism, by the record partitions of its labelings, counted with multiplicity. We conjecture that the expected numbers of bonsai trees of each order determine a tree, and verify this up to 26 vertices.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Constructing Monoidal Double Categories of Bimodules",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18614",
+    "guid": "oai:arXiv.org:2612.18614v1",
+    "author": "Andrew P. Neate",
+    "thumbnail": "",
+    "description": "arXiv:2612.18614v1 Announce Type: cross \nAbstract: In this thesis we construct a monoidal fibred double category (also known as a proarrow equipment or framed bicategory) of cocommutative Hopf al- gebras, algebra morphisms, and bimodules in an arbitrary closed symmetric monoidal category $\\mathcal{V}$ with sufficient coequalisers. That is, we construct a double category of cocommutative Hopf algebras and bimodules where the data of the strict 1-cells can be recovered from the loose 1-cells. We provide some background on enriched categories, bicategories, and double categories. We will also provide background about Hopf algebras and modules taken in an enriched category $\\mathcal{\\underline{V}}$ and prove several results about Hopf algebras and modules using intuitive string diagrammatic proofs in the general setting of an enriched category. We introduce the idea of a monoidal bifibration using the example of a functor from a category of representations to the category of groups and then show how this can be used to construct a monoidal fibred double category. We generalise this construction to modules and cocommutative Hopf algebras in a closed symmetric monoidal category $\\mathcal{V}$ and explicitly construct a monoidal fibred double category of Hopf algebras and modules. We show this is equivalent to a double category of Hopf algebras and bimod- ules to explicitly describe the data of the constructed double category.",
+    "content": "arXiv:2612.18614v1 Announce Type: cross \nAbstract: In this thesis we construct a monoidal fibred double category (also known as a proarrow equipment or framed bicategory) of cocommutative Hopf al- gebras, algebra morphisms, and bimodules in an arbitrary closed symmetric monoidal category $\\mathcal{V}$ with sufficient coequalisers. That is, we construct a double category of cocommutative Hopf algebras and bimodules where the data of the strict 1-cells can be recovered from the loose 1-cells. We provide some background on enriched categories, bicategories, and double categories. We will also provide background about Hopf algebras and modules taken in an enriched category $\\mathcal{\\underline{V}}$ and prove several results about Hopf algebras and modules using intuitive string diagrammatic proofs in the general setting of an enriched category. We introduce the idea of a monoidal bifibration using the example of a functor from a category of representations to the category of groups and then show how this can be used to construct a monoidal fibred double category. We generalise this construction to modules and cocommutative Hopf algebras in a closed symmetric monoidal category $\\mathcal{V}$ and explicitly construct a monoidal fibred double category of Hopf algebras and modules. We show this is equivalent to a double category of Hopf algebras and bimod- ules to explicitly describe the data of the constructed double category.",
+    "enclosure": {},
+    "categories": [
+      "math.CT",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Identity bases for five-element semirings with zero",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18512",
+    "guid": "oai:arXiv.org:2612.18512v1",
+    "author": "Aifa Wang",
+    "thumbnail": "",
+    "description": "arXiv:2612.18512v1 Announce Type: new \nAbstract: Of the 4,717 five-element semirings with zero, 4,583 are finitely based and 134 are nonfinitely based, in the binary signature and with zero named. Earlier classifications leave 2,719 types with nonidempotent addition and no multiplicative identity. Exactly 25 of these are nonfinitely based. Among all 134 negative cases, precisely three have a finitely based subsemiring of additive idempotents. For two opposite examples, the directed \\(n\\)-cycle identity follows from identities in at most \\(k\\) variables exactly when \\(k\\ge n\\), for every \\(n\\ge5\\).",
+    "content": "arXiv:2612.18512v1 Announce Type: new \nAbstract: Of the 4,717 five-element semirings with zero, 4,583 are finitely based and 134 are nonfinitely based, in the binary signature and with zero named. Earlier classifications leave 2,719 types with nonidempotent addition and no multiplicative identity. Exactly 25 of these are nonfinitely based. Among all 134 negative cases, precisely three have a finitely based subsemiring of additive idempotents. For two opposite examples, the directed \\(n\\)-cycle identity follows from identities in at most \\(k\\) variables exactly when \\(k\\ge n\\), for every \\(n\\ge5\\).",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.GR"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Localization of Zinbiel algebras",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18424",
+    "guid": "oai:arXiv.org:2612.18424v1",
+    "author": "Li Guo, Shukun Wang, Yi Zhang",
+    "thumbnail": "",
+    "description": "arXiv:2612.18424v1 Announce Type: new \nAbstract: The Zinbiel and Leibniz operads are Koszul dual. Zinbiel algebras split commutative associativity and arise from commutative Rota-Baxter algebras of weight zero. Localization is classical for commutative algebras and has been developed for commutative Rota-Baxter algebras. We study the localization of Zinbiel algebras and its relations with these two localizations.\n  We construct the localization of augmented Zinbiel algebras with respect to the sub-adjacent commutative product, and give quotient and pushout descriptions via universal enveloping Zinbiel algebras. The homomorphism from the ordinary localization to the sub-adjacent algebra of the Zinbiel localization is injective for free Zinbiel algebras. In general it might not be the case even when the associative multiplication and the right Zinbiel action by each denominator are injective.\n  We also construct a comparison homomorphism from the localization of the universal Rota-Baxter envelope to the Rota-Baxter envelope of the Zinbiel localization. We obtain its surjectivity and determine its kernel. For the free Zinbiel algebra localized at a one-unit, the first comparison homomorphism is injective but not surjective, whereas the second one is surjective but not injective.",
+    "content": "arXiv:2612.18424v1 Announce Type: new \nAbstract: The Zinbiel and Leibniz operads are Koszul dual. Zinbiel algebras split commutative associativity and arise from commutative Rota-Baxter algebras of weight zero. Localization is classical for commutative algebras and has been developed for commutative Rota-Baxter algebras. We study the localization of Zinbiel algebras and its relations with these two localizations.\n  We construct the localization of augmented Zinbiel algebras with respect to the sub-adjacent commutative product, and give quotient and pushout descriptions via universal enveloping Zinbiel algebras. The homomorphism from the ordinary localization to the sub-adjacent algebra of the Zinbiel localization is injective for free Zinbiel algebras. In general it might not be the case even when the associative multiplication and the right Zinbiel action by each denominator are injective.\n  We also construct a comparison homomorphism from the localization of the universal Rota-Baxter envelope to the Rota-Baxter envelope of the Zinbiel localization. We obtain its surjectivity and determine its kernel. For the free Zinbiel algebra localized at a one-unit, the first comparison homomorphism is injective but not surjective, whereas the second one is surjective but not injective.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.AC"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Finitistic dimensions of affine cellular Artin algebras",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18361",
+    "guid": "oai:arXiv.org:2612.18361v1",
+    "author": "Liang Chen, Zhenxian Chen, Yongyi Wen, Weiheng Xia",
+    "thumbnail": "",
+    "description": "arXiv:2612.18361v1 Announce Type: cross \nAbstract: Let $R$ be a commutative artinian ring and let $A$ be an affine cellular Artin $R$-algebra. We prove that the left and right big finitistic dimensions of $A$ coincide and are bounded above by $2\\min\\{s,m\\}-2$, where $s$ is the number of isomorphism classes of simple left $A$-modules and $m$ is the length of an affine cell chain. Taking $m$ to be the minimum length of an affine cell chain, we construct examples with $s<m$, $s=m$ and $s>m$. In these examples the little and big finitistic dimensions both attain $2s-2$ when $s\\le m$ and $2m-2$ when $m<s$.",
+    "content": "arXiv:2612.18361v1 Announce Type: cross \nAbstract: Let $R$ be a commutative artinian ring and let $A$ be an affine cellular Artin $R$-algebra. We prove that the left and right big finitistic dimensions of $A$ coincide and are bounded above by $2\\min\\{s,m\\}-2$, where $s$ is the number of isomorphism classes of simple left $A$-modules and $m$ is the length of an affine cell chain. Taking $m$ to be the minimum length of an affine cell chain, we construct examples with $s<m$, $s=m$ and $s>m$. In these examples the little and big finitistic dimensions both attain $2s-2$ when $s\\le m$ and $2m-2$ when $m<s$.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Additive-multiplicative double Poisson vertex algebras",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.18068",
+    "guid": "oai:arXiv.org:2612.18068v1",
+    "author": "Zhuyang Li",
+    "thumbnail": "",
+    "description": "arXiv:2612.18068v1 Announce Type: cross \nAbstract: Motivated by double Poisson vertex algebras, double multiplicative Poisson vertex algebras and Poisson $H$-pseudoalgebras, we introduce additive-multiplicative double Poisson vertex algebras. Starting from an additive-multiplicative analogue of the graded Lie algebra governing double Lie algebra structures, we construct a graded Lie algebra whose Maurer--Cartan elements correspond bijectively to additive-multiplicative double Poisson vertex algebra structures.",
+    "content": "arXiv:2612.18068v1 Announce Type: cross \nAbstract: Motivated by double Poisson vertex algebras, double multiplicative Poisson vertex algebras and Poisson $H$-pseudoalgebras, we introduce additive-multiplicative double Poisson vertex algebras. Starting from an additive-multiplicative analogue of the graded Lie algebra governing double Lie algebra structures, we construct a graded Lie algebra whose Maurer--Cartan elements correspond bijectively to additive-multiplicative double Poisson vertex algebra structures.",
+    "enclosure": {},
+    "categories": [
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "A counterexample to Jacobson's conjecture",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.17947",
+    "guid": "oai:arXiv.org:2612.17947v1",
+    "author": "Jason Fang, Jason Bell",
+    "thumbnail": "",
+    "description": "arXiv:2612.17947v1 Announce Type: new \nAbstract: We construct a left and right noetherian complex algebra whose Jacobson radical has a nonzero intersection of its powers, thereby disproving Jacobson's conjecture. The construction and proof were discovered by Claude Fable 5.2 using research notes generated with the assistance of ChatGPT-6 Astra.",
+    "content": "arXiv:2612.17947v1 Announce Type: new \nAbstract: We construct a left and right noetherian complex algebra whose Jacobson radical has a nonzero intersection of its powers, thereby disproving Jacobson's conjecture. The construction and proof were discovered by Claude Fable 5.2 using research notes generated with the assistance of ChatGPT-6 Astra.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Non-metric Levi-Civita products on Lie algebras",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2612.17599",
+    "guid": "oai:arXiv.org:2612.17599v1",
+    "author": "Javier R\\'andez-Ib\\'a\\~nez, Gil Salgado",
+    "thumbnail": "",
+    "description": "arXiv:2612.17599v1 Announce Type: new \nAbstract: In this paper, we study Levi-Civita products defined by a nondegenerate bilinear form, without assuming any kind of symmetry, by means of Koszul-type identities on a Lie algebra $\\mathfrak{g}$. We recover and generalize classical results on when the associated products are flat or define left-symmetric products on the Lie algebra $\\mathfrak{g}$. We characterize flat Levi-Civita products, as well as the well-known Milnor algebras.",
+    "content": "arXiv:2612.17599v1 Announce Type: new \nAbstract: In this paper, we study Levi-Civita products defined by a nondegenerate bilinear form, without assuming any kind of symmetry, by means of Koszul-type identities on a Lie algebra $\\mathfrak{g}$. We recover and generalize classical results on when the associated products are flat or define left-symmetric products on the Lie algebra $\\mathfrak{g}$. We characterize flat Levi-Civita products, as well as the well-known Milnor algebras.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Classification of 3-dimensional unital commutative algebras",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2610.18689",
+    "guid": "oai:arXiv.org:2610.18689v2",
+    "author": "Maqpal Eraliyeva, Ivan Kaygorodov",
+    "thumbnail": "",
+    "description": "arXiv:2610.18689v2 Announce Type: replace \nAbstract: We present the complete classification of non-isomorphic complex $3$-dimensional unital commutative algebras. Every such algebra decomposes canonically as $\\mathbb Ce_1\\oplus V$, where $e_1$ is the unit and $V$ is the kernel of the trace form; the induced traceless $2$-dimensional commutative algebra on $V$ is one of four algebras, and the classification reduces to the classification of symmetric bilinear forms on $V$ up to the automorphisms of this kernel. The answer consists of six algebras, three one-parameter families, one two-parameter family and one three-parameter family. We also determine the associative, Jordan, $\\mathfrak{CCD}$- and simple algebras of the list.",
+    "content": "arXiv:2610.18689v2 Announce Type: replace \nAbstract: We present the complete classification of non-isomorphic complex $3$-dimensional unital commutative algebras. Every such algebra decomposes canonically as $\\mathbb Ce_1\\oplus V$, where $e_1$ is the unit and $V$ is the kernel of the trace form; the induced traceless $2$-dimensional commutative algebra on $V$ is one of four algebras, and the classification reduces to the classification of symmetric bilinear forms on $V$ up to the automorphisms of this kernel. The answer consists of six algebras, three one-parameter families, one two-parameter family and one three-parameter family. We also determine the associative, Jordan, $\\mathfrak{CCD}$- and simple algebras of the list.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Quantum upper triangular matrix algebras",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2512.19664",
+    "guid": "oai:arXiv.org:2512.19664v3",
+    "author": "\\'Erica Z. Fornaroli, Mykola Khrypchenko, Samuel A. Lopes, Ednei A. Santulo Jr",
+    "thumbnail": "",
+    "description": "arXiv:2512.19664v3 Announce Type: replace-cross \nAbstract: Following the ideas in~\\cite{yM88,T90,Takeuchi2002} and inspiration from~\\cite{KO24}, we construct a bialgebra $T_q(n)$ and a pointed Hopf algebra $UT_q(n)$ which quantize the coordinate rings of the algebra of upper triangular matrices and of the group of invertible upper triangular matrices of size $n\\geq 2$, respectively, where $q$ is a nonzero parameter. The resulting structure on $UT_q(n)$ is neither commutative nor cocommutative and it can be seen as a Hopf quotient of the Takeuchi's two-parameter quantization~\\cite{T90} of ${\\rm GL}(n)$ corresponding to a specific choice of parameters. The motivation comes from the idea of quantizing the incidence algebra of a finite poset, as the latter can be embedded as a subalgebra of the algebra of upper triangular matrices. We further study and compare the Lie algebras of derivations, the automorphism groups and the low degree Hochschild cohomology of these algebras in case $n=2$.",
+    "content": "arXiv:2512.19664v3 Announce Type: replace-cross \nAbstract: Following the ideas in~\\cite{yM88,T90,Takeuchi2002} and inspiration from~\\cite{KO24}, we construct a bialgebra $T_q(n)$ and a pointed Hopf algebra $UT_q(n)$ which quantize the coordinate rings of the algebra of upper triangular matrices and of the group of invertible upper triangular matrices of size $n\\geq 2$, respectively, where $q$ is a nonzero parameter. The resulting structure on $UT_q(n)$ is neither commutative nor cocommutative and it can be seen as a Hopf quotient of the Takeuchi's two-parameter quantization~\\cite{T90} of ${\\rm GL}(n)$ corresponding to a specific choice of parameters. The motivation comes from the idea of quantizing the incidence algebra of a finite poset, as the latter can be embedded as a subalgebra of the algebra of upper triangular matrices. We further study and compare the Lie algebras of derivations, the automorphism groups and the low degree Hochschild cohomology of these algebras in case $n=2$.",
+    "enclosure": {},
+    "categories": [
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "On Gauge Equivalence of Twisted Quantum Doubles",
+    "pubDate": "2026-12-14 05:00:00",
+    "link": "https://arxiv.org/abs/2408.09353",
+    "guid": "oai:arXiv.org:2408.09353v2",
+    "author": "Bowen Li, Gongxiang Liu",
+    "thumbnail": "",
+    "description": "arXiv:2408.09353v2 Announce Type: replace-cross \nAbstract: We study the quantum double of a finite abelian group $G$ twisted by a $3$-cocycle and give a sufficient condition when such a twisted quantum double will be gauge equivalent to a ordinary quantum double of a finite group. Moreover, we will determine when a twisted quantum double of a cyclic group is genuine. As an application, we contribute to the classification of coradically graded finite-dimensional pointed coquasi-Hopf algebras over abelian groups. As a byproduct, we show that the Nichols algebras $\\mathcal{B}(M_1\\oplus M_2 \\oplus M_3)$ are infinite-dimensional where $M_1,M_2,M_3$ are three different simple Yetter-Drinfeld modules of $D_8$.",
+    "content": "arXiv:2408.09353v2 Announce Type: replace-cross \nAbstract: We study the quantum double of a finite abelian group $G$ twisted by a $3$-cocycle and give a sufficient condition when such a twisted quantum double will be gauge equivalent to a ordinary quantum double of a finite group. Moreover, we will determine when a twisted quantum double of a cyclic group is genuine. As an application, we contribute to the classification of coradically graded finite-dimensional pointed coquasi-Hopf algebras over abelian groups. As a byproduct, we show that the Nichols algebras $\\mathcal{B}(M_1\\oplus M_2 \\oplus M_3)$ are infinite-dimensional where $M_1,M_2,M_3$ are three different simple Yetter-Drinfeld modules of $D_8$.",
+    "enclosure": {},
+    "categories": [
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
     "title": "Double Poisson pseudoalgebras over cocommutative Hopf algebras",
     "pubDate": "2026-12-11 05:00:00",
     "link": "https://arxiv.org/abs/2612.16816",
