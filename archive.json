@@ -291,6 +291,24 @@
     "__source": "https://rss.arxiv.org/rss/math.RA"
   },
   {
+    "title": "Squarefree monomial ideals with linear quotients",
+    "pubDate": "2026-12-18 05:00:00",
+    "link": "https://arxiv.org/abs/2612.11296",
+    "guid": "oai:arXiv.org:2612.11296",
+    "author": "Mansi Mittal, Kumari Saloni",
+    "thumbnail": "",
+    "description": "arXiv:2612.11296 Announce Type: cross \nAbstract: In this paper, we prove that if a squarefree monomial ideal $I\\subseteq K[x_1,\\ldots,x_n]$, generated in distinct degrees, has componentwise linear quotients, then $I$ has linear quotients. Our result partially answers a question asked by Jahan and Zheng in \\cite{MR2557882}. We also give an example to negate the fact that componentwise linear monomial ideals have linear quotients.",
+    "content": "arXiv:2612.11296 Announce Type: cross \nAbstract: In this paper, we prove that if a squarefree monomial ideal $I\\subseteq K[x_1,\\ldots,x_n]$, generated in distinct degrees, has componentwise linear quotients, then $I$ has linear quotients. Our result partially answers a question asked by Jahan and Zheng in \\cite{MR2557882}. We also give an example to negate the fact that componentwise linear monomial ideals have linear quotients.",
+    "enclosure": {},
+    "categories": [
+      "math.AC",
+      "math.AT",
+      "math.CO",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-18"
+  },
+  {
     "title": "On the arithmetic of Krull monoids with small class groups",
     "pubDate": "2026-12-18 05:00:00",
     "link": "https://arxiv.org/abs/2612.09651",
