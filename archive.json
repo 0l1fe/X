@@ -1,5 +1,576 @@
 [
   {
+    "title": "A Linear Upper Bound in Paz's Length Conjecture",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.41381",
+    "guid": "oai:arXiv.org:2612.41381v1",
+    "author": "Igor Vorotnikov, Nikita Glebskii, Alina Shipova, Igor Afanasev",
+    "thumbnail": "",
+    "description": "arXiv:2612.41381v1 Announce Type: new \nAbstract: Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove that $\\ell(S)\\le (3/\\sqrt{2})n-2$. We also prove the sharp bound $\\ell(S)\\le 2n-2$ for $n\\le 33$ and for odd $n\\le 43$.\n  The linear coefficient comes from comparing two estimates for the growth of the word spaces. A repeated minimum for right multiplication induces a cyclic action of the generators on a quotient. Counting extensions of normal words in its simple factors gives a lower bound for growth over an entire interval. Two constructions of generating pairs then convert the asymptotic bound into finite estimates involving the maximal degree of a minimal polynomial in the first word space.\n  The three upper bounds have been verified in Lean 4.",
+    "content": "arXiv:2612.41381v1 Announce Type: new \nAbstract: Let $S$ generate the full matrix algebra $M_n(F)$ over an arbitrary field. Its length $\\ell(S)$ is the least $k$ such that products of at most $k$ elements of $S$, including the empty product, span $M_n(F)$. We prove that $\\ell(S)\\le (3/\\sqrt{2})n-2$. We also prove the sharp bound $\\ell(S)\\le 2n-2$ for $n\\le 33$ and for odd $n\\le 43$.\n  The linear coefficient comes from comparing two estimates for the growth of the word spaces. A repeated minimum for right multiplication induces a cyclic action of the generators on a quotient. Counting extensions of normal words in its simple factors gives a lower bound for growth over an entire interval. Two constructions of generating pairs then convert the asymptotic bound into finite estimates involving the maximal degree of a minimal polynomial in the first word space.\n  The three upper bounds have been verified in Lean 4.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.CO"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Fixed-period simultaneous splitting over iterated Laurent series fields",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.41098",
+    "guid": "oai:arXiv.org:2612.41098v1",
+    "author": "Marina Palaisti",
+    "thumbnail": "",
+    "description": "arXiv:2612.41098v1 Announce Type: new \nAbstract: Let $F=k((t_1))\\cdots((t_r))$, where $k$ is algebraically closed of characteristic zero, and let $p$ be a prime. For $2\\le d\\le r$ and $e\\ge1$, we compute the smallest degree of an extension that kills all of $H^d(F,\\mathbb Z/p^e)$: it is $p^{e+(r-d)\\lceil e/d\\rceil}$. We describe every extension attaining this degree through its elementary divisors and give an enumeration formula. In degree two the exponent is $r\\lfloor e/2\\rfloor+(r-1)(e\\bmod2)$. For $r\\ge3$, the optimal extension is unique when $e$ is even, whereas there are $(p^r-1)/(p-1)$ optimal extensions when $e$ is odd. We characterize finite families having exactly the same finite splitting extensions as the full cohomology group by a condition on decomposable exterior vectors modulo $p$. In the Brauer group, exactly $r$ classes are necessary and sufficient for this property when $r\\ge3$. The construction uses the finite-field alternating forms of Gow and Quinlan. We also construct detecting families in every degree by Moore determinants and give explicit four-class Brauer examples for all primes.",
+    "content": "arXiv:2612.41098v1 Announce Type: new \nAbstract: Let $F=k((t_1))\\cdots((t_r))$, where $k$ is algebraically closed of characteristic zero, and let $p$ be a prime. For $2\\le d\\le r$ and $e\\ge1$, we compute the smallest degree of an extension that kills all of $H^d(F,\\mathbb Z/p^e)$: it is $p^{e+(r-d)\\lceil e/d\\rceil}$. We describe every extension attaining this degree through its elementary divisors and give an enumeration formula. In degree two the exponent is $r\\lfloor e/2\\rfloor+(r-1)(e\\bmod2)$. For $r\\ge3$, the optimal extension is unique when $e$ is even, whereas there are $(p^r-1)/(p-1)$ optimal extensions when $e$ is odd. We characterize finite families having exactly the same finite splitting extensions as the full cohomology group by a condition on decomposable exterior vectors modulo $p$. In the Brauer group, exactly $r$ classes are necessary and sufficient for this property when $r\\ge3$. The construction uses the finite-field alternating forms of Gow and Quinlan. We also construct detecting families in every degree by Moore determinants and give explicit four-class Brauer examples for all primes.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.NT"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "A cyclic trace formula and the classification of Hopf algebras of prime dimension",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.40999",
+    "guid": "oai:arXiv.org:2612.40999v1",
+    "author": "Xiangqian Guo, Yunnan Li, Weizhao Lu",
+    "thumbnail": "",
+    "description": "arXiv:2612.40999v1 Announce Type: new \nAbstract: Let $p$ and $q$ be distinct primes. We prove that every Hopf algebra of dimension $p$ over an algebraically closed field of characteristic $q$ is isomorphic to the group algebra of the cyclic group of order $p$. Our argument also recovers Zhu's theorem in characteristic zero by specialization. Together with the classification of Ng and Wang in characteristic $p$, these results imply that every Hopf algebra of prime dimension over any field is commutative and cocommutative. The proof uses a trace formula for Hopf algebras $H$ of dimension $N$ over $\\overline{\\mathbb F}_q$ with $q\\nmid N$. Let $e\\in H$ be the normalized regular character of $H^*$. For every finite-dimensional $H$-module $X$ and every positive integer $n$ prime to $q$, the Brauer trace of the $n$-th power of the canonical tensor acting on $X\\otimes H^*$ equals $N$ times the Brauer trace of the left cyclic shift on $e(X^{\\otimes n})$. The formula requires no semisimplicity assumption on $H$.",
+    "content": "arXiv:2612.40999v1 Announce Type: new \nAbstract: Let $p$ and $q$ be distinct primes. We prove that every Hopf algebra of dimension $p$ over an algebraically closed field of characteristic $q$ is isomorphic to the group algebra of the cyclic group of order $p$. Our argument also recovers Zhu's theorem in characteristic zero by specialization. Together with the classification of Ng and Wang in characteristic $p$, these results imply that every Hopf algebra of prime dimension over any field is commutative and cocommutative. The proof uses a trace formula for Hopf algebras $H$ of dimension $N$ over $\\overline{\\mathbb F}_q$ with $q\\nmid N$. Let $e\\in H$ be the normalized regular character of $H^*$. For every finite-dimensional $H$-module $X$ and every positive integer $n$ prime to $q$, the Brauer trace of the $n$-th power of the canonical tensor acting on $X\\otimes H^*$ equals $N$ times the Brauer trace of the left cyclic shift on $e(X^{\\otimes n})$. The formula requires no semisimplicity assumption on $H$.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Symmetric Chen Modules for the Lie Algebras Underlying Leavitt Path Algebras",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.40965",
+    "guid": "oai:arXiv.org:2612.40965v1",
+    "author": "Huynh Pham Minh Nguyen (Department of Mathematics and Informatics, Ho Chi Minh City University of Education, Ho Chi Minh City, Vietnam), Huynh Viet Khanh (Department of Mathematics and Informatics, Ho Chi Minh City University of Education, Ho Chi Minh City, Vietnam)",
+    "thumbnail": "",
+    "description": "arXiv:2612.40965v1 Announce Type: new \nAbstract: Let $A=L_K(E)$, and regard $A$ as a Lie algebra under the commutator bracket $[a,b]=ab-ba$, denoted by $A^-$. For $M=V_{[p]}$ or $M=\\mathbf N_w$, we study the symmetric powers $\\Sym^rM$ under the induced action of $A^-$. Multisets of cardinality $r$ on $[p]$ or on the set of finite paths ending at $w$, respectively, index a monomial basis of $\\Sym^rM$. When $r!\\neq0$ in $K$, the algebra $U(A^-)$ acts densely on $\\Sym^rM$. We prove simplicity and show that every endomorphism is scalar. For $M,N$ of these two forms and degrees $r,s\\geq0$ with $r!\\neq0$ and $s!\\neq0$ in $K$, we determine $\\Hom_{A^-}(\\Sym^rM,\\Sym^sN)$. In characteristic $\\ell>0$, we identify the invariant subalgebra as the $K$-span of $\\ell$th powers and construct the Frobenius filtration. For $r,q\\geq0$, multiplication by a nonzero invariant of degree $q\\ell$ defines an injective $A^-$-homomorphism $\\Sym^rM\\to\\Sym^{r+q\\ell}M$. We also prove that these modules are restricted in prime characteristic and that, when $\\dim_KM\\geq2$, $r\\geq2$, and $r!\\neq0$ in $K$, the modules $\\Sym^rM$ do not arise by restriction from associative $A$-modules. We compute their representation kernels; when $r\\neq0$ in $K$, these kernels equal the known annihilators of the corresponding Chen modules. For the Toeplitz graph, the symmetric powers of the sink Chen module are spaces of homogeneous polynomials in variables indexed by $\\{-1,0,1,\\ldots\\}$.",
+    "content": "arXiv:2612.40965v1 Announce Type: new \nAbstract: Let $A=L_K(E)$, and regard $A$ as a Lie algebra under the commutator bracket $[a,b]=ab-ba$, denoted by $A^-$. For $M=V_{[p]}$ or $M=\\mathbf N_w$, we study the symmetric powers $\\Sym^rM$ under the induced action of $A^-$. Multisets of cardinality $r$ on $[p]$ or on the set of finite paths ending at $w$, respectively, index a monomial basis of $\\Sym^rM$. When $r!\\neq0$ in $K$, the algebra $U(A^-)$ acts densely on $\\Sym^rM$. We prove simplicity and show that every endomorphism is scalar. For $M,N$ of these two forms and degrees $r,s\\geq0$ with $r!\\neq0$ and $s!\\neq0$ in $K$, we determine $\\Hom_{A^-}(\\Sym^rM,\\Sym^sN)$. In characteristic $\\ell>0$, we identify the invariant subalgebra as the $K$-span of $\\ell$th powers and construct the Frobenius filtration. For $r,q\\geq0$, multiplication by a nonzero invariant of degree $q\\ell$ defines an injective $A^-$-homomorphism $\\Sym^rM\\to\\Sym^{r+q\\ell}M$. We also prove that these modules are restricted in prime characteristic and that, when $\\dim_KM\\geq2$, $r\\geq2$, and $r!\\neq0$ in $K$, the modules $\\Sym^rM$ do not arise by restriction from associative $A$-modules. We compute their representation kernels; when $r\\neq0$ in $K$, these kernels equal the known annihilators of the corresponding Chen modules. For the Toeplitz graph, the symmetric powers of the sink Chen module are spaces of homogeneous polynomials in variables indexed by $\\{-1,0,1,\\ldots\\}$.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "The Ziegler spectrum of a discrete valuation ring",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.40888",
+    "guid": "oai:arXiv.org:2612.40888v1",
+    "author": "Pablo S. Ocal",
+    "thumbnail": "",
+    "description": "arXiv:2612.40888v1 Announce Type: cross \nAbstract: In this expository note we describe the Ziegler spectrum of a discrete valuation ring, culminating with its quasi-compactness. We emphasize the interconnection between model theory and representation theory.",
+    "content": "arXiv:2612.40888v1 Announce Type: cross \nAbstract: In this expository note we describe the Ziegler spectrum of a discrete valuation ring, culminating with its quasi-compactness. We emphasize the interconnection between model theory and representation theory.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.LO",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Fourier transform of color Batalin-Vilkovisky algebras",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.40374",
+    "guid": "oai:arXiv.org:2612.40374v1",
+    "author": "Ruobing Chen, Zhuyang Li",
+    "thumbnail": "",
+    "description": "arXiv:2612.40374v1 Announce Type: new \nAbstract: Let $X$ be a finite-dimensional $\\mathbb Z\\times G$-graded vector space over a field of characteristic zero, where $G$ is an abelian group with a commutation factor. We prove that the Fourier transform identifies the polynomial polyvector algebras on $X$ and its shifted dual $X^\\vee[1]$ as color Batalin-Vilkovisky algebras. The Fourier transform also identifies the quantum BV complexes associated with corresponding solutions of the quantum master equation. This isomorphism preserves the $u$-adic filtrations and hence induces an isomorphism of the associated spectral sequences.",
+    "content": "arXiv:2612.40374v1 Announce Type: new \nAbstract: Let $X$ be a finite-dimensional $\\mathbb Z\\times G$-graded vector space over a field of characteristic zero, where $G$ is an abelian group with a commutation factor. We prove that the Fourier transform identifies the polynomial polyvector algebras on $X$ and its shifted dual $X^\\vee[1]$ as color Batalin-Vilkovisky algebras. The Fourier transform also identifies the quantum BV complexes associated with corresponding solutions of the quantum master equation. This isomorphism preserves the $u$-adic filtrations and hence induces an isomorphism of the associated spectral sequences.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Certified weak reduction and right rank formulas for free multivariate Ore extensions",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.40248",
+    "guid": "oai:arXiv.org:2612.40248v1",
+    "author": "Hoang Anh Tu",
+    "thumbnail": "",
+    "description": "arXiv:2612.40248v1 Announce Type: new \nAbstract: We study free multivariate Ore extensions over effective division rings, allowing matrix-valued coefficient actions and nonzero skew derivations. Using the degree filtration and entire leading homogeneous components, we formulate a lifting criterion for relations and develop a terminating left reduction algorithm. The algorithm computes free bases of finitely generated left submodules and their syzygy modules, together with invertible transformation matrices and finite linear-algebra certificates. The algorithm uses effective division-ring arithmetic and forward evaluation of the coefficient maps, without requiring a coefficient-image membership oracle. When the degree-one bimodule is finite-dimensional as a right vector space, we obtain a Schreier--Lewin rank formula for right submodules of finite right codimension. A proof through homogeneous complements also identifies the degrees of a filtered free basis and separates structural assumptions from effective quotient data. For diagonal actions with zero derivation and finite coefficient-image indices, we compute the right Hilbert series of two-sided monomial quotients from supplied finite deterministic epsilon-free automata recognizing their surviving words. Examples over rational function fields, including imperfect fields of positive characteristic, exhibit different left and right dimensions and show how coefficient enlargement can collapse extended ideal ranks. The results distinguish certified termination from unresolved complexity bounds and extensions to nonmonomial quotients.",
+    "content": "arXiv:2612.40248v1 Announce Type: new \nAbstract: We study free multivariate Ore extensions over effective division rings, allowing matrix-valued coefficient actions and nonzero skew derivations. Using the degree filtration and entire leading homogeneous components, we formulate a lifting criterion for relations and develop a terminating left reduction algorithm. The algorithm computes free bases of finitely generated left submodules and their syzygy modules, together with invertible transformation matrices and finite linear-algebra certificates. The algorithm uses effective division-ring arithmetic and forward evaluation of the coefficient maps, without requiring a coefficient-image membership oracle. When the degree-one bimodule is finite-dimensional as a right vector space, we obtain a Schreier--Lewin rank formula for right submodules of finite right codimension. A proof through homogeneous complements also identifies the degrees of a filtered free basis and separates structural assumptions from effective quotient data. For diagonal actions with zero derivation and finite coefficient-image indices, we compute the right Hilbert series of two-sided monomial quotients from supplied finite deterministic epsilon-free automata recognizing their surviving words. Examples over rational function fields, including imperfect fields of positive characteristic, exhibit different left and right dimensions and show how coefficient enlargement can collapse extended ideal ranks. The results distinguish certified termination from unresolved complexity bounds and extensions to nonmonomial quotients.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Principal and plenary train algebras: roots and idempotents",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.40168",
+    "guid": "oai:arXiv.org:2612.40168v1",
+    "author": "Dmitri Piontkovski, Fouad Zitan",
+    "thumbnail": "",
+    "description": "arXiv:2612.40168v1 Announce Type: new \nAbstract: Over an infinite field of characteristic different from $2$, we resolve two longstanding conjectures on train algebras. The first, due to Holgate (1984) and Guti\\'errez Fern\\'andez (2000), asks whether every finite-dimensional principal train algebra is plenary train. The second conjecture, also due to Guti\\'errez Fern\\'andez, states that every plenary train root of a plenary and principal train algebra is either $1$ or a product of doubled principal train roots. We disprove both conjectures, the second in characteristic $0$, by constructing five-dimensional counterexamples, and show that $5$ is the smallest possible dimension in both cases. However, we prove that, if a principal and plenary train algebra admits a weight-one idempotent, then the second conjecture holds for it. In characteristic $0$, when $1$ is a simple plenary train root, we also describe the weight-one idempotents in terms of the plenary train polynomial. This extends a theorem of Behn and Hentzel. Our approach interprets the plenary powers of elements of weight one as iterates of a quadratic polynomial map $\\Phi$. This map is a locally finite polynomial endomorphism in the sense of Furter and Maubach precisely when the algebra is plenary train. The positive result for the second conjecture follows by linearising $\\Phi$ at a weight-one idempotent.",
+    "content": "arXiv:2612.40168v1 Announce Type: new \nAbstract: Over an infinite field of characteristic different from $2$, we resolve two longstanding conjectures on train algebras. The first, due to Holgate (1984) and Guti\\'errez Fern\\'andez (2000), asks whether every finite-dimensional principal train algebra is plenary train. The second conjecture, also due to Guti\\'errez Fern\\'andez, states that every plenary train root of a plenary and principal train algebra is either $1$ or a product of doubled principal train roots. We disprove both conjectures, the second in characteristic $0$, by constructing five-dimensional counterexamples, and show that $5$ is the smallest possible dimension in both cases. However, we prove that, if a principal and plenary train algebra admits a weight-one idempotent, then the second conjecture holds for it. In characteristic $0$, when $1$ is a simple plenary train root, we also describe the weight-one idempotents in terms of the plenary train polynomial. This extends a theorem of Behn and Hentzel. Our approach interprets the plenary powers of elements of weight one as iterates of a quadratic polynomial map $\\Phi$. This map is a locally finite polynomial endomorphism in the sense of Furter and Maubach precisely when the algebra is plenary train. The positive result for the second conjecture follows by linearising $\\Phi$ at a weight-one idempotent.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Monogenic principal train algebras need not be genetic",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.40145",
+    "guid": "oai:arXiv.org:2612.40145v1",
+    "author": "Dmitri Piontkovski, Fouad Zitan",
+    "thumbnail": "",
+    "description": "arXiv:2612.40145v1 Announce Type: new \nAbstract: In 1984, Holgate asserted that every finite-dimensional monogenic principal train algebra is genetic. He later acknowledged inaccuracies in his argument, and no correct proof has appeared since. Working over an infinite field of characteristic different from $2$, we disprove this assertion already in dimension $5$: we construct a one-parameter family $A_5(\\varepsilon)$ of pairwise non-isomorphic five-dimensional monogenic principal train algebras that are not genetic. We also exhibit a six-dimensional monogenic principal train algebra $A_6$, again not genetic, whose weight-zero ideal is isomorphic to Suttles's classical non-nilpotent, solvable, power-associative nilalgebra. Moreover, $A_5(0)$ embeds in $A_6$ as a monogenic subalgebra whenever the characteristic is also different from $5$. All these counterexamples are train algebras even in the sense of Lyubich. Complementing these examples, we establish three dimension bounds: every principal train algebra of dimension at most $3$ is special train, every one of dimension at most $4$ is genetic, and every one of dimension at most $5$ has a nilpotent weight-zero ideal. Each bound is sharp, even among monogenic algebras. Finally, we locate the gap in Holgate's argument: an unjustified passage to the quotient involving descending chains of ideals.",
+    "content": "arXiv:2612.40145v1 Announce Type: new \nAbstract: In 1984, Holgate asserted that every finite-dimensional monogenic principal train algebra is genetic. He later acknowledged inaccuracies in his argument, and no correct proof has appeared since. Working over an infinite field of characteristic different from $2$, we disprove this assertion already in dimension $5$: we construct a one-parameter family $A_5(\\varepsilon)$ of pairwise non-isomorphic five-dimensional monogenic principal train algebras that are not genetic. We also exhibit a six-dimensional monogenic principal train algebra $A_6$, again not genetic, whose weight-zero ideal is isomorphic to Suttles's classical non-nilpotent, solvable, power-associative nilalgebra. Moreover, $A_5(0)$ embeds in $A_6$ as a monogenic subalgebra whenever the characteristic is also different from $5$. All these counterexamples are train algebras even in the sense of Lyubich. Complementing these examples, we establish three dimension bounds: every principal train algebra of dimension at most $3$ is special train, every one of dimension at most $4$ is genetic, and every one of dimension at most $5$ has a nilpotent weight-zero ideal. Each bound is sharp, even among monogenic algebras. Finally, we locate the gap in Holgate's argument: an unjustified passage to the quotient involving descending chains of ideals.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Chiral differential operators and global vertex algebras on acyclic cluster varieties",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39985",
+    "guid": "oai:arXiv.org:2612.39985v1",
+    "author": "Xiaomin Tang, Yu Zhang",
+    "thumbnail": "",
+    "description": "arXiv:2612.39985v1 Announce Type: new \nAbstract: For every $n\\ge4$ we glue the same logarithmic free fields on the seed tori of type $D_n$ in two ways and prove that the resulting global sections are nonisomorphic as abstract complex vertex algebras. Both have central charge $2n$ and the same coefficient-free cluster algebra in weight zero. One gluing uses tagged flips of a punctured polygon, the other the Jacobian of the exchange equations for an arbitrary acyclic seed. From a hypothetical isomorphism we recover an isomorphism of function rings by projection. The weight-one pairing then forces a sum of two residues to vanish, whereas the two fork mutations give the value $2$. The Jacobian construction yields a conformal sheaf of chiral differential operators for every coefficient-free complex cluster algebra admitting an acyclic seed. A finite intersection computes its global sections in every weight. In type $A_n$ the polygon and fan matrix lifts are gauge equivalent. In types $B_2=C_2$ and $G_2$ the lifts extend across the deep point.",
+    "content": "arXiv:2612.39985v1 Announce Type: new \nAbstract: For every $n\\ge4$ we glue the same logarithmic free fields on the seed tori of type $D_n$ in two ways and prove that the resulting global sections are nonisomorphic as abstract complex vertex algebras. Both have central charge $2n$ and the same coefficient-free cluster algebra in weight zero. One gluing uses tagged flips of a punctured polygon, the other the Jacobian of the exchange equations for an arbitrary acyclic seed. From a hypothetical isomorphism we recover an isomorphism of function rings by projection. The weight-one pairing then forces a sum of two residues to vanish, whereas the two fork mutations give the value $2$. The Jacobian construction yields a conformal sheaf of chiral differential operators for every coefficient-free complex cluster algebra admitting an acyclic seed. A finite intersection computes its global sections in every weight. In type $A_n$ the polygon and fan matrix lifts are gauge equivalent. In types $B_2=C_2$ and $G_2$ the lifts extend across the deep point.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.RT"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Spaces of diagonalisable endomorphisms of a symplectic space",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39899",
+    "guid": "oai:arXiv.org:2612.39899v1",
+    "author": "Cl\\'ement de Seguins Pazzis",
+    "thumbnail": "",
+    "description": "arXiv:2612.39899v1 Announce Type: new \nAbstract: Let (V,s) be a symplectic space of dimension 2n>0 over an arbitrary field F. An endomorphism u of V is called s-alternating whenever (x,y) -> s(x,u(y)) is an alternating form.\n  We show that every linear subspace of diagonalisable s-alternating endomorphisms has dimension at most n^2, and we characterize the spaces that have dimension n^2. In particular, we prove that subspaces of dimension n^2 of this kind exist if and only if every n-by-n symmetric matrix with entries in F is diagonalisable over F, in which case these spaces form a single orbit under the action of the pseudosymplectic group of s, and we also classify their orbits under the action of the symplectic group of s.\n  The proof involves recent deep results on the linear subspaces of s-alternating endomorphisms in which no element has a nonzero fixed vector.",
+    "content": "arXiv:2612.39899v1 Announce Type: new \nAbstract: Let (V,s) be a symplectic space of dimension 2n>0 over an arbitrary field F. An endomorphism u of V is called s-alternating whenever (x,y) -> s(x,u(y)) is an alternating form.\n  We show that every linear subspace of diagonalisable s-alternating endomorphisms has dimension at most n^2, and we characterize the spaces that have dimension n^2. In particular, we prove that subspaces of dimension n^2 of this kind exist if and only if every n-by-n symmetric matrix with entries in F is diagonalisable over F, in which case these spaces form a single orbit under the action of the pseudosymplectic group of s, and we also classify their orbits under the action of the symplectic group of s.\n  The proof involves recent deep results on the linear subspaces of s-alternating endomorphisms in which no element has a nonzero fixed vector.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Quadratic homogeneous dependence problem and simple commutative Engel algebras",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39823",
+    "guid": "oai:arXiv.org:2612.39823v1",
+    "author": "Altyngul Naurazbekova, Ualbai Umirbaev",
+    "thumbnail": "",
+    "description": "arXiv:2612.39823v1 Announce Type: new \nAbstract: Let $K$ be a field of characteristic zero. We construct a quadratic homogeneous polynomial map $F\\colon K^{15}\\to K^{15}$ whose Jacobian matrix is nilpotent and whose components are linearly independent over $K$. This gives a negative answer to the homogeneous dependence problem in degree two, the only degree in which it remained open. The commutative algebra $A_F$ with the multiplication $z\\cdot z=F(z)$ is a simple finite-dimensional Engel algebra; hence finite-dimensional commutative Engel algebras need not be solvable. The algebra $A_F$ is not a nilalgebra. Moreover, no iterate $F^{\\circ m}$ is zero, and there is an integer point whose orbit under $F$ never reaches zero.",
+    "content": "arXiv:2612.39823v1 Announce Type: new \nAbstract: Let $K$ be a field of characteristic zero. We construct a quadratic homogeneous polynomial map $F\\colon K^{15}\\to K^{15}$ whose Jacobian matrix is nilpotent and whose components are linearly independent over $K$. This gives a negative answer to the homogeneous dependence problem in degree two, the only degree in which it remained open. The commutative algebra $A_F$ with the multiplication $z\\cdot z=F(z)$ is a simple finite-dimensional Engel algebra; hence finite-dimensional commutative Engel algebras need not be solvable. The algebra $A_F$ is not a nilalgebra. Moreover, no iterate $F^{\\circ m}$ is zero, and there is an integer point whose orbit under $F$ never reaches zero.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Solvability of Two Systems of Dual Quaternion Matrix Equations with Applications",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39116",
+    "guid": "oai:arXiv.org:2612.39116v2",
+    "author": "Yang Wu, Jinxing Zhao, Ziyu Zhu, Yexiao Lei",
+    "thumbnail": "",
+    "description": "arXiv:2612.39116v2 Announce Type: replace \nAbstract: In this paper, we investigate the solvability of two systems of dual quaternion matrix equations, $(AX, CXD, FXG)=(B, E, H)$ and $(XA, DXC, GXF)=(B, E, H)$, using generalized inverses and matrix ranks. Necessary and sufficient conditions for consistency are established, and explicit expressions for the general solutions are derived. Several special cases are also considered. A numerical experiment is presented to validate the main results, and an application to color image encryption and decryption is explored.",
+    "content": "arXiv:2612.39116v2 Announce Type: replace \nAbstract: In this paper, we investigate the solvability of two systems of dual quaternion matrix equations, $(AX, CXD, FXG)=(B, E, H)$ and $(XA, DXC, GXF)=(B, E, H)$, using generalized inverses and matrix ranks. Necessary and sufficient conditions for consistency are established, and explicit expressions for the general solutions are derived. Several special cases are also considered. A numerical experiment is presented to validate the main results, and an application to color image encryption and decryption is explored.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Lagrangian Construction of the Enveloping Superalgebra $U(\\mathfrak{gl}_{m|n})$",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2611.28832",
+    "guid": "oai:arXiv.org:2611.28832v2",
+    "author": "Yang Yang",
+    "thumbnail": "",
+    "description": "arXiv:2611.28832v2 Announce Type: replace-cross \nAbstract: We give a Lagrangian construction of the enveloping superalgebra $U(\\mathfrak{gl}_{m|n})$. More precisely, we realize the Schur superalgebra $S(m|n,r)$, the image of $U(\\mathfrak{gl}_{m|n})$ on $(\\mathbb Q^{m|n})^{\\otimes r}$, via the top Borel--Moore homology of mixed Steinberg varieties. Their top-dimensional components are indexed by the admissible matrices of Du and Rui and meet a natural symplectic open subset in Lagrangian subvarieties. As applications, we realize the irreducible polynomial representations of $\\mathfrak{gl}_{m|n}$ on the relevant homology of the fibers of these maps, establish a geometric $(\\mathfrak{gl}_{m|n},\\mathfrak{gl}_{k|l})$-Howe duality and confirm new cases of a conjecture of Douglass and R\\\"ohrle on generalized Steinberg varieties.",
+    "content": "arXiv:2611.28832v2 Announce Type: replace-cross \nAbstract: We give a Lagrangian construction of the enveloping superalgebra $U(\\mathfrak{gl}_{m|n})$. More precisely, we realize the Schur superalgebra $S(m|n,r)$, the image of $U(\\mathfrak{gl}_{m|n})$ on $(\\mathbb Q^{m|n})^{\\otimes r}$, via the top Borel--Moore homology of mixed Steinberg varieties. Their top-dimensional components are indexed by the admissible matrices of Du and Rui and meet a natural symplectic open subset in Lagrangian subvarieties. As applications, we realize the irreducible polynomial representations of $\\mathfrak{gl}_{m|n}$ on the relevant homology of the fibers of these maps, establish a geometric $(\\mathfrak{gl}_{m|n},\\mathfrak{gl}_{k|l})$-Howe duality and confirm new cases of a conjecture of Douglass and R\\\"ohrle on generalized Steinberg varieties.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.AG",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "On extensive amenability of algebras",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2610.00364",
+    "guid": "oai:arXiv.org:2610.00364v2",
+    "author": "Laurent Bartholdi",
+    "thumbnail": "",
+    "description": "arXiv:2610.00364v2 Announce Type: replace \nAbstract: We call a module \\(M\\) over a cocommutative Hopf algebra \\(\\A\\) extensively amenable if its symmetric algebra is amenable as a module over \\(\\Sym(M)\\smashp\\A\\). Using the author's coalgebraic rounding and quotient theorems, we prove that nonzero extensively amenable modules are amenable, that every module over an amenable Hopf algebra is extensively amenable, and that extensive amenability is preserved and reflected by short exact sequences. For permutation modules this definition agrees, over every field, with extensive amenability of group actions. We give a cocycle criterion for amenability of Lie algebras and apply it to construct, over every field, a finitely generated simple amenable Lie algebra of exponential growth.",
+    "content": "arXiv:2610.00364v2 Announce Type: replace \nAbstract: We call a module \\(M\\) over a cocommutative Hopf algebra \\(\\A\\) extensively amenable if its symmetric algebra is amenable as a module over \\(\\Sym(M)\\smashp\\A\\). Using the author's coalgebraic rounding and quotient theorems, we prove that nonzero extensively amenable modules are amenable, that every module over an amenable Hopf algebra is extensively amenable, and that extensive amenability is preserved and reflected by short exact sequences. For permutation modules this definition agrees, over every field, with extensive amenability of group actions. We give a cocycle criterion for amenability of Lie algebras and apply it to construct, over every field, a finitely generated simple amenable Lie algebra of exponential growth.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Amenability of {Lie, Group and Hopf} algebras",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2609.10373",
+    "guid": "oai:arXiv.org:2609.10373v2",
+    "author": "Laurent Bartholdi",
+    "thumbnail": "",
+    "description": "arXiv:2609.10373v2 Announce Type: replace \nAbstract: We propose to define amenability of a Lie algebra by the existence of almost-invariant finite-dimensional subcoalgebras of its universal enveloping algebra.\n  More generally, a module coalgebra of a cocommutative Hopf algebra is amenable if it admits almost-invariant finite-dimensional subcoalgebras. We prove a coalgebraic rounding theorem: almost-invariant finite-dimensional subspaces can be replaced, without loss in the F{\\o}lner constant, by almost-invariant finite-dimensional subcoalgebras. For Lie algebras this implies that our definition is equivalent to Elek's amenability of the left regular module of the universal enveloping algebra seen merely as an associative algebra. For groups this recovers the result that a group is amenable if and only if its group ring is algebraically amenable. It furthermore shows that, for every amenable group, all its nonzero modules are amenable, thus proving an assertion by Gromov.\n  We prove that amenable Hopf algebras are closed under taking subalgebras, quotients, cleft extensions, and directed unions, and that every Hopf algebra locally of subexponential growth is amenable. We give examples of amenable Lie algebras which are not elementarily amenable. Finally, we show that amenability passes to the associated graded Hopf-module coalgebra.",
+    "content": "arXiv:2609.10373v2 Announce Type: replace \nAbstract: We propose to define amenability of a Lie algebra by the existence of almost-invariant finite-dimensional subcoalgebras of its universal enveloping algebra.\n  More generally, a module coalgebra of a cocommutative Hopf algebra is amenable if it admits almost-invariant finite-dimensional subcoalgebras. We prove a coalgebraic rounding theorem: almost-invariant finite-dimensional subspaces can be replaced, without loss in the F{\\o}lner constant, by almost-invariant finite-dimensional subcoalgebras. For Lie algebras this implies that our definition is equivalent to Elek's amenability of the left regular module of the universal enveloping algebra seen merely as an associative algebra. For groups this recovers the result that a group is amenable if and only if its group ring is algebraically amenable. It furthermore shows that, for every amenable group, all its nonzero modules are amenable, thus proving an assertion by Gromov.\n  We prove that amenable Hopf algebras are closed under taking subalgebras, quotients, cleft extensions, and directed unions, and that every Hopf algebra locally of subexponential growth is amenable. We give examples of amenable Lie algebras which are not elementarily amenable. Finally, we show that amenability passes to the associated graded Hopf-module coalgebra.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.GR"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Pre-symplectic left-symmetric algebras",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2608.08517",
+    "guid": "oai:arXiv.org:2608.08517v3",
+    "author": "Sa\\\"id Benayadi, Hamza El Ouali",
+    "thumbnail": "",
+    "description": "arXiv:2608.08517v3 Announce Type: replace \nAbstract: A pre-symplectic left-symmetric algebra $\\mathcal{A}$ is a left-symmetric algebra endowed with a nondegenerate skew-symmetric bilinear form $\\omega$ such that all left multiplication operators are symmetric with respect to $\\omega$. In this setting, the subadjacent Lie algebra $(\\mathcal{A}^{-},\\omega)$ is a flat $T$-symplectic Lie algebra. This paper provides a systematic investigation of the structural properties of pre-symplectic left-symmetric algebras. In particular, we introduce a distinguished subclass termed \\emph{Milnor pre-symplectic algebras} and prove that any pre-symplectic left-symmetric algebra whose commutator ideal is nondegenerate necessarily belongs to this subclass. Next, we investigate the Levi-Civita product associated with symplectic Lie algebras. We show that this product is always right-symmetric and defines a left-symmetric algebra if and only if it is associative. Furthermore, we characterize symplectic Lie algebras in terms of representations of left-symmetric algebras and recall their cotangent construction via the $T^*$-extension.\n  We then develop a double extension procedure for pre-symplectic left-symmetric algebras by commutative associative algebras and show that every such algebra with a degenerate commutator ideal can be reconstructed through this procedure. More generally, we prove that any pre-symplectic left-symmetric algebra is either a Milnor pre-symplectic algebra or can be obtained through a finite sequence of double extensions starting from a Milnor pre-symplectic algebra. As an application of these structural results, we obtain a complete classification, up to symplectic isomorphism, of pre-symplectic left-symmetric algebras of dimension at most four.",
+    "content": "arXiv:2608.08517v3 Announce Type: replace \nAbstract: A pre-symplectic left-symmetric algebra $\\mathcal{A}$ is a left-symmetric algebra endowed with a nondegenerate skew-symmetric bilinear form $\\omega$ such that all left multiplication operators are symmetric with respect to $\\omega$. In this setting, the subadjacent Lie algebra $(\\mathcal{A}^{-},\\omega)$ is a flat $T$-symplectic Lie algebra. This paper provides a systematic investigation of the structural properties of pre-symplectic left-symmetric algebras. In particular, we introduce a distinguished subclass termed \\emph{Milnor pre-symplectic algebras} and prove that any pre-symplectic left-symmetric algebra whose commutator ideal is nondegenerate necessarily belongs to this subclass. Next, we investigate the Levi-Civita product associated with symplectic Lie algebras. We show that this product is always right-symmetric and defines a left-symmetric algebra if and only if it is associative. Furthermore, we characterize symplectic Lie algebras in terms of representations of left-symmetric algebras and recall their cotangent construction via the $T^*$-extension.\n  We then develop a double extension procedure for pre-symplectic left-symmetric algebras by commutative associative algebras and show that every such algebra with a degenerate commutator ideal can be reconstructed through this procedure. More generally, we prove that any pre-symplectic left-symmetric algebra is either a Milnor pre-symplectic algebra or can be obtained through a finite sequence of double extensions starting from a Milnor pre-symplectic algebra. As an application of these structural results, we obtain a complete classification, up to symplectic isomorphism, of pre-symplectic left-symmetric algebras of dimension at most four.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Succinct Strict Pair Certificates for Reduced Groebner Bases",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2601.06765",
+    "guid": "oai:arXiv.org:2601.06765v3",
+    "author": "Chandrasekhar Gokavarapu, Lakshmi Gayathri Isukapalli, Janardhana Rao Kolli, Fathima Sulthana Md, Sai Durga Rolla",
+    "thumbnail": "",
+    "description": "arXiv:2601.06765v3 Announce Type: replace \nAbstract: We classify verification of supplied strict critical-pair witnesses represented by graphs sharing polynomial and exponent computations. For a fixed pair admitting a valid witness, finite admissible cofactor sets yield deterministic verification polynomial in input length and set cardinality. Infinite sets yield equivalence to powerful skew polynomial identity testing. We establish the uniform equivalence for degree-compatible orders in two variables using varying reduced bases with binary degrees. Explicit families give matching certificate-length bounds for specified encodings. Exact computational checks support the constructions, and a Lean companion verifies selected algebraic and encoding components.",
+    "content": "arXiv:2601.06765v3 Announce Type: replace \nAbstract: We classify verification of supplied strict critical-pair witnesses represented by graphs sharing polynomial and exponent computations. For a fixed pair admitting a valid witness, finite admissible cofactor sets yield deterministic verification polynomial in input length and set cardinality. Infinite sets yield equivalence to powerful skew polynomial identity testing. We establish the uniform equivalence for degree-compatible orders in two variables using varying reduced bases with binary degrees. Explicit families give matching certificate-length bounds for specified encodings. Exact computational checks support the constructions, and a Lean companion verifies selected algebraic and encoding components.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Infinite Atomized Semilattices",
+    "pubDate": "2026-12-25 05:00:00",
+    "link": "https://arxiv.org/abs/2311.01389",
+    "guid": "oai:arXiv.org:2311.01389v4",
+    "author": "Fernando Martin-Maroto, Antonio Ricciardo, David Mendez, Gonzalo G. de Polavieja",
+    "thumbnail": "",
+    "description": "arXiv:2311.01389v4 Announce Type: replace-cross \nAbstract: Atomized semilattices are subdirect product representations that facilitate the construction and manipulation of semilattices in practical contexts. This paper develops a careful axiomatization of atomized semilattices that extends to the infinite setting. We extend the Full Crossing operator, which yields the quotient via principal congruences, to infinite structures, and prove that every semilattice admits an atomization. The notions of atom redundancy are generalized to the infinite case, revealing a divergence between redundancy and weak redundancy that is absent in finite models. We also show that every semilattice has a freest completion, atomized by all the atoms compatible with the semilattice, and that every finitely generated semilattice admits an atomization consisting exclusively of non-redundant atoms. The definitions and results have been formalized in the Lean proof assistant.",
+    "content": "arXiv:2311.01389v4 Announce Type: replace-cross \nAbstract: Atomized semilattices are subdirect product representations that facilitate the construction and manipulation of semilattices in practical contexts. This paper develops a careful axiomatization of atomized semilattices that extends to the infinite setting. We extend the Full Crossing operator, which yields the quotient via principal congruences, to infinite structures, and prove that every semilattice admits an atomization. The notions of atom redundancy are generalized to the infinite case, revealing a divergence between redundancy and weak redundancy that is absent in finite models. We also show that every semilattice has a freest completion, atomized by all the atoms compatible with the semilattice, and that every finitely generated semilattice admits an atomization consisting exclusively of non-redundant atoms. The definitions and results have been formalized in the Lean proof assistant.",
+    "enclosure": {},
+    "categories": [
+      "math.AC",
+      "math.RA"
+    ],
+    "__source": "https://rss.arxiv.org/rss/math.RA"
+  },
+  {
+    "title": "Absolute trace identities and secant varieties",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39616",
+    "guid": "oai:arXiv.org:2612.39616v1",
+    "author": "Sebastiano Argenti, Antonio Ioppolo, Simone Marchesi, Elena Pascucci",
+    "thumbnail": "",
+    "description": "arXiv:2612.39616v1 Announce Type: new \nAbstract: We study the absolute trace identities of the algebra $D_k$ of $k\\times k$ diagonal matrices over a field of characteristic zero, that is, the trace identities satisfied by $D_k$ for every choice of scalar trace. We establish a connection between PI-theory and algebraic geometry: the coordinate ring of the $(k-1)$-secant variety of any Segre variety embeds into the relatively free algebra of the absolute trace identities of $D_k$. As an application, we answer in the affirmative, for $k=1,2$, a question of Berele and Catoiu: every absolute trace identity of $D_k$ is a consequence of commutativity and a determinantal identity. Moreover, we also determine the absolute trace codimensions of $D_2$ together with their asymptotic behavior and their generating function.",
+    "content": "arXiv:2612.39616v1 Announce Type: new \nAbstract: We study the absolute trace identities of the algebra $D_k$ of $k\\times k$ diagonal matrices over a field of characteristic zero, that is, the trace identities satisfied by $D_k$ for every choice of scalar trace. We establish a connection between PI-theory and algebraic geometry: the coordinate ring of the $(k-1)$-secant variety of any Segre variety embeds into the relatively free algebra of the absolute trace identities of $D_k$. As an application, we answer in the affirmative, for $k=1,2$, a question of Berele and Catoiu: every absolute trace identity of $D_k$ is a consequence of commutativity and a determinantal identity. Moreover, we also determine the absolute trace codimensions of $D_2$ together with their asymptotic behavior and their generating function.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "A variational characterization of algebraically positive matrices",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39310",
+    "guid": "oai:arXiv.org:2612.39310v1",
+    "author": "Yavdat Il'yasov",
+    "thumbnail": "",
+    "description": "arXiv:2612.39310v1 Announce Type: new \nAbstract: A real matrix is algebraically positive if a real polynomial in the matrix is entrywise strictly positive. Using the spectral characterization of Kirkland, Qiao, and Zhan, we prove that this property is equivalent to strict positivity of every right maximizer of the cone minimax quotient. Excluding boundary maximizers on the right forces the maximizing ray to be a right eigenvector ray, the corresponding left eigenvector to be strictly positive, and the selected eigenvalue to be algebraically simple. The common cone level gives a Collatz--Wielandt formula even when the selected eigenvalue lies strictly between two other real eigenvalues. At a level supplied by a positive trial vector, boundary exclusion can be verified by linear inequalities on the faces of the orthant. Their dual certificates give an explicit perturbation radius. A bisection procedure finds such a certificate in finitely many steps for every algebraically positive matrix in exact arithmetic.",
+    "content": "arXiv:2612.39310v1 Announce Type: new \nAbstract: A real matrix is algebraically positive if a real polynomial in the matrix is entrywise strictly positive. Using the spectral characterization of Kirkland, Qiao, and Zhan, we prove that this property is equivalent to strict positivity of every right maximizer of the cone minimax quotient. Excluding boundary maximizers on the right forces the maximizing ray to be a right eigenvector ray, the corresponding left eigenvector to be strictly positive, and the selected eigenvalue to be algebraically simple. The common cone level gives a Collatz--Wielandt formula even when the selected eigenvalue lies strictly between two other real eigenvalues. At a level supplied by a positive trial vector, boundary exclusion can be verified by linear inequalities on the faces of the orthant. Their dual certificates give an explicit perturbation radius. A bisection procedure finds such a certificate in finitely many steps for every algebraically positive matrix in exact arithmetic.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.SP"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "On Some Applications of Freese's Technique",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39309",
+    "guid": "oai:arXiv.org:2612.39309v1",
+    "author": "Stefano Fioravanti, Claudia Fracchia, Ludovica Lisi",
+    "thumbnail": "",
+    "description": "arXiv:2612.39309v1 Announce Type: new \nAbstract: This paper investigates Freese's technique, a classical method for studying congruence varieties. We apply it to finite subdirectly irreducible lattices associated with varieties covering the smallest non-modular variety and with non-meet-semidistributive varieties. We describe explicitly the lattices arising from the construction and examine when these constructions are uniquely determined. Our aim is to deepen understanding of a technique that has played a crucial role in establishing numerous results on congruence varieties.",
+    "content": "arXiv:2612.39309v1 Announce Type: new \nAbstract: This paper investigates Freese's technique, a classical method for studying congruence varieties. We apply it to finite subdirectly irreducible lattices associated with varieties covering the smallest non-modular variety and with non-meet-semidistributive varieties. We describe explicitly the lattices arising from the construction and examine when these constructions are uniquely determined. Our aim is to deepen understanding of a technique that has played a crucial role in establishing numerous results on congruence varieties.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Solvability of Two Systems of Dual Quaternion Matrix Equations with Applications",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39116",
+    "guid": "oai:arXiv.org:2612.39116v1",
+    "author": "Yang Wu, Jinxing Zhao, Ziyu Zhu, Yexiao Lei",
+    "thumbnail": "",
+    "description": "arXiv:2612.39116v1 Announce Type: new \nAbstract: In this paper, we investigate the solvability of two systems of dual quaternion matrix equations, $(AX, CXD, FXG)=(B, E, H)$ and $(XA, DXC, GXF)=(B, E, H)$, using generalized inverses and matrix ranks. Necessary and sufficient conditions for consistency are established, and explicit expressions for the general solutions are derived. Several special cases are also considered. A numerical experiment is presented to validate the main results, and an application to color image encryption and decryption is explored.",
+    "content": "arXiv:2612.39116v1 Announce Type: new \nAbstract: In this paper, we investigate the solvability of two systems of dual quaternion matrix equations, $(AX, CXD, FXG)=(B, E, H)$ and $(XA, DXC, GXF)=(B, E, H)$, using generalized inverses and matrix ranks. Necessary and sufficient conditions for consistency are established, and explicit expressions for the general solutions are derived. Several special cases are also considered. A numerical experiment is presented to validate the main results, and an application to color image encryption and decryption is explored.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "The eigenvalue region of standardized Laplacians of order five and its boundary realizations",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39068",
+    "guid": "oai:arXiv.org:2612.39068",
+    "author": "Pavel Chebotarev, Hariprasad Manjunath",
+    "thumbnail": "",
+    "description": "arXiv:2612.39068 Announce Type: cross \nAbstract: We determine the eigenvalue region of standardized Laplacians of order five, the smallest order for which the 2005 polygon conjecture fails. The region consists of the conjectured polygon together with four congruent caps. On each affected edge the boundary departs tangentially from a vertex and returns tangentially after a fraction $(3-\\sqrt5)/2$ of the edge length. The four intervening arcs have minimal algebraic degrees $20,6,26,44$ over $\\mathbb C$. We classify the matrices realizing every boundary point. At each nonreal boundary point the realization is unique up to simultaneous permutation of rows and columns. Our computer-assisted proof continues uniqueness from the return point by reducing competing realizations to low-dimensional faces of the weight cube. At the return, two stationary heights first differ at order $5/2$. They trace the two real half-branches of a cusp.",
+    "content": "arXiv:2612.39068 Announce Type: cross \nAbstract: We determine the eigenvalue region of standardized Laplacians of order five, the smallest order for which the 2005 polygon conjecture fails. The region consists of the conjectured polygon together with four congruent caps. On each affected edge the boundary departs tangentially from a vertex and returns tangentially after a fraction $(3-\\sqrt5)/2$ of the edge length. The four intervening arcs have minimal algebraic degrees $20,6,26,44$ over $\\mathbb C$. We classify the matrices realizing every boundary point. At each nonreal boundary point the realization is unique up to simultaneous permutation of rows and columns. Our computer-assisted proof continues uniqueness from the return point by reducing competing realizations to low-dimensional faces of the weight cube. At the return, two stationary heights first differ at order $5/2$. They trace the two real half-branches of a cusp.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "math.RA",
+      "math.SP"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "On a Representation for the Half-Sum of Products",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.39012",
+    "guid": "oai:arXiv.org:2612.39012",
+    "author": "Kapitonets Kirill",
+    "thumbnail": "",
+    "description": "arXiv:2612.39012 Announce Type: cross \nAbstract: We establish a closed-form determinantal representation for the expression $\\tfrac{1}{2}\\bigl(\\prod_{j=1}^k (T_j + V_j) + \\prod_{j=1}^k (T_j - V_j)\\bigr)$ over an arbitrary commutative ring as the determinant of a skew-stepped $k \\times k$ matrix $A_k(T, V)$. Motivated by representing trigonometric harmonics of sums of phases arising from prime factorizations in Dirichlet series, this identity yields immediate determinantal formulas for the cosine of a sum of arbitrary angles $\\cos(\\varphi_1 + \\dots + \\varphi_k)$ (showing that $\\det M_k$ is identically real for all $k \\ge 1$), the hyperbolic cosine of a sum $\\cosh(x_1 + \\dots + x_k)$, and the generating sum of elementary symmetric polynomials of even degrees. Applying the subset expansion of $\\det M^{(n)}(t)$ to truncated Titchmarsh sums $S_{\\mathrm{dir}}(t) = \\sum_{n=1}^N n^{-1/2}\\cos(θ(t) - t\\log n)$, we obtain a combinatorial decomposition into $2^{π(N)}$ prime-supported components and illustrate their behavior numerically. The main algebraic theorem and its trigonometric and hyperbolic corollaries have been formally verified in Lean~4 (Mathlib).",
+    "content": "arXiv:2612.39012 Announce Type: cross \nAbstract: We establish a closed-form determinantal representation for the expression $\\tfrac{1}{2}\\bigl(\\prod_{j=1}^k (T_j + V_j) + \\prod_{j=1}^k (T_j - V_j)\\bigr)$ over an arbitrary commutative ring as the determinant of a skew-stepped $k \\times k$ matrix $A_k(T, V)$. Motivated by representing trigonometric harmonics of sums of phases arising from prime factorizations in Dirichlet series, this identity yields immediate determinantal formulas for the cosine of a sum of arbitrary angles $\\cos(\\varphi_1 + \\dots + \\varphi_k)$ (showing that $\\det M_k$ is identically real for all $k \\ge 1$), the hyperbolic cosine of a sum $\\cosh(x_1 + \\dots + x_k)$, and the generating sum of elementary symmetric polynomials of even degrees. Applying the subset expansion of $\\det M^{(n)}(t)$ to truncated Titchmarsh sums $S_{\\mathrm{dir}}(t) = \\sum_{n=1}^N n^{-1/2}\\cos(θ(t) - t\\log n)$, we obtain a combinatorial decomposition into $2^{π(N)}$ prime-supported components and illustrate their behavior numerically. The main algebraic theorem and its trigonometric and hyperbolic corollaries have been formally verified in Lean~4 (Mathlib).",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "math.NT",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Quantum cluster algebras via Hall algebras associated to weighted projective lines",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.38736",
+    "guid": "oai:arXiv.org:2612.38736",
+    "author": "Changjian Fu, Haicheng Zhang",
+    "thumbnail": "",
+    "description": "arXiv:2612.38736 Announce Type: cross \nAbstract: Let ${\\mathbb X}$ be a weighted projective line over a finite field with all weights odd. We introduce and study a cluster-like Hall algebra $\\mathcal {D}\\mathcal {H}_{Λ}^{\\rm cl}({\\mathbb X})$, defined as a quotient of the twisted Hall algebra of ${\\mathbb X}$ by certain relations arising from its cluster category. The resulting algebra exhibits a form of $2$-Calabi--Yau symmetry. In particular, the Auslander--Reiten translation induces an algebra automorphism. Using this construction, we prove that the algebra $\\mathcal{A}_{Λ}({\\mathbb X})$ introduced by Xu and Yang admits a quantum cluster algebra structure in the sense of Berenstein and Zelevinsky. When ${\\mathbb X}$ has three weights, we further prove that $\\mathcal {D}\\mathcal {H}_{Λ}^{\\rm cl}({\\mathbb X})$ is generated by the elements corresponding to indecomposable rigid sheaves and is isomorphic to $\\mathcal{A}_{Λ}({\\mathbb X})$. As a result of independent interest, we prove that the cluster-like Hall algebra of any acyclic quiver with an invertible exchange matrix coincides with its composition subalgebra. Using this result, we show that, for a weighted projective line ${\\mathbb X}$ of domestic type, a derived equivalence between $\\operatorname{coh}{\\mathbb X}$ and the category of finite-dimensional representations of an acyclic quiver of tame type induces an algebra isomorphism between their cluster-like Hall algebras.",
+    "content": "arXiv:2612.38736 Announce Type: cross \nAbstract: Let ${\\mathbb X}$ be a weighted projective line over a finite field with all weights odd. We introduce and study a cluster-like Hall algebra $\\mathcal {D}\\mathcal {H}_{Λ}^{\\rm cl}({\\mathbb X})$, defined as a quotient of the twisted Hall algebra of ${\\mathbb X}$ by certain relations arising from its cluster category. The resulting algebra exhibits a form of $2$-Calabi--Yau symmetry. In particular, the Auslander--Reiten translation induces an algebra automorphism. Using this construction, we prove that the algebra $\\mathcal{A}_{Λ}({\\mathbb X})$ introduced by Xu and Yang admits a quantum cluster algebra structure in the sense of Berenstein and Zelevinsky. When ${\\mathbb X}$ has three weights, we further prove that $\\mathcal {D}\\mathcal {H}_{Λ}^{\\rm cl}({\\mathbb X})$ is generated by the elements corresponding to indecomposable rigid sheaves and is isomorphic to $\\mathcal{A}_{Λ}({\\mathbb X})$. As a result of independent interest, we prove that the cluster-like Hall algebra of any acyclic quiver with an invertible exchange matrix coincides with its composition subalgebra. Using this result, we show that, for a weighted projective line ${\\mathbb X}$ of domestic type, a derived equivalence between $\\operatorname{coh}{\\mathbb X}$ and the category of finite-dimensional representations of an acyclic quiver of tame type induces an algebra isomorphism between their cluster-like Hall algebras.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Reducibility of parabolic Verma modules for basic classical Lie superalgebras",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.38587",
+    "guid": "oai:arXiv.org:2612.38587",
+    "author": "Jing Jiang",
+    "thumbnail": "",
+    "description": "arXiv:2612.38587 Announce Type: cross \nAbstract: We study parabolic Verma modules induced from finite-dimensional irreducible modules over purely even Levi subalgebras of basic classical Lie superalgebras. We establish that such a module is irreducible precisely when its simple quotient shares the same GK dimension and Bernstein degree. Furthermore, by computing a nonnegative integer $Θ_i(λ)$ via the Weyl dimension formula, we prove that $Θ_i(λ) = 0$ if and only if $\\mathcal{J}^i_λ= 0$. Using the determinant formula of Oshima--Yamazaki together with the Weyl dimension formula, we obtain an irreducibility criterion, bounds on the top Bernstein degree of the simple quotient, and divisibility properties of the constant $Θ_i(λ)$. As an application of this result, we provide an irreducibility criterion for parabolic Verma modules over Lie algebras.",
+    "content": "arXiv:2612.38587 Announce Type: cross \nAbstract: We study parabolic Verma modules induced from finite-dimensional irreducible modules over purely even Levi subalgebras of basic classical Lie superalgebras. We establish that such a module is irreducible precisely when its simple quotient shares the same GK dimension and Bernstein degree. Furthermore, by computing a nonnegative integer $Θ_i(λ)$ via the Weyl dimension formula, we prove that $Θ_i(λ) = 0$ if and only if $\\mathcal{J}^i_λ= 0$. Using the determinant formula of Oshima--Yamazaki together with the Weyl dimension formula, we obtain an irreducibility criterion, bounds on the top Bernstein degree of the simple quotient, and divisibility properties of the constant $Θ_i(λ)$. As an application of this result, we provide an irreducibility criterion for parabolic Verma modules over Lie algebras.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Algebras with a multiplicative basis: $2$-dimensional algebras, embeddings, and open questions",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.38449",
+    "guid": "oai:arXiv.org:2612.38449v1",
+    "author": "Ivan Kaygorodov, Abror Khudoyberdiyev, Ramziddin Yusupov",
+    "thumbnail": "",
+    "description": "arXiv:2612.38449v1 Announce Type: new \nAbstract: A basis of a finite-dimensional algebra is multiplicative if the product of any two basis vectors is a scalar multiple of a basis vector. We classify two-dimensional complex algebras together with a multiplicative basis, up to isomorphism of the algebra and rescaling and reordering of the basis: the multiplication tables form $25$ rows, namely $6$ individual algebras, $8$ one-parameter and $11$ two-parameter families, and we determine when two members of a family are isomorphic. For every algebra of the Kaygorodov--Volkov classification we decide whether it has a multiplicative basis and match the two lists. We also classify strictly and almost strictly multiplicative bases, show that, up to rescaling and order, a two-dimensional algebra has $0$, $1$, $2$, $3$, $4$ or infinitely many multiplicative bases, and that such a basis can disappear under degeneration. In arbitrary dimension every algebra embeds into an algebra with a multiplicative basis, and for two-dimensional algebras of arbitrary arity we find the minimal dimension of such an ambient algebra. Ten open questions, accompanied by a conjecture, conclude the paper.",
+    "content": "arXiv:2612.38449v1 Announce Type: new \nAbstract: A basis of a finite-dimensional algebra is multiplicative if the product of any two basis vectors is a scalar multiple of a basis vector. We classify two-dimensional complex algebras together with a multiplicative basis, up to isomorphism of the algebra and rescaling and reordering of the basis: the multiplication tables form $25$ rows, namely $6$ individual algebras, $8$ one-parameter and $11$ two-parameter families, and we determine when two members of a family are isomorphic. For every algebra of the Kaygorodov--Volkov classification we decide whether it has a multiplicative basis and match the two lists. We also classify strictly and almost strictly multiplicative bases, show that, up to rescaling and order, a two-dimensional algebra has $0$, $1$, $2$, $3$, $4$ or infinitely many multiplicative bases, and that such a basis can disappear under degeneration. In arbitrary dimension every algebra embeds into an algebra with a multiplicative basis, and for two-dimensional algebras of arbitrary arity we find the minimal dimension of such an ambient algebra. Ten open questions, accompanied by a conjecture, conclude the paper.",
+    "enclosure": {},
+    "categories": [
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Laurent series rings",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.38338",
+    "guid": "oai:arXiv.org:2612.38338",
+    "author": "Justin Chen",
+    "thumbnail": "",
+    "description": "arXiv:2612.38338 Announce Type: cross \nAbstract: We survey ring-theoretic properties of Laurent series in one variable over an arbitrary commutative ring, by comparing -- and contrasting -- with polynomial and power series rings along the way. The treatment is aimed to be as elementary and informative as possible.",
+    "content": "arXiv:2612.38338 Announce Type: cross \nAbstract: We survey ring-theoretic properties of Laurent series in one variable over an arbitrary commutative ring, by comparing -- and contrasting -- with polynomial and power series rings along the way. The treatment is aimed to be as elementary and informative as possible.",
+    "enclosure": {},
+    "categories": [
+      "math.AC",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "A deterministic polynomial time algorithm for generic rigidity in 3 dimensions",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.38174",
+    "guid": "oai:arXiv.org:2612.38174",
+    "author": "Josse van Dobben de Bruyn, Mykhaylo Tyomkyn",
+    "thumbnail": "",
+    "description": "arXiv:2612.38174 Announce Type: cross \nAbstract: We give a deterministic polynomial-time algorithm for deciding generic rigidity in three dimensions, resolving a problem that goes back to Maxwell in 1864.",
+    "content": "arXiv:2612.38174 Announce Type: cross \nAbstract: We give a deterministic polynomial-time algorithm for deciding generic rigidity in three dimensions, resolving a problem that goes back to Maxwell in 1864.",
+    "enclosure": {},
+    "categories": [
+      "math.CO",
+      "cs.CC",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Radial $\\infty$-Hsiang algebras of submaximal Peirce complexity",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.37831",
+    "guid": "oai:arXiv.org:2612.37831v1",
+    "author": "Daniel J. F. Fox, Vladimir G. Tkachev",
+    "thumbnail": "",
+    "description": "arXiv:2612.37831v1 Announce Type: new \nAbstract: The classification of cubic minimal cones can be recast as a classification problem for certain real commutative nonassociative algebras called Hsiang algebras. The more general class of radial $\\infty$-Hsiang algebras, whose defining identity is inherited by subalgebras, is studied over fields of characteristic not dividing $30$. The Peirce complexity of an idempotent is the number of distinct eigenvalues of its multiplication endomorphism. The principal result is a local-to-global principle. If a single nonzero idempotent over some field extension has submaximal Peirce complexity, then so does every nonzero idempotent over every field extension. For algebras admitting a nonzero idempotent over an algebraic closure, submaximality is equivalent to being projectively Jordan, that is, admitting a Jordan unitalization. This characterization unifies the classes of radial pseudocomposition and radial admissible cubic algebras. The proof exploits a hidden Jordan algebra of degree at most three associated with every nonzero idempotent. Every radial $\\infty$-Hsiang algebra admitting an idempotent of maximal Peirce complexity over some field extension is already an exact Hsiang algebra.",
+    "content": "arXiv:2612.37831v1 Announce Type: new \nAbstract: The classification of cubic minimal cones can be recast as a classification problem for certain real commutative nonassociative algebras called Hsiang algebras. The more general class of radial $\\infty$-Hsiang algebras, whose defining identity is inherited by subalgebras, is studied over fields of characteristic not dividing $30$. The Peirce complexity of an idempotent is the number of distinct eigenvalues of its multiplication endomorphism. The principal result is a local-to-global principle. If a single nonzero idempotent over some field extension has submaximal Peirce complexity, then so does every nonzero idempotent over every field extension. For algebras admitting a nonzero idempotent over an algebraic closure, submaximality is equivalent to being projectively Jordan, that is, admitting a Jordan unitalization. This characterization unifies the classes of radial pseudocomposition and radial admissible cubic algebras. The proof exploits a hidden Jordan algebra of degree at most three associated with every nonzero idempotent. Every radial $\\infty$-Hsiang algebra admitting an idempotent of maximal Peirce complexity over some field extension is already an exact Hsiang algebra.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.DG"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "When does a solution of the set-theoretic braid equation arise from a skew left brace?",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2612.11635",
+    "guid": "oai:arXiv.org:2612.11635",
+    "author": "Gigel Militaru",
+    "thumbnail": "",
+    "description": "arXiv:2612.11635 Announce Type: replace \nAbstract: Every skew left brace gives a solution of the set-theoretic braid equation on its underlying set. We answer the natural converse question: which solutions of the braid equation arise in this way? We prove that a solution $(X, \\, R)$ arises from a skew left brace if and only if the set $X$ admits a group structure satisfying three explicit conditions; we also give a categorical form of this criterion and, for irretractable non-degenerate solutions, a simple group-theoretic one. As applications, we show that, apart from the flip map, no Lyubashenko solution arises from a skew left brace, and we construct an infinite family of involutive solutions which satisfy all the necessary conditions we identify, yet do not arise from skew left braces. Finally, we prove that every algebraic category, in particular the category of skew left braces, admits a full embedding into the category of idempotent solutions of the braid equation.",
+    "content": "arXiv:2612.11635 Announce Type: replace \nAbstract: Every skew left brace gives a solution of the set-theoretic braid equation on its underlying set. We answer the natural converse question: which solutions of the braid equation arise in this way? We prove that a solution $(X, \\, R)$ arises from a skew left brace if and only if the set $X$ admits a group structure satisfying three explicit conditions; we also give a categorical form of this criterion and, for irretractable non-degenerate solutions, a simple group-theoretic one. As applications, we show that, apart from the flip map, no Lyubashenko solution arises from a skew left brace, and we construct an infinite family of involutive solutions which satisfy all the necessary conditions we identify, yet do not arise from skew left braces. Finally, we prove that every algebraic category, in particular the category of skew left braces, admits a full embedding into the category of idempotent solutions of the braid equation.",
+    "enclosure": {},
+    "categories": [
+      "math.QA",
+      "math.CT",
+      "math.GR",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Acyclic quantum cluster algebras via Hall algebras associated to cluster categories",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2609.14388",
+    "guid": "oai:arXiv.org:2609.14388",
+    "author": "Changjian Fu, Haicheng Zhang",
+    "thumbnail": "",
+    "description": "arXiv:2609.14388 Announce Type: replace \nAbstract: Let $Q$ be a finite acyclic valued quiver. We establish an alternative cluster multiplication formula in the quantum cluster algebra associated with $Q$, which exhibits certain symmetries similar to 2-Calabi--Yau properties of cluster categories. Motivated by this formula, we introduce a Hall algebra $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ via a certain quotient of a derived Hall subalgebra associated with $Q$, serving as an algebra counterpart to cluster categories of hereditary algebras. As our main result, we prove that the quantum cluster algebra associated with $Q$ is isomorphic to the exceptional subalgebra of $\\mathcal{D}\\mathcal{H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$, namely, the subalgebra generated by exceptional objects. Furthermore, when $Q$ is of Dynkin type, the quantum cluster algebra is naturally isomorphic to $\\mathcal{D}\\mathcal{H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ itself. This establishes a Hall algebra realization for all acyclic quantum cluster algebras. As an application, we introduce the Hall subalgebra of $\\mathcal{D}\\mathcal{H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ generated by projectives, yielding a Hall algebra analogue of the lower bound quantum cluster algebras. Then we show that the standard monomials of quantum projective cluster variables form a basis of the quantum cluster algebras via Hall algebra approach. Moreover, we show that the Auslander--Reiten translation of cluster categories induces an algebra automorphism of $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$. Finally, we apply the BGP-reflections to $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$, and prove that the Hall algebra $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ is invariant up to isomorphism under the mutations at sink vertices of $Q$.",
+    "content": "arXiv:2609.14388 Announce Type: replace \nAbstract: Let $Q$ be a finite acyclic valued quiver. We establish an alternative cluster multiplication formula in the quantum cluster algebra associated with $Q$, which exhibits certain symmetries similar to 2-Calabi--Yau properties of cluster categories. Motivated by this formula, we introduce a Hall algebra $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ via a certain quotient of a derived Hall subalgebra associated with $Q$, serving as an algebra counterpart to cluster categories of hereditary algebras. As our main result, we prove that the quantum cluster algebra associated with $Q$ is isomorphic to the exceptional subalgebra of $\\mathcal{D}\\mathcal{H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$, namely, the subalgebra generated by exceptional objects. Furthermore, when $Q$ is of Dynkin type, the quantum cluster algebra is naturally isomorphic to $\\mathcal{D}\\mathcal{H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ itself. This establishes a Hall algebra realization for all acyclic quantum cluster algebras. As an application, we introduce the Hall subalgebra of $\\mathcal{D}\\mathcal{H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ generated by projectives, yielding a Hall algebra analogue of the lower bound quantum cluster algebras. Then we show that the standard monomials of quantum projective cluster variables form a basis of the quantum cluster algebras via Hall algebra approach. Moreover, we show that the Auslander--Reiten translation of cluster categories induces an algebra automorphism of $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$. Finally, we apply the BGP-reflections to $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$, and prove that the Hall algebra $\\mathcal {D}\\mathcal {H}_Λ^{cl}(\\widetilde{\\mathcal{A}})$ is invariant up to isomorphism under the mutations at sink vertices of $Q$.",
+    "enclosure": {},
+    "categories": [
+      "math.RT",
+      "math.QA",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Kaplansky classes and stability",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2608.00905",
+    "guid": "oai:arXiv.org:2608.00905",
+    "author": "Sean Cox",
+    "thumbnail": "",
+    "description": "arXiv:2608.00905 Announce Type: replace \nAbstract: Soon after the proof of the Flat Cover Conjecture around the year 2000, two related concepts were introduced for classes in Grothendieck categories: \\emph{Deconstructible classes} and the strictly weaker \\emph{Kaplansky classes}. All commonly-studied Kaplansky classes, such as the class $\\mathcal{FM}$ of Flat Mittag-Leffler modules in $R$-Mod and the class $\\mathcal{D}$ of Drinfeld vector bundles in Qcoh($X$), satisfy a stronger property we introduce here: they are \\emph{Uniformly Stationary Kaplansky} classes. While such classes generally lack the key feature (existence of precovers) that make deconstructible classes so central to modern relative homological algebra, they often suffice for model-theoretic stability. This is true even in the absence of the Amalgamation Property, with various restricted classes of morphisms, and in some non-additive settings. For example, $\\mathcal{FM}$ with pure embeddings, and $\\mathcal{D}$ with (either categorical or geometric) pure embeddings, are stable in all sufficiently closed cardinals.",
+    "content": "arXiv:2608.00905 Announce Type: replace \nAbstract: Soon after the proof of the Flat Cover Conjecture around the year 2000, two related concepts were introduced for classes in Grothendieck categories: \\emph{Deconstructible classes} and the strictly weaker \\emph{Kaplansky classes}. All commonly-studied Kaplansky classes, such as the class $\\mathcal{FM}$ of Flat Mittag-Leffler modules in $R$-Mod and the class $\\mathcal{D}$ of Drinfeld vector bundles in Qcoh($X$), satisfy a stronger property we introduce here: they are \\emph{Uniformly Stationary Kaplansky} classes. While such classes generally lack the key feature (existence of precovers) that make deconstructible classes so central to modern relative homological algebra, they often suffice for model-theoretic stability. This is true even in the absence of the Amalgamation Property, with various restricted classes of morphisms, and in some non-additive settings. For example, $\\mathcal{FM}$ with pure embeddings, and $\\mathcal{D}$ with (either categorical or geometric) pure embeddings, are stable in all sufficiently closed cardinals.",
+    "enclosure": {},
+    "categories": [
+      "math.LO",
+      "math.CT",
+      "math.RA"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Extensions realizing affine datum : the Wells derivation",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2310.00921",
+    "guid": "oai:arXiv.org:2310.00921",
+    "author": "Alexander Wires",
+    "thumbnail": "",
+    "description": "arXiv:2310.00921 Announce Type: replace \nAbstract: We develop the Wells exact sequence for automorphisms of extensions realizing affine datum in arbitrary varieties of algebras; in particular, we show there is an exact sequence connecting the group of compatible automorphisms determined by the datum and the subgroup of automorphisms of an extension which preserves the extension's kernel. This realizes the group of kernel-preserving automorphisms of an extension as itself an extension of a subgroup of compatible automorphisms by the abelian group of derivations of the datum. A refinement of this general Wells's-type theorem is given for a restricted class of varieties with a difference term which include any variety of groups with multiple operators in the sense of Higgins. The same results are obtained for nonabelian extensions in any variety of $R$-modules expanded by multilinear operations.",
+    "content": "arXiv:2310.00921 Announce Type: replace \nAbstract: We develop the Wells exact sequence for automorphisms of extensions realizing affine datum in arbitrary varieties of algebras; in particular, we show there is an exact sequence connecting the group of compatible automorphisms determined by the datum and the subgroup of automorphisms of an extension which preserves the extension's kernel. This realizes the group of kernel-preserving automorphisms of an extension as itself an extension of a subgroup of compatible automorphisms by the abelian group of derivations of the datum. A refinement of this general Wells's-type theorem is given for a restricted class of varieties with a difference term which include any variety of groups with multiple operators in the sense of Higgins. The same results are obtained for nonabelian extensions in any variety of $R$-modules expanded by multilinear operations.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "math.GR"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
+    "title": "Polyadic rings of $p$-adic integers",
+    "pubDate": "2026-12-24 05:00:00",
+    "link": "https://arxiv.org/abs/2212.08605",
+    "guid": "oai:arXiv.org:2212.08605",
+    "author": "Steven Duplij",
+    "thumbnail": "",
+    "description": "arXiv:2212.08605 Announce Type: replace \nAbstract: In this note we, first, recall that the sets of all representatives of some special ordinary residue classes become $\\left( m,n\\right) $-rings. Second, we introduce a possible $p$-adic analog of the residue class modulo a $p$-adic integer. Then, we find the relations which determine, when the representatives form a $\\left( m,n\\right) $-ring. At the very short spacetime scales such rings could lead to new symmetries of modern particle models.",
+    "content": "arXiv:2212.08605 Announce Type: replace \nAbstract: In this note we, first, recall that the sets of all representatives of some special ordinary residue classes become $\\left( m,n\\right) $-rings. Second, we introduce a possible $p$-adic analog of the residue class modulo a $p$-adic integer. Then, we find the relations which determine, when the representatives form a $\\left( m,n\\right) $-ring. At the very short spacetime scales such rings could lead to new symmetries of modern particle models.",
+    "enclosure": {},
+    "categories": [
+      "math.RA",
+      "hep-th",
+      "math.NT"
+    ],
+    "__source": "https://arxiv.org/catchup/math.RA/2026-12-24"
+  },
+  {
     "title": "Network Satisfaction for Normal Symmetric Relation Algebras: a Complexity Trichotomy",
     "pubDate": "2026-12-23 05:00:00",
     "link": "https://arxiv.org/abs/2612.37305",
